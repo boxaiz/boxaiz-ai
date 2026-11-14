@@ -16,7 +16,7 @@ const title = release.name && release.name !== release.tag && !release.name.incl
   </a>
   <div class="txt">
     <p class="label">{repoCategoryName[repo.category]}</p>
-    <h3><a href={release.url} target="_blank" rel="noopener nofollow">إصدار جديد من <span class="latin">{name}</span>: <span class="latin">{release.tag}</span></a></h3>
+    <h3><a href={release.url} target="_blank" rel="noopener nofollow">الإصدار <bdi class="latin" dir="ltr">{release.tag}</bdi> من <bdi class="latin" dir="ltr">{name}</bdi></a></h3>
     {title && <p class="nm latin">{title}</p>}
     {variant === 'big' && <p class="ex">{repo.description}</p>}
     <p class="meta">
