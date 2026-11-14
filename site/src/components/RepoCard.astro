@@ -11,9 +11,9 @@ const s = repo.stats!;
 <a class="card-x repo" href={`${base}github/${repo.id}`}
    data-item data-cat={repo.category} data-license={repo.license} data-gpu={repo.gpu} data-api={repo.paidApi}
    data-text={`${repo.fullName} ${repo.description} ${repoCategoryName[repo.category]} ${repo.language ?? ''}`}>
-  <div class="tile">
-    <span class="code-lines" aria-hidden="true"></span>
-    <h3 class="repo-name mono"><span class="owner">{owner}/</span><span class="nm">{name}</span></h3>
+  <div class:list={['tile', { 'has-img': repo.image }]}>
+    {repo.image ? <img class="cov" src={repo.image} alt="" loading="lazy" decoding="async" /> : <span class="code-lines" aria-hidden="true"></span>}
+    <h3 class:list={['repo-name mono', { 'sr-only': repo.image }]}>{repo.logo && !repo.image && <img class="own" src={repo.logo} alt="" loading="lazy" decoding="async" />}<span class="owner">{owner}/</span><span class="nm">{name}</span></h3>
   </div>
   <div class="txt">
     <div class="row1">
@@ -42,6 +42,9 @@ const s = repo.stats!;
       linear-gradient(var(--line), var(--line)) 18px 24px / 36% 2px no-repeat,
       linear-gradient(var(--line), var(--line)) 36px 36px / 50% 2px no-repeat,
       linear-gradient(var(--line), var(--line)) 0 48px / 30% 2px no-repeat; }
+  .cov { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; background: #fff; }
+  .tile.has-img { aspect-ratio: 2 / 1; padding: 0; }
+  .own { width: 30px; height: 30px; border-radius: 8px; margin-bottom: 8px; }
   .repo-name { position: relative; display: flex; flex-direction: column; line-height: 1.3; min-width: 0; font-weight: 400; text-align: left; }
   .owner { font-size: 12.5px; color: var(--ink-3); overflow-wrap: anywhere; }
   .nm { font-size: 19px; font-weight: 600; color: var(--ink); overflow-wrap: anywhere; }

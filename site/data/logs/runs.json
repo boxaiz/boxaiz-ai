@@ -1,5 +1,167 @@
 [
   {
+    "job": "fetch-images",
+    "at": "2026-11-14T14:28:12.950Z",
+    "ok": false,
+    "errors": [
+      "google-translate logo: could not decode icon https://www.gstatic.com/translate/favicon.ico",
+      "gemini: fetch failed",
+      "lovable: HTTP 403 https://lovable.dev/",
+      "zapier logo: could not decode icon https://zapier.com/favicon.ico",
+      "ollama/ollama preview card: HTTP 429 https://opengraph.githubassets.com/boxaiz/ollama/ollama (kept previous; retried next week)"
+    ],
+    "info": {
+      "saved": 5,
+      "kept": 27,
+      "toolsWithoutLogo": [
+        "google-translate",
+        "gemini",
+        "lovable",
+        "zapier"
+      ]
+    }
+  },
+  {
+    "job": "fetch-images",
+    "at": "2026-11-14T14:27:29.147Z",
+    "ok": false,
+    "errors": [
+      "shotcut logo: could not decode icon https://www.shotcut.org/assets/img/favicon.ico",
+      "google-translate logo: could not decode icon https://www.gstatic.com/translate/favicon.ico",
+      "gemini: fetch failed",
+      "deepl logo: could not decode icon https://www.deepl.com/favicon.ico?favicon.2q65ixsfts1dv.ico",
+      "clipchamp logo: could not decode icon https://clipchamp.com/favicon.ico?favicon.0890v04dwhypd.ico",
+      "lovable: HTTP 403 https://lovable.dev/",
+      "zapier logo: could not decode icon https://zapier.com/favicon.ico",
+      "ollama/ollama preview card: HTTP 429 https://opengraph.githubassets.com/boxaiz/ollama/ollama (kept previous; retried next week)",
+      "open-webui/open-webui preview card: HTTP 429 https://opengraph.githubassets.com/boxaiz/open-webui/open-webui (kept previous; retried next week)",
+      "janhq/jan preview card: HTTP 429 https://opengraph.githubassets.com/boxaiz/janhq/jan (kept previous; retried next week)"
+    ],
+    "info": {
+      "saved": 63,
+      "kept": 0,
+      "toolsWithoutLogo": [
+        "shotcut",
+        "google-translate",
+        "gemini",
+        "deepl",
+        "clipchamp",
+        "lovable",
+        "zapier"
+      ]
+    }
+  },
+  {
+    "job": "fetch-images",
+    "at": "2026-11-14T14:24:54.406Z",
+    "ok": false,
+    "errors": [
+      "gemini: fetch failed",
+      "lovable: HTTP 403 https://lovable.dev/",
+      "Thysrael/Horizon preview card: HTTP 429 https://opengraph.githubassets.com/boxaiz/Thysrael/Horizon (kept previous; retried next week)",
+      "ollama/ollama preview card: HTTP 429 https://opengraph.githubassets.com/boxaiz/ollama/ollama (kept previous; retried next week)",
+      "open-webui/open-webui preview card: HTTP 429 https://opengraph.githubassets.com/boxaiz/open-webui/open-webui (kept previous; retried next week)",
+      "facebookresearch/audiocraft preview card: HTTP 429 https://opengraph.githubassets.com/boxaiz/facebookresearch/audiocraft (kept previous; retried next week)",
+      "janhq/jan preview card: HTTP 429 https://opengraph.githubassets.com/boxaiz/janhq/jan (kept previous; retried next week)"
+    ],
+    "info": {
+      "saved": 6,
+      "kept": 22,
+      "toolsWithoutLogo": [
+        "gemini",
+        "lovable"
+      ]
+    }
+  },
+  {
+    "job": "fetch-images",
+    "at": "2026-11-14T14:23:44.314Z",
+    "ok": false,
+    "errors": [
+      "gemini: fetch failed",
+      "lovable: HTTP 403 https://lovable.dev/",
+      "Thysrael/Horizon preview card: HTTP 429 https://opengraph.githubassets.com/boxaiz/Thysrael/Horizon (kept previous; retried next week)",
+      "ollama/ollama preview card: HTTP 429 https://opengraph.githubassets.com/boxaiz/ollama/ollama (kept previous; retried next week)",
+      "open-webui/open-webui preview card: HTTP 429 https://opengraph.githubassets.com/boxaiz/open-webui/open-webui (kept previous; retried next week)",
+      "AUTOMATIC1111/stable-diffusion-webui preview card: HTTP 429 https://opengraph.githubassets.com/boxaiz/AUTOMATIC1111/stable-diffusion-webui (kept previous; retried next week)",
+      "Wan-Video/Wan2.2 preview card: HTTP 429 https://opengraph.githubassets.com/boxaiz/Wan-Video/Wan2.2 (kept previous; retried next week)",
+      "facebookresearch/audiocraft preview card: HTTP 429 https://opengraph.githubassets.com/boxaiz/facebookresearch/audiocraft (kept previous; retried next week)",
+      "Anjok07/ultimatevocalremovergui preview card: HTTP 429 https://opengraph.githubassets.com/boxaiz/Anjok07/ultimatevocalremovergui (kept previous; retried next week)",
+      "upscayl/upscayl preview card: HTTP 429 https://opengraph.githubassets.com/boxaiz/upscayl/upscayl (kept previous; retried next week)",
+      "Mintplex-Labs/anything-llm preview card: HTTP 429 https://opengraph.githubassets.com/boxaiz/Mintplex-Labs/anything-llm (kept previous; retried next week)",
+      "janhq/jan preview card: HTTP 429 https://opengraph.githubassets.com/boxaiz/janhq/jan (kept previous; retried next week)",
+      "microsoft/markitdown preview card: HTTP 429 https://opengraph.githubassets.com/boxaiz/microsoft/markitdown (kept previous; retried next week)"
+    ],
+    "info": {
+      "saved": 11,
+      "kept": 22,
+      "toolsWithoutLogo": [
+        "gemini",
+        "lovable"
+      ]
+    }
+  },
+  {
+    "job": "fetch-images",
+    "at": "2026-11-14T14:22:28.063Z",
+    "ok": false,
+    "errors": [
+      "gemini: fetch failed",
+      "lovable: HTTP 403 https://lovable.dev/",
+      "Thysrael/Horizon: HTTP 429 https://opengraph.githubassets.com/boxaiz/Thysrael/Horizon",
+      "ollama/ollama: HTTP 429 https://opengraph.githubassets.com/boxaiz/ollama/ollama",
+      "open-webui/open-webui: HTTP 429 https://opengraph.githubassets.com/boxaiz/open-webui/open-webui",
+      "AUTOMATIC1111/stable-diffusion-webui: HTTP 429 https://opengraph.githubassets.com/boxaiz/AUTOMATIC1111/stable-diffusion-webui",
+      "Wan-Video/Wan2.2: HTTP 429 https://opengraph.githubassets.com/boxaiz/Wan-Video/Wan2.2",
+      "facebookresearch/audiocraft: HTTP 429 https://opengraph.githubassets.com/boxaiz/facebookresearch/audiocraft",
+      "Anjok07/ultimatevocalremovergui: HTTP 429 https://opengraph.githubassets.com/boxaiz/Anjok07/ultimatevocalremovergui",
+      "upscayl/upscayl: HTTP 429 https://opengraph.githubassets.com/boxaiz/upscayl/upscayl",
+      "Mintplex-Labs/anything-llm: HTTP 429 https://opengraph.githubassets.com/boxaiz/Mintplex-Labs/anything-llm",
+      "janhq/jan: HTTP 429 https://opengraph.githubassets.com/boxaiz/janhq/jan",
+      "microsoft/markitdown: HTTP 429 https://opengraph.githubassets.com/boxaiz/microsoft/markitdown"
+    ],
+    "info": {
+      "saved": 5,
+      "kept": 19,
+      "toolsWithoutLogo": [
+        "gemini",
+        "lovable"
+      ]
+    }
+  },
+  {
+    "job": "fetch-images",
+    "at": "2026-11-14T14:21:07.713Z",
+    "ok": false,
+    "errors": [
+      "claude: HTTP 403 https://claude.ai/",
+      "gemini: fetch failed",
+      "clipchamp cover: bad size 3180259 https://res.cdn.office.net/s01-sp-clipchamp/assets/4APDZqpAk9bs0DijJ3pYl6/9e72bf31a227d4b058c0e2bac65185b3",
+      "lovable: HTTP 403 https://lovable.dev/",
+      "Thysrael/Horizon: HTTP 429 https://opengraph.githubassets.com/boxaiz/Thysrael/Horizon",
+      "ollama/ollama: HTTP 429 https://opengraph.githubassets.com/boxaiz/ollama/ollama",
+      "open-webui/open-webui: HTTP 429 https://opengraph.githubassets.com/boxaiz/open-webui/open-webui",
+      "AUTOMATIC1111/stable-diffusion-webui: HTTP 429 https://opengraph.githubassets.com/boxaiz/AUTOMATIC1111/stable-diffusion-webui",
+      "Wan-Video/Wan2.2: HTTP 429 https://opengraph.githubassets.com/boxaiz/Wan-Video/Wan2.2",
+      "chidiwilliams/buzz: HTTP 429 https://opengraph.githubassets.com/boxaiz/chidiwilliams/buzz",
+      "facebookresearch/audiocraft: HTTP 429 https://opengraph.githubassets.com/boxaiz/facebookresearch/audiocraft",
+      "Anjok07/ultimatevocalremovergui: HTTP 429 https://opengraph.githubassets.com/boxaiz/Anjok07/ultimatevocalremovergui",
+      "upscayl/upscayl: HTTP 429 https://opengraph.githubassets.com/boxaiz/upscayl/upscayl",
+      "Mintplex-Labs/anything-llm: HTTP 429 https://opengraph.githubassets.com/boxaiz/Mintplex-Labs/anything-llm",
+      "janhq/jan: HTTP 429 https://opengraph.githubassets.com/boxaiz/janhq/jan",
+      "microsoft/markitdown: HTTP 429 https://opengraph.githubassets.com/boxaiz/microsoft/markitdown"
+    ],
+    "info": {
+      "saved": 44,
+      "kept": 0,
+      "toolsWithoutLogo": [
+        "claude",
+        "gemini",
+        "lovable"
+      ]
+    }
+  },
+  {
     "job": "discover-tools",
     "at": "2026-11-14T14:13:56.881Z",
     "ok": true,

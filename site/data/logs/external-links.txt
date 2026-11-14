@@ -11,6 +11,7 @@ https://clipchamp.com/en/pricing/
 https://docs.cline.bot/provider-config/ollama
 https://docs.kdenlive.org/effects_and_filters/speech_to_text.html
 https://elevenlabs.io/
+https://elevenlabs.io/languages
 https://elevenlabs.io/pricing
 https://explore.microsoft.com/en-us/edge/features/read-aloud
 https://firefly.adobe.com/
@@ -97,6 +98,7 @@ https://github.com/open-webui/open-webui/releases/tag/v0.13.1
 https://github.com/open-webui/open-webui/releases/tag/v0.13.2
 https://github.com/open-webui/open-webui/releases/tag/v0.13.3
 https://github.com/openai/whisper
+https://github.com/openai/whisper/blob/main/whisper/tokenizer.py
 https://github.com/openai/whisper/releases/tag/v20231106
 https://github.com/openai/whisper/releases/tag/v20231117
 https://github.com/openai/whisper/releases/tag/v20240927
@@ -108,13 +110,19 @@ https://github.com/upscayl/upscayl
 https://github.com/upscayl/upscayl/releases/tag/v2.11.0
 https://github.com/upscayl/upscayl/releases/tag/v2.11.5
 https://github.com/upscayl/upscayl/releases/tag/v2.15.0
+https://help.clipchamp.com/en/articles/6736012-how-to-use-auto-captions
+https://help.openai.com/en/articles/8357869-how-to-change-your-language-setting-in-chatgpt
 https://kdenlive.org/
 https://lovable.dev/
 https://lovable.dev/pricing
 https://n8n.io/
 https://n8n.io/pricing/
+https://platform.claude.com/docs/en/build-with-claude/multilingual-support
 https://suno.com/
 https://suno.com/pricing
+https://support.deepl.com/hc/en-us/articles/360019925219-DeepL-Translator-languages
+https://support.google.com/translate/answer/6142474
+https://support.microsoft.com/en-us/education/learning-accelerators/languages-and-products-supported-by-immersive-reader
 https://translate.google.com/
 https://translate.google.com/about/
 https://www.adobe.com/products/firefly/plans.html

@@ -24,6 +24,12 @@ const apiText = { no: 'لا يحتاج', optional: 'اختياري (يعمل ب�
     </div>
   </PageHead>
 
+  {repo.image && (
+    <div class="container hero-img">
+      <img src={repo.image} alt={`بطاقة مشروع ${repo.fullName} من GitHub`} />
+      <p class="credit">بطاقة المعاينة الرسمية من GitHub.</p>
+    </div>
+  )}
   <section class="container detail">
     <div class="nums">
       <div><b class="latin">{full(s.stars)}</b><span>نجمة</span></div>
@@ -67,6 +73,9 @@ const apiText = { no: 'لا يحتاج', optional: 'اختياري (يعمل ب�
 <style>
   .owner { margin-top: 12px !important; font-size: 14px !important; color: var(--ink-3) !important; }
   .acts { margin-top: 24px; display: flex; gap: 12px; justify-content: center; }
+  .hero-img { max-width: 760px; margin-bottom: 36px; text-align: center; }
+  .hero-img img { width: 100%; height: auto; border-radius: var(--r-card); box-shadow: 0 0 0 1px var(--line); background: #fff; }
+  .credit { margin-top: 8px; font-size: 12.5px; color: var(--ink-3); }
   .detail { max-width: 760px; padding-bottom: 72px; }
   .nums { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border: 1px solid var(--line); border-radius: var(--r-card); }
   .nums > div { padding: 18px 12px; text-align: center; display: flex; flex-direction: column; gap: 2px; }

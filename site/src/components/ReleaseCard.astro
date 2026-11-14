@@ -10,9 +10,9 @@ const [owner, name] = release.fullName.split('/');
 const title = release.name && release.name !== release.tag && !release.name.includes(release.tag) ? release.name : null;
 ---
 <article class:list={['rel', variant]} data-item data-cat={repo.category} data-text={`${release.fullName} ${release.tag} ${release.name ?? ''} ${repo.description}`}>
-  <a class="tile" href={release.url} target="_blank" rel="noopener nofollow" tabindex="-1" aria-hidden="true">
-    <span class="code-lines"></span>
-    <span class="rn mono"><span class="owner">{owner}/{name}</span><span class="tag">{release.tag}</span></span>
+  <a class:list={['tile', { 'has-img': repo.image }]} href={release.url} target="_blank" rel="noopener nofollow" tabindex="-1" aria-hidden="true">
+    {repo.image ? <img class="cov" src={repo.image} alt="" loading="lazy" decoding="async" /> : <span class="code-lines"></span>}
+    <span class:list={['rn mono', { over: repo.image }]}>{!repo.image && <span class="owner">{owner}/{name}</span>}<span class="tag">{release.tag}</span></span>
   </a>
   <div class="txt">
     <p class="label">{repoCategoryName[repo.category]}</p>
@@ -37,6 +37,9 @@ const title = release.name && release.name !== release.tag && !release.name.incl
       linear-gradient(var(--line), var(--line)) 18px 12px / 58% 2px no-repeat,
       linear-gradient(var(--line), var(--line)) 18px 24px / 36% 2px no-repeat,
       linear-gradient(var(--line), var(--line)) 36px 36px / 50% 2px no-repeat; }
+  .cov { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; background: #fff; }
+  .tile.has-img { aspect-ratio: 2 / 1; padding: 10px; }
+  .rn.over .tag { box-shadow: 0 2px 10px rgb(0 0 0 / 0.25); }
   .rn { position: relative; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
   .owner { font-size: 12.5px; color: var(--ink-3); overflow-wrap: anywhere; }
   .tag { align-self: flex-start; font-size: 17px; font-weight: 600; color: var(--ink); padding: 3px 10px; border-radius: 6px; background: var(--sheet); box-shadow: 0 0 0 1px var(--line); overflow-wrap: anywhere; }

@@ -23,8 +23,8 @@
       "desktop"
     ],
     "platforms": null,
-    "arabic": null,
-    "logo": null,
+    "arabic": "confirmed",
+    "logo": "/media/tools/kdenlive-logo.png?v=cb06c2f3",
     "sources": [
       {
         "url": "https://kdenlive.org/",
@@ -33,12 +33,17 @@
       {
         "url": "https://docs.kdenlive.org/effects_and_filters/speech_to_text.html",
         "note": "محركا VOSK وWhisper، وتنزيل النماذج، وحجم نموذج الترجمة"
+      },
+      {
+        "url": "https://github.com/openai/whisper/blob/main/whisper/tokenizer.py",
+        "note": "دعم العربية: قائمة لغات Whisper تتضمن العربية (ar)"
       }
     ],
     "verifiedAt": "2026-11-14",
     "addedAt": "2026-11-14",
     "status": "verified",
-    "review": null
+    "review": null,
+    "arabicNote": "التفريغ الآلي عبر Whisper الذي يدعم العربية."
   },
   {
     "id": "shotcut",
@@ -68,7 +73,7 @@
       "لينكس"
     ],
     "arabic": null,
-    "logo": null,
+    "logo": "/media/tools/shotcut-logo.png?v=4cdd95b2",
     "sources": [
       {
         "url": "https://www.shotcut.org/features/",
@@ -78,7 +83,8 @@
     "verifiedAt": "2026-11-14",
     "addedAt": "2026-11-14",
     "status": "verified",
-    "review": null
+    "review": null,
+    "arabicNote": null
   },
   {
     "id": "audacity-openvino",
@@ -108,8 +114,8 @@
       "ويندوز",
       "ماك"
     ],
-    "arabic": null,
-    "logo": null,
+    "arabic": "confirmed",
+    "logo": "/media/tools/audacity-openvino-logo.png?v=6097dc7c",
     "sources": [
       {
         "url": "https://www.audacityteam.org/download/openvino/",
@@ -118,12 +124,18 @@
       {
         "url": "https://github.com/intel/openvino-plugins-ai-audacity",
         "note": "الرخصة GPL-3.0 من GitHub API"
+      },
+      {
+        "url": "https://github.com/openai/whisper/blob/main/whisper/tokenizer.py",
+        "note": "دعم العربية: قائمة لغات Whisper تتضمن العربية (ar)"
       }
     ],
     "verifiedAt": "2026-11-14",
     "addedAt": "2026-11-14",
     "status": "verified",
-    "review": null
+    "review": null,
+    "cover": "/media/tools/audacity-openvino-cover.webp?v=78ece5cb",
+    "arabicNote": "تفريغ الكلام عبر Whisper الذي يدعم العربية."
   },
   {
     "id": "edge-read-aloud",
@@ -150,18 +162,23 @@
       "mobile"
     ],
     "platforms": null,
-    "arabic": null,
-    "logo": null,
+    "arabic": "confirmed",
+    "logo": "/media/tools/edge-read-aloud-logo.png?v=2dc442f3",
     "sources": [
       {
         "url": "https://explore.microsoft.com/en-us/edge/features/read-aloud",
         "note": "طريقة التشغيل، والأصوات، والعمل دون إنترنت، وتطبيقات الجوال"
+      },
+      {
+        "url": "https://support.microsoft.com/en-us/education/learning-accelerators/languages-and-products-supported-by-immersive-reader",
+        "note": "دعم العربية: جدول اللغات المدعومة في Edge"
       }
     ],
     "verifiedAt": "2026-11-14",
     "addedAt": "2026-11-14",
     "status": "verified",
-    "review": null
+    "review": null,
+    "arabicNote": "القراءة بصوت عالٍ لصفحات الويب وملفات PDF متاحة بالعربية (مصر والسعودية)."
   },
   {
     "id": "google-translate",
@@ -192,18 +209,23 @@
       "Android",
       "iOS"
     ],
-    "arabic": null,
+    "arabic": "confirmed",
     "logo": null,
     "sources": [
       {
         "url": "https://translate.google.com/about/",
         "note": "المنصات، والمزايا: الكاميرا، والمحادثة، والعمل دون إنترنت، والمستندات"
+      },
+      {
+        "url": "https://support.google.com/translate/answer/6142474",
+        "note": "دعم العربية: قائمة لغات الترجمة الفورية تتضمن العربية"
       }
     ],
     "verifiedAt": "2026-11-14",
     "addedAt": "2026-11-14",
     "status": "verified",
-    "review": null
+    "review": null,
+    "arabicNote": "العربية من اللغات المدعومة في الترجمة النصية والفورية."
   },
   {
     "id": "cline",
@@ -229,7 +251,7 @@
     ],
     "platforms": null,
     "arabic": null,
-    "logo": null,
+    "logo": "/media/tools/cline-logo.png?v=c8f1596f",
     "sources": [
       {
         "url": "https://cline.bot/pricing",
@@ -243,7 +265,9 @@
     "verifiedAt": "2026-11-14",
     "addedAt": "2026-11-14",
     "status": "verified",
-    "review": null
+    "review": null,
+    "cover": "/media/tools/cline-cover.webp?v=2ac9f172",
+    "arabicNote": null
   },
   {
     "id": "n8n-self-hosted",
@@ -269,7 +293,7 @@
     ],
     "platforms": null,
     "arabic": null,
-    "logo": null,
+    "logo": "/media/tools/n8n-self-hosted-logo.png?v=baed23c1",
     "sources": [
       {
         "url": "https://n8n.io/pricing/",
@@ -283,7 +307,9 @@
     "verifiedAt": "2026-11-14",
     "addedAt": "2026-11-14",
     "status": "verified",
-    "review": null
+    "review": null,
+    "cover": "/media/tools/n8n-self-hosted-cover.webp?v=8a845eeb",
+    "arabicNote": null
   },
   {
     "id": "chatgpt",
@@ -317,18 +343,24 @@
       "desktop"
     ],
     "platforms": null,
-    "arabic": null,
-    "logo": null,
+    "arabic": "confirmed",
+    "logo": "/media/tools/chatgpt-logo.png?v=ad7547c6",
     "sources": [
       {
         "url": "https://chatgpt.com/pricing",
         "note": "مزايا الخطة المجانية وحدودها"
+      },
+      {
+        "url": "https://help.openai.com/en/articles/8357869-how-to-change-your-language-setting-in-chatgpt",
+        "note": "دعم العربية: قائمة اللغات المدعومة تتضمن العربية"
       }
     ],
     "verifiedAt": "2026-11-14",
     "addedAt": "2026-11-14",
     "status": "verified",
-    "review": null
+    "review": null,
+    "cover": "/media/tools/chatgpt-cover.webp?v=a285edbe",
+    "arabicNote": "العربية ضمن اللغات المدعومة في واجهة ChatGPT ومحادثاته."
   },
   {
     "id": "claude",
@@ -360,18 +392,25 @@
       "desktop"
     ],
     "platforms": null,
-    "arabic": null,
-    "logo": null,
+    "arabic": "confirmed",
+    "logo": "/media/tools/claude-logo.png?v=100b8bf8",
     "sources": [
       {
         "url": "https://claude.com/pricing",
         "note": "مزايا الخطة المجانية وحدود الاستخدام"
+      },
+      {
+        "url": "https://platform.claude.com/docs/en/build-with-claude/multilingual-support",
+        "note": "دعم العربية: جدول الأداء متعدد اللغات يتضمن العربية"
       }
     ],
     "verifiedAt": "2026-11-14",
     "addedAt": "2026-11-14",
     "status": "verified",
-    "review": null
+    "review": null,
+    "imageSite": "https://claude.com/",
+    "cover": "/media/tools/claude-cover.webp?v=e814976b",
+    "arabicNote": "أداء Claude بالعربية يقارب الإنجليزية (96.6% إلى 99.6% حسب النموذج) في اختبارات Anthropic."
   },
   {
     "id": "gemini",
@@ -413,7 +452,9 @@
     "verifiedAt": "2026-11-14",
     "addedAt": "2026-11-14",
     "status": "verified",
-    "review": null
+    "review": null,
+    "imageSite": "https://gemini.google.com/",
+    "arabicNote": "صفحة Gemini الرسمية واشتراكاته متاحة بالعربية."
   },
   {
     "id": "deepl",
@@ -443,18 +484,24 @@
       "mobile"
     ],
     "platforms": null,
-    "arabic": null,
-    "logo": null,
+    "arabic": "confirmed",
+    "logo": "/media/tools/deepl-logo.png?v=fc6e9e16",
     "sources": [
       {
         "url": "https://www.deepl.com/en/pro",
         "note": "حدود النسخة المجانية في جدول المقارنة"
+      },
+      {
+        "url": "https://support.deepl.com/hc/en-us/articles/360019925219-DeepL-Translator-languages",
+        "note": "دعم العربية: قائمة لغات المترجم الرسمية"
       }
     ],
     "verifiedAt": "2026-11-14",
     "addedAt": "2026-11-14",
     "status": "verified",
-    "review": null
+    "review": null,
+    "cover": "/media/tools/deepl-cover.webp?v=53f54cbc",
+    "arabicNote": "يدعم العربية الفصحى (MSA) مصدراً وهدفاً للترجمة."
   },
   {
     "id": "suno",
@@ -483,7 +530,7 @@
     ],
     "platforms": null,
     "arabic": null,
-    "logo": null,
+    "logo": "/media/tools/suno-logo.png?v=fc4950f5",
     "sources": [
       {
         "url": "https://suno.com/pricing",
@@ -493,7 +540,9 @@
     "verifiedAt": "2026-11-14",
     "addedAt": "2026-11-14",
     "status": "verified",
-    "review": null
+    "review": null,
+    "cover": "/media/tools/suno-cover.webp?v=62ec2518",
+    "arabicNote": null
   },
   {
     "id": "elevenlabs",
@@ -519,18 +568,24 @@
       "web"
     ],
     "platforms": null,
-    "arabic": null,
-    "logo": null,
+    "arabic": "confirmed",
+    "logo": "/media/tools/elevenlabs-logo.png?v=77d373ae",
     "sources": [
       {
         "url": "https://elevenlabs.io/pricing",
         "note": "الرصيد الشهري المجاني وعدم الترحيل"
+      },
+      {
+        "url": "https://elevenlabs.io/languages",
+        "note": "دعم العربية: قائمة اللغات الرسمية"
       }
     ],
     "verifiedAt": "2026-11-14",
     "addedAt": "2026-11-14",
     "status": "verified",
-    "review": null
+    "review": null,
+    "cover": "/media/tools/elevenlabs-cover.webp?v=17f6edd2",
+    "arabicNote": "العربية ضمن أكثر من 90 لغة لتوليد الكلام."
   },
   {
     "id": "adobe-firefly",
@@ -558,7 +613,7 @@
     ],
     "platforms": null,
     "arabic": null,
-    "logo": null,
+    "logo": "/media/tools/adobe-firefly-logo.png?v=4949a29c",
     "sources": [
       {
         "url": "https://www.adobe.com/products/firefly/plans.html",
@@ -568,7 +623,8 @@
     "verifiedAt": "2026-11-14",
     "addedAt": "2026-11-14",
     "status": "verified",
-    "review": null
+    "review": null,
+    "arabicNote": null
   },
   {
     "id": "krea",
@@ -598,7 +654,7 @@
     ],
     "platforms": null,
     "arabic": null,
-    "logo": null,
+    "logo": "/media/tools/krea-logo.png?v=b68878de",
     "sources": [
       {
         "url": "https://www.krea.ai/pricing",
@@ -608,7 +664,9 @@
     "verifiedAt": "2026-11-14",
     "addedAt": "2026-11-14",
     "status": "verified",
-    "review": null
+    "review": null,
+    "cover": "/media/tools/krea-cover.webp?v=b47af484",
+    "arabicNote": null
   },
   {
     "id": "clipchamp",
@@ -635,18 +693,24 @@
       "web"
     ],
     "platforms": null,
-    "arabic": null,
-    "logo": null,
+    "arabic": "confirmed",
+    "logo": "/media/tools/clipchamp-logo.png?v=bd32a4c7",
     "sources": [
       {
         "url": "https://clipchamp.com/en/pricing/",
         "note": "التصدير المجاني بدقة 1080p، والمزايا المجانية"
+      },
+      {
+        "url": "https://help.clipchamp.com/en/articles/6736012-how-to-use-auto-captions",
+        "note": "دعم العربية: دليل الترجمة الآلية يذكر العربية"
       }
     ],
     "verifiedAt": "2026-11-14",
     "addedAt": "2026-11-14",
     "status": "verified",
-    "review": null
+    "review": null,
+    "cover": "/media/tools/clipchamp-cover.webp?v=f59f2552",
+    "arabicNote": "الترجمة النصية الآلية تدعم العربية، بلغة واحدة لكل فيديو."
   },
   {
     "id": "github-copilot",
@@ -676,7 +740,7 @@
     ],
     "platforms": null,
     "arabic": null,
-    "logo": null,
+    "logo": "/media/tools/github-copilot-logo.png?v=2a05d2c7",
     "sources": [
       {
         "url": "https://github.com/features/copilot/plans",
@@ -686,7 +750,9 @@
     "verifiedAt": "2026-11-14",
     "addedAt": "2026-11-14",
     "status": "verified",
-    "review": null
+    "review": null,
+    "cover": "/media/tools/github-copilot-cover.webp?v=8d2ded8b",
+    "arabicNote": null
   },
   {
     "id": "bolt",
@@ -716,7 +782,7 @@
     ],
     "platforms": null,
     "arabic": null,
-    "logo": null,
+    "logo": "/media/tools/bolt-logo.png?v=4ad4671c",
     "sources": [
       {
         "url": "https://bolt.new/pricing",
@@ -726,7 +792,9 @@
     "verifiedAt": "2026-11-14",
     "addedAt": "2026-11-14",
     "status": "verified",
-    "review": null
+    "review": null,
+    "cover": "/media/tools/bolt-cover.webp?v=cb926e48",
+    "arabicNote": null
   },
   {
     "id": "lovable",
@@ -764,7 +832,8 @@
     "verifiedAt": "2026-11-14",
     "addedAt": "2026-11-14",
     "status": "verified",
-    "review": null
+    "review": null,
+    "arabicNote": null
   },
   {
     "id": "zapier",
@@ -804,6 +873,8 @@
     "verifiedAt": "2026-11-14",
     "addedAt": "2026-11-14",
     "status": "verified",
-    "review": null
+    "review": null,
+    "cover": "/media/tools/zapier-cover.webp?v=91389ea6",
+    "arabicNote": null
   }
 ]

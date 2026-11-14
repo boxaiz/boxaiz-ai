@@ -22,6 +22,12 @@ const list = (same.length ? same : tools.filter((t) => t.id !== tool.id && t.pri
     </div>
     <p class="verified">آخر تحقق: {formatDate(tool.verifiedAt)}</p>
   </PageHead>
+  {(tool.cover || tool.logo) && (
+    <div class="container hero-img">
+      {tool.cover ? <img class="cover" src={tool.cover} alt={`صورة ${tool.name} الرسمية`} /> : <img class="logo" src={tool.logo} alt={`شعار ${tool.name}`} />}
+      <p class="credit">الصورة من موقع <span class="latin">{tool.name}</span> الرسمي، والعلامة التجارية ملك لأصحابها.</p>
+    </div>
+  )}
 
   <section class="container detail">
     {tool.status !== 'verified' && (
@@ -46,7 +52,7 @@ const list = (same.length ? same : tools.filter((t) => t.id !== tool.id && t.pri
       <div><dt>التصنيف</dt><dd>{toolCategoryName[tool.category]}</dd></div>
       <div><dt>طريقة الوصول</dt><dd>{tool.access.map((a) => accessName[a]).join('، ')}</dd></div>
       <div><dt>المنصات</dt><dd>{tool.platforms ? tool.platforms.join('، ') : <span class="muted">لم نتحقق بعد</span>}</dd></div>
-      <div><dt>دعم العربية</dt><dd>{tool.arabic === 'confirmed' ? 'مؤكد' : <span class="muted">لم نتحقق بعد</span>}</dd></div>
+      <div><dt>دعم العربية</dt><dd>{tool.arabic === 'confirmed' ? <>مؤكد{tool.arabicNote && <span class="sub-note"> — {tool.arabicNote}</span>}</> : <span class="muted">لم نتحقق بعد</span>}</dd></div>
       <div><dt>آخر تحقق</dt><dd>{formatDate(tool.verifiedAt)}</dd></div>
     </dl>
 
@@ -69,6 +75,10 @@ const list = (same.length ? same : tools.filter((t) => t.id !== tool.id && t.pri
 <style>
   .acts { margin-top: 26px; display: flex; gap: 12px; justify-content: center; }
   .verified { margin-top: 12px !important; font-size: 13.5px !important; color: var(--ink-3) !important; }
+  .hero-img { max-width: 860px; margin-bottom: 40px; text-align: center; }
+  .hero-img .cover { width: 100%; height: auto; border-radius: var(--r-card); box-shadow: 0 0 0 1px var(--line); }
+  .hero-img .logo { width: 96px; height: 96px; margin: 0 auto; border-radius: 20px; background: #fff; padding: 12px; }
+  .credit { margin-top: 8px; font-size: 12.5px; color: var(--ink-3); }
   .detail { max-width: 720px; padding-bottom: 72px; }
   .recheck { margin-bottom: 20px; padding: 14px 18px; border-radius: var(--r-card); background: var(--danger-soft); font-size: 15px; line-height: 1.8; }
   .recheck strong { color: var(--danger); }
@@ -91,5 +101,6 @@ const list = (same.length ? same : tools.filter((t) => t.id !== tool.id && t.pri
   .sources a { color: var(--accent); font-size: 14px; direction: ltr; text-align: right; overflow-wrap: anywhere; }
   .sources span { font-size: 14px; color: var(--ink-3); }
   .small { font-size: 13.5px; margin-top: 18px; }
+  .sub-note { color: var(--ink-2); }
   @media (max-width: 520px) { .facts > div { grid-template-columns: 110px 1fr; } }
 </style>

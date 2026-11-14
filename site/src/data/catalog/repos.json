@@ -33,7 +33,9 @@
       }
     ],
     "verifiedAt": "2026-11-14",
-    "addedAt": "2026-11-14"
+    "addedAt": "2026-11-14",
+    "logo": "/media/repos/horizon-owner.png?v=5d2ce8ac",
+    "image": "/media/repos/horizon.webp?v=d7751b4c"
   },
   {
     "id": "ollama",
@@ -65,7 +67,8 @@
       }
     ],
     "verifiedAt": "2026-11-14",
-    "addedAt": "2026-11-14"
+    "addedAt": "2026-11-14",
+    "logo": "/media/repos/ollama-owner.png?v=5cf9bd9b"
   },
   {
     "id": "llama-cpp",
@@ -97,7 +100,9 @@
       }
     ],
     "verifiedAt": "2026-11-14",
-    "addedAt": "2026-11-14"
+    "addedAt": "2026-11-14",
+    "image": "/media/repos/llama-cpp.webp?v=00ba3547",
+    "logo": "/media/repos/llama-cpp-owner.png?v=60574db3"
   },
   {
     "id": "open-webui",
@@ -133,7 +138,9 @@
       }
     ],
     "verifiedAt": "2026-11-14",
-    "addedAt": "2026-11-14"
+    "addedAt": "2026-11-14",
+    "logo": "/media/repos/open-webui-owner.png?v=d4ce13e9",
+    "image": "/media/repos/open-webui.webp?v=37430cc9"
   },
   {
     "id": "comfyui",
@@ -165,7 +172,9 @@
       }
     ],
     "verifiedAt": "2026-11-14",
-    "addedAt": "2026-11-14"
+    "addedAt": "2026-11-14",
+    "image": "/media/repos/comfyui.webp?v=afc06ce8",
+    "logo": "/media/repos/comfyui-owner.png?v=7b35e653"
   },
   {
     "id": "sd-webui",
@@ -197,7 +206,9 @@
       }
     ],
     "verifiedAt": "2026-11-14",
-    "addedAt": "2026-11-14"
+    "addedAt": "2026-11-14",
+    "logo": "/media/repos/sd-webui-owner.png?v=5790bf8e",
+    "image": "/media/repos/sd-webui.webp?v=c79c2f04"
   },
   {
     "id": "krita-ai-diffusion",
@@ -229,7 +240,9 @@
       }
     ],
     "verifiedAt": "2026-11-14",
-    "addedAt": "2026-11-14"
+    "addedAt": "2026-11-14",
+    "image": "/media/repos/krita-ai-diffusion.webp?v=a7c24cfc",
+    "logo": "/media/repos/krita-ai-diffusion-owner.png?v=9e71fd6b"
   },
   {
     "id": "wan2-2",
@@ -261,7 +274,9 @@
       }
     ],
     "verifiedAt": "2026-11-14",
-    "addedAt": "2026-11-14"
+    "addedAt": "2026-11-14",
+    "logo": "/media/repos/wan2-2-owner.png?v=18fedccf",
+    "image": "/media/repos/wan2-2.webp?v=30992771"
   },
   {
     "id": "whisper",
@@ -293,7 +308,9 @@
       }
     ],
     "verifiedAt": "2026-11-14",
-    "addedAt": "2026-11-14"
+    "addedAt": "2026-11-14",
+    "image": "/media/repos/whisper.webp?v=ab180f57",
+    "logo": "/media/repos/whisper-owner.png?v=b96c519e"
   },
   {
     "id": "whisper-cpp",
@@ -325,7 +342,9 @@
       }
     ],
     "verifiedAt": "2026-11-14",
-    "addedAt": "2026-11-14"
+    "addedAt": "2026-11-14",
+    "image": "/media/repos/whisper-cpp.webp?v=f4d9cb80",
+    "logo": "/media/repos/whisper-cpp-owner.png?v=60574db3"
   },
   {
     "id": "buzz",
@@ -357,7 +376,9 @@
       }
     ],
     "verifiedAt": "2026-11-14",
-    "addedAt": "2026-11-14"
+    "addedAt": "2026-11-14",
+    "image": "/media/repos/buzz.webp?v=05db9a01",
+    "logo": "/media/repos/buzz-owner.png?v=70ef857f"
   },
   {
     "id": "chatterbox",
@@ -389,7 +410,9 @@
       }
     ],
     "verifiedAt": "2026-11-14",
-    "addedAt": "2026-11-14"
+    "addedAt": "2026-11-14",
+    "image": "/media/repos/chatterbox.webp?v=20dbb06e",
+    "logo": "/media/repos/chatterbox-owner.png?v=fbc83dba"
   },
   {
     "id": "piper",
@@ -421,7 +444,9 @@
       }
     ],
     "verifiedAt": "2026-11-14",
-    "addedAt": "2026-11-14"
+    "addedAt": "2026-11-14",
+    "image": "/media/repos/piper.webp?v=afe6eb98",
+    "logo": "/media/repos/piper-owner.png?v=e74774bc"
   },
   {
     "id": "audiocraft",
@@ -453,7 +478,9 @@
       }
     ],
     "verifiedAt": "2026-11-14",
-    "addedAt": "2026-11-14"
+    "addedAt": "2026-11-14",
+    "logo": "/media/repos/audiocraft-owner.png?v=448af96f",
+    "image": "/media/repos/audiocraft.webp?v=92f4c7f9"
   },
   {
     "id": "uvr",
@@ -485,7 +512,9 @@
       }
     ],
     "verifiedAt": "2026-11-14",
-    "addedAt": "2026-11-14"
+    "addedAt": "2026-11-14",
+    "logo": "/media/repos/uvr-owner.png?v=2d820521",
+    "image": "/media/repos/uvr.webp?v=479b8346"
   },
   {
     "id": "upscayl",
@@ -517,7 +546,9 @@
       }
     ],
     "verifiedAt": "2026-11-14",
-    "addedAt": "2026-11-14"
+    "addedAt": "2026-11-14",
+    "logo": "/media/repos/upscayl-owner.png?v=b355372c",
+    "image": "/media/repos/upscayl.webp?v=bbff66bf"
   },
   {
     "id": "anything-llm",
@@ -549,7 +580,9 @@
       }
     ],
     "verifiedAt": "2026-11-14",
-    "addedAt": "2026-11-14"
+    "addedAt": "2026-11-14",
+    "logo": "/media/repos/anything-llm-owner.png?v=e711bb17",
+    "image": "/media/repos/anything-llm.webp?v=d92c441a"
   },
   {
     "id": "jan",
@@ -585,7 +618,9 @@
       }
     ],
     "verifiedAt": "2026-11-14",
-    "addedAt": "2026-11-14"
+    "addedAt": "2026-11-14",
+    "logo": "/media/repos/jan-owner.png?v=7c98d50b",
+    "image": "/media/repos/jan.webp?v=47a929ee"
   },
   {
     "id": "browser-use",
@@ -617,7 +652,9 @@
       }
     ],
     "verifiedAt": "2026-11-14",
-    "addedAt": "2026-11-14"
+    "addedAt": "2026-11-14",
+    "image": "/media/repos/browser-use.webp?v=2b970fc1",
+    "logo": "/media/repos/browser-use-owner.png?v=9ff27dc8"
   },
   {
     "id": "markitdown",
@@ -649,6 +686,8 @@
       }
     ],
     "verifiedAt": "2026-11-14",
-    "addedAt": "2026-11-14"
+    "addedAt": "2026-11-14",
+    "logo": "/media/repos/markitdown-owner.png?v=45dcbd52",
+    "image": "/media/repos/markitdown.webp?v=ca54781c"
   }
 ]

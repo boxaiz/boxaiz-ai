@@ -35,7 +35,10 @@ export interface Tool {
   access: Access[];
   platforms: string[] | null; // null = not verified
   arabic: 'confirmed' | null; // null = not verified
-  logo: string | null; // local file only, once the owner approves storing logos
+  arabicNote?: string | null; // what exactly is supported, with a source in `sources`
+  logo: string | null; // official icon, stored locally under /media (scripts/fetch-images.mjs)
+  cover?: string | null; // official share image (og:image), stored locally
+  imageSite?: string; // optional official alternative domain to read images from
   sources: Source[];
   verifiedAt: string; // YYYY-MM-DD
   addedAt: string; // YYYY-MM-DD
@@ -83,6 +86,8 @@ export interface Repo {
   fullyFree: boolean; // can run end-to-end without paying anything
   freeNote: string | null;
   stats: RepoStats;
+  image?: string | null; // GitHub's official social preview card, stored locally
+  logo?: string | null; // owner's GitHub avatar, stored locally
   sources: Source[];
   verifiedAt: string;
   addedAt: string;
