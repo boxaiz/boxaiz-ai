@@ -16,11 +16,11 @@
     "fullyFree": true,
     "freeNote": "يحتاج مزوّد نماذج: مفتاح API مدفوع، أو اشتراك ChatGPT عبر تسجيل الدخول، أو نموذج محلي عبر Ollama الذي يدعمه في إعداداته.",
     "stats": {
-      "stars": 14163,
-      "forks": 2039,
+      "stars": 14195,
+      "forks": 2047,
       "pushedAt": "2026-11-14T00:02:07Z",
       "archived": false,
-      "fetchedAt": "2026-11-14T11:43:16.890Z"
+      "fetchedAt": "2026-11-14T14:09:28.264Z"
     },
     "sources": [
       {
@@ -52,11 +52,11 @@
     "fullyFree": true,
     "freeNote": null,
     "stats": {
-      "stars": 186934,
-      "forks": 19080,
+      "stars": 186946,
+      "forks": 19081,
       "pushedAt": "2026-11-14T00:00:10Z",
       "archived": false,
-      "fetchedAt": "2026-11-14T11:43:16.890Z"
+      "fetchedAt": "2026-11-14T14:09:28.264Z"
     },
     "sources": [
       {
@@ -84,11 +84,11 @@
     "fullyFree": true,
     "freeNote": null,
     "stats": {
-      "stars": 134969,
-      "forks": 25591,
-      "pushedAt": "2026-11-14T08:58:39Z",
+      "stars": 135002,
+      "forks": 25594,
+      "pushedAt": "2026-11-14T14:05:31Z",
       "archived": false,
-      "fetchedAt": "2026-11-14T11:43:16.890Z"
+      "fetchedAt": "2026-11-14T14:09:28.264Z"
     },
     "sources": [
       {
@@ -116,11 +116,11 @@
     "fullyFree": true,
     "freeNote": "مجانية بالكامل مع نماذج محلية، ومفاتيح المزوّدين السحابية اختيارية.",
     "stats": {
-      "stars": 158627,
-      "forks": 23062,
-      "pushedAt": "2026-11-14T10:53:12Z",
+      "stars": 158634,
+      "forks": 23061,
+      "pushedAt": "2026-11-14T12:32:40Z",
       "archived": false,
-      "fetchedAt": "2026-11-14T11:43:16.890Z"
+      "fetchedAt": "2026-11-14T14:09:28.264Z"
     },
     "sources": [
       {
@@ -152,11 +152,11 @@
     "fullyFree": true,
     "freeNote": "الخدمة السحابية اختيارية ومدفوعة؛ التشغيل المحلي مجاني.",
     "stats": {
-      "stars": 146756,
-      "forks": 17504,
-      "pushedAt": "2026-11-14T08:15:39Z",
+      "stars": 146776,
+      "forks": 17507,
+      "pushedAt": "2026-11-14T12:22:47Z",
       "archived": false,
-      "fetchedAt": "2026-11-14T11:43:16.890Z"
+      "fetchedAt": "2026-11-14T14:09:28.264Z"
     },
     "sources": [
       {
@@ -185,10 +185,10 @@
     "freeNote": null,
     "stats": {
       "stars": 165312,
-      "forks": 31136,
+      "forks": 31134,
       "pushedAt": "2026-03-02T07:00:53Z",
       "archived": false,
-      "fetchedAt": "2026-11-14T11:43:16.890Z"
+      "fetchedAt": "2026-11-14T14:09:28.264Z"
     },
     "sources": [
       {
@@ -220,7 +220,7 @@
       "forks": 663,
       "pushedAt": "2026-11-06T14:32:51Z",
       "archived": false,
-      "fetchedAt": "2026-11-14T11:43:16.890Z"
+      "fetchedAt": "2026-11-14T14:09:28.264Z"
     },
     "sources": [
       {
@@ -248,11 +248,11 @@
     "fullyFree": true,
     "freeNote": "مجاني لكنه يحتاج بطاقة رسوميات قوية جداً.",
     "stats": {
-      "stars": 18640,
-      "forks": 2480,
+      "stars": 18643,
+      "forks": 2479,
       "pushedAt": "2026-09-21T06:16:22Z",
       "archived": false,
-      "fetchedAt": "2026-11-14T11:43:16.890Z"
+      "fetchedAt": "2026-11-14T14:09:28.264Z"
     },
     "sources": [
       {
@@ -280,11 +280,11 @@
     "fullyFree": true,
     "freeNote": null,
     "stats": {
-      "stars": 112686,
+      "stars": 112693,
       "forks": 13669,
       "pushedAt": "2026-08-31T17:19:19Z",
       "archived": false,
-      "fetchedAt": "2026-11-14T11:43:16.890Z"
+      "fetchedAt": "2026-11-14T14:09:28.264Z"
     },
     "sources": [
       {
@@ -312,11 +312,11 @@
     "fullyFree": true,
     "freeNote": null,
     "stats": {
-      "stars": 55184,
+      "stars": 55187,
       "forks": 6300,
       "pushedAt": "2026-11-13T07:04:38Z",
       "archived": false,
-      "fetchedAt": "2026-11-14T11:43:16.890Z"
+      "fetchedAt": "2026-11-14T14:09:28.264Z"
     },
     "sources": [
       {
@@ -348,7 +348,7 @@
       "forks": 1681,
       "pushedAt": "2026-11-09T07:32:55Z",
       "archived": false,
-      "fetchedAt": "2026-11-14T11:43:16.890Z"
+      "fetchedAt": "2026-11-14T14:09:28.264Z"
     },
     "sources": [
       {
@@ -376,11 +376,11 @@
     "fullyFree": true,
     "freeNote": "لم نتحقق من وجود العربية ضمن اللغات المدعومة.",
     "stats": {
-      "stars": 27804,
+      "stars": 27810,
       "forks": 3745,
       "pushedAt": "2026-11-04T18:48:12Z",
       "archived": false,
-      "fetchedAt": "2026-11-14T11:43:16.890Z"
+      "fetchedAt": "2026-11-14T14:09:28.264Z"
     },
     "sources": [
       {
@@ -412,7 +412,7 @@
       "forks": 626,
       "pushedAt": "2026-11-13T20:31:21Z",
       "archived": false,
-      "fetchedAt": "2026-11-14T11:43:16.890Z"
+      "fetchedAt": "2026-11-14T14:09:28.264Z"
     },
     "sources": [
       {
@@ -444,7 +444,7 @@
       "forks": 2712,
       "pushedAt": "2026-03-03T21:50:32Z",
       "archived": false,
-      "fetchedAt": "2026-11-14T11:43:16.890Z"
+      "fetchedAt": "2026-11-14T14:09:28.264Z"
     },
     "sources": [
       {
@@ -472,11 +472,11 @@
     "fullyFree": true,
     "freeNote": null,
     "stats": {
-      "stars": 27146,
+      "stars": 27149,
       "forks": 2081,
       "pushedAt": "2026-10-06T22:39:26Z",
       "archived": false,
-      "fetchedAt": "2026-11-14T11:43:16.890Z"
+      "fetchedAt": "2026-11-14T14:09:28.264Z"
     },
     "sources": [
       {
@@ -504,11 +504,11 @@
     "fullyFree": true,
     "freeNote": null,
     "stats": {
-      "stars": 52541,
-      "forks": 2754,
-      "pushedAt": "2026-10-05T19:13:12Z",
+      "stars": 52551,
+      "forks": 2757,
+      "pushedAt": "2026-11-14T13:53:09Z",
       "archived": false,
-      "fetchedAt": "2026-11-14T11:43:16.890Z"
+      "fetchedAt": "2026-11-14T14:09:28.264Z"
     },
     "sources": [
       {
@@ -536,11 +536,11 @@
     "fullyFree": true,
     "freeNote": "يعمل بنماذج محلية مجاناً، ويمكن ربطه بمزوّدين مدفوعين اختيارياً.",
     "stats": {
-      "stars": 68266,
-      "forks": 7704,
+      "stars": 68274,
+      "forks": 7705,
       "pushedAt": "2026-11-13T22:55:56Z",
       "archived": false,
-      "fetchedAt": "2026-11-14T11:43:16.890Z"
+      "fetchedAt": "2026-11-14T14:09:28.264Z"
     },
     "sources": [
       {
@@ -568,11 +568,11 @@
     "fullyFree": true,
     "freeNote": "النماذج المحلية مجانية، والربط بالمزوّدين السحابيين اختياري.",
     "stats": {
-      "stars": 45718,
+      "stars": 45721,
       "forks": 3173,
       "pushedAt": "2026-11-14T02:53:25Z",
       "archived": false,
-      "fetchedAt": "2026-11-14T11:43:16.890Z"
+      "fetchedAt": "2026-11-14T14:09:28.264Z"
     },
     "sources": [
       {
@@ -604,11 +604,11 @@
     "fullyFree": true,
     "freeNote": "يحتاج نموذجاً: مفتاح OpenAI أو Anthropic أو Google، أو أي خادم متوافق مع OpenAI مثل نموذج محلي.",
     "stats": {
-      "stars": 120983,
-      "forks": 13531,
+      "stars": 120996,
+      "forks": 13533,
       "pushedAt": "2026-11-14T08:26:36Z",
       "archived": false,
-      "fetchedAt": "2026-11-14T11:43:16.890Z"
+      "fetchedAt": "2026-11-14T14:09:28.264Z"
     },
     "sources": [
       {
@@ -636,11 +636,11 @@
     "fullyFree": true,
     "freeNote": "التحويل الأساسي مجاني محلياً؛ خيارات Azure وOCR بالنماذج اختيارية ومدفوعة.",
     "stats": {
-      "stars": 195316,
-      "forks": 14748,
+      "stars": 195336,
+      "forks": 14749,
       "pushedAt": "2026-11-07T00:14:01Z",
       "archived": false,
-      "fetchedAt": "2026-11-14T11:43:16.890Z"
+      "fetchedAt": "2026-11-14T14:09:28.264Z"
     },
     "sources": [
       {

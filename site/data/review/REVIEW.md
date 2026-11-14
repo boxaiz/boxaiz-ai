@@ -1,6 +1,6 @@
 # قائمة المراجعة — BOXAIZ AI
 
-آخر تحديث: 2026-11-14 13:10 UTC
+آخر تحديث: 2026-11-14 14:10 UTC
 
 لا يُنشر أي عنصر من هذه القائمة آلياً. للنشر: أضفه إلى `site/src/data/catalog/` بعد التحقق من مصدره الرسمي. للرفض: أضفه إلى `site/data/review/rejected.json`.
 
@@ -13,33 +13,33 @@
 ## تغيّرات في المشاريع المنشورة (0)
 
 
-## مشاريع مرشحة (182) — أعلى 25
+## مشاريع مرشحة (200) — أعلى 25
 
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) ★263292 · MIT · Python — The agent that grows with you
-- [huggingface/transformers](https://github.com/huggingface/transformers) ★168962 · Apache-2.0 · Python — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. 
-- [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) ★143459 · MIT · Python — 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
-- [stablyai/orca](https://github.com/stablyai/orca) ★124692 · MIT · TypeScript — Orca lets you run a fleet of coding agents (e.g. Claude Code, Codex) with your own subscription. Available on desktop, mobile and remote runtime.
-- [paperclipai/paperclip](https://github.com/paperclipai/paperclip) ★113820 · MIT · TypeScript — The open-source app everyone uses to manage agents at work
-- [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) ★110350 · AGPL-3.0 · Python — VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
-- [vllm-project/vllm](https://github.com/vllm-project/vllm) ★96919 · Apache-2.0 · Python — A high-throughput and memory-efficient inference and serving engine for LLMs
-- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) ★84163 · Apache-2.0 · TypeScript — Write HTML. Render video. Built for agents.
-- [unslothai/unsloth](https://github.com/unslothai/unsloth) ★79480 · Apache-2.0 · Python — Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
-- [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) ★78764 · MIT · Python — Learn AI Engineering! Learn it. Build it. Ship it for others.
-- [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) ★53507 · AGPL-3.0 · TypeScript — Your AI workspace for models, agents, and productivity.
-- [mudler/LocalAI](https://github.com/mudler/LocalAI) ★50364 · MIT · Go — LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.
-- [HKUDS/nanobot](https://github.com/HKUDS/nanobot) ★50076 · MIT · Python — Your lightweight open-source personal agent.
-- [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) ★41173 · MIT · Rust — An open-source coding agent for your terminal, written in Rust. It works with any model, can split one task across several agents, and every line of it is yours to read.
-- [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) ★40691 · MIT · Python — [EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation
-- [sgl-project/sglang](https://github.com/sgl-project/sglang) ★38857 · Apache-2.0 · Python — SGLang is a high-performance serving framework for large language models and multimodal models.
-- [yetone/magpie](https://github.com/yetone/magpie) ★36393 · MIT · Go — Every agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar.
-- [huggingface/diffusers](https://github.com/huggingface/diffusers) ★34919 · Apache-2.0 · Python — 🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch.
-- [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) ★30145 · Apache-2.0 · TypeScript — An open-source AI coding agent that lives in your terminal.
-- [invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI) ★29089 · Apache-2.0 · TypeScript — Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation for multiple commercial products.
-- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) ★22383 · AGPL-3.0 · Dart — dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
-- [jnMetaCode/agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh) ★22076 · MIT · Shell — 🎭 277 个即插即用的 AI 专家角色 — 支持 Claude Code/Cursor/Copilot 等 20 种工具，覆盖工程/设计/营销/金融等 20 个部门。含 64 个中国市场原创智能体（小红书/抖音/微信/飞书/钉钉/Qt 上位机/机械设计）。搭配编排器 agency-orchestrator，一句话即可让多位专家按 DAG 自动协作。
-- [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai) ★21205 · MIT · Python — How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.
-- [modelscope/FunASR](https://github.com/modelscope/FunASR) ★21023 · MIT · Python — Open-source speech recognition toolkit for training, inference, streaming ASR, VAD, punctuation, speaker diarization pipelines, and OpenAI-compatible/MCP serving.
-- [jianchang512/pyvideotrans](https://github.com/jianchang512/pyvideotrans) ★19740 · GPL-3.0 · Python — Translate the video from one language to another and embed dubbing & subtitles.
+- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) ★22425 (+42) · AGPL-3.0 · Dart — dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
+- [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) ★110387 (+37) · AGPL-3.0 · Python — VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
+- [stablyai/orca](https://github.com/stablyai/orca) ★124728 (+36) · MIT · TypeScript — Orca lets you run a fleet of coding agents (e.g. Claude Code, Codex) with your own subscription. Available on desktop, mobile and remote runtime.
+- [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) ★8313 (+29) · Apache-2.0 · Python — Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。
+- [yetone/magpie](https://github.com/yetone/magpie) ★36420 (+27) · MIT · Go — Every agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar.
+- [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) ★143481 (+22) · MIT · Python — 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
+- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) ★84180 (+17) · Apache-2.0 · TypeScript — Write HTML. Render video. Built for agents.
+- [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) ★30158 (+13) · Apache-2.0 · TypeScript — An open-source AI coding agent that lives in your terminal.
+- [kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director) ★6241 (+12) · MIT · JavaScript — Turn any script into viral, multi-style animated stickman videos for Faceless YouTube Channels. Automate visuals, voiceover, captions & SFX. 100% Free & Open-Source.
+- [flyl1u/fly-island](https://github.com/flyl1u/fly-island) ★667 (+8) · GPL-3.0 · TypeScript — A lightweight PC Dynamic Island that integrates QQ, WeChat, and email notifications, clipboard history, quick translation, a Codex status light, media controls, daily to-dos, and more. | 轻量的PC灵动岛，集成QQ、微信及邮箱通知、剪贴历史、快捷翻译、Agent状态灯、媒体控制、每日待办等功能
+- [ArcReel/ArcReel](https://github.com/ArcReel/ArcReel) ★6522 (+5) · AGPL-3.0 · Python — AI Agent 驱动的开源可自部署视频工作台：将小说与剧本转为角色、场景、道具资产、分镜、视频和剪映草稿，支持跨镜头一致性、多供应商与费用追踪 | Self-hosted AI video workspace for stories, storyboards and short-form video production
+- [nexu-io/openmotion](https://github.com/nexu-io/openmotion) ★9908 (+4) · Apache-2.0 · TypeScript — The open-source full-stack studio for Opus 5.5 motion video. Reverse engineering for any video. Code video with HTML: recreate, edit and render. BYOA + BYOK · Motion.md · Images, Video, Music & Voice.
+- [agentes-chat/agentes-chat](https://github.com/agentes-chat/agentes-chat) ★1372 (+4) · AGPL-3.0 · TypeScript — Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, routines, memory and approvals. Web, desktop and phone apps. Docker Compose + Postgres. AGPL-3.0.
+- [vllm-project/vllm](https://github.com/vllm-project/vllm) ★96922 (+3) · Apache-2.0 · Python — A high-throughput and memory-efficient inference and serving engine for LLMs
+- [jianchang512/pyvideotrans](https://github.com/jianchang512/pyvideotrans) ★19743 (+3) · GPL-3.0 · Python — Translate the video from one language to another and embed dubbing & subtitles.
+- [MakazhanAlpamys/Soup](https://github.com/MakazhanAlpamys/Soup) ★10538 (+3) · Apache-2.0 · Python — Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.
+- [anomalyco/hex](https://github.com/anomalyco/hex) ★6668 (+3) · MIT · Rust — Local voice dictation for mac, windows and linux
+- [techjarves/Portable-Local-Studio](https://github.com/techjarves/Portable-Local-Studio) ★2018 (+3) · MIT · JavaScript — Portable local AI studio for Windows, Linux, and macOS. Zero-setup GUI for Image Generation, GGUF LLMs, Text to Speech & Speech to Text
+- [huggingface/transformers](https://github.com/huggingface/transformers) ★168964 (+2) · Apache-2.0 · Python — 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. 
+- [invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI) ★29091 (+2) · Apache-2.0 · TypeScript — Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation for multiple commercial products.
+- [xerj-org/xerj](https://github.com/xerj-org/xerj) ★19061 (+2) · Apache-2.0 · Rust — AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.
+- [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) ★14650 (+2) · Apache-2.0 · TypeScript — Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps.  Supports Claude Code, Codex & 35+ coding agents.
+- [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) ★12192 (+2) · MIT · TypeScript — Open-source AI coworkers that each get a computer of their own: a browser, files and tools, with every action decided before it happens and recorded after. Bring any AG-UI agent.
+- [AtomicBot-ai/atomic-agent](https://github.com/AtomicBot-ai/atomic-agent) ★3667 (+2) · MIT · TypeScript — Atomic Agent is a local-first AI agent. Runs open-weight models on your own machine via llama.cpp.
+- [wquguru/cicada](https://github.com/wquguru/cicada) ★2256 (+2) · Apache-2.0 · Swift — 知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live subtitles, interpreting and meeting notes for any call or stream, on Mac, Windows, Linux and Android.
 
 ## أدوات مرشحة بحاجة للتحقق (464) — أحدث 25
 
@@ -71,12 +71,6 @@
 
 ## آخر التشغيلات
 
-- 2026-11-14 13:10 · watch-pricing · نجح · {"checked":13,"changed":0,"blocked":11}
-  - audacity-openvino: no pricing text found on https://www.audacityteam.org/download/openvino/ (page may need JavaScript)
-  - audacity-openvino: robots.txt disallows https://github.com/intel/openvino-plugins-ai-audacity
-  - n8n-self-hosted: robots.txt disallows https://github.com/n8n-io/n8n/blob/master/LICENSE.md
-  - chatgpt: robots.txt disallows https://chatgpt.com/pricing
-  - gemini: no pricing text found on https://gemini.google/subscriptions/ (page may need JavaScript)
-- 2026-11-14 13:09 · discover-tools · نجح · {"added":464,"candidates":464}
-- 2026-11-14 13:09 · discover-repos · نجح · {"added":182,"candidates":182}
-- 2026-11-14 13:06 · fetch-releases · نجح · {"added":81,"total":81}
+- 2026-11-14 14:10 · discover-repos · نجح · {"added":29,"candidates":200}
+- 2026-11-14 14:09 · fetch-releases · نجح · {"added":3,"total":84}
+- 2026-11-14 14:09 · refresh-github · نجح · {"updated":20,"total":20}
