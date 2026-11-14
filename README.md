@@ -33,7 +33,11 @@ npm run update:daily   # uses the free GitHub API (60 req/h without a token)
 
 ## Deploy
 
-The workflow builds the site and publishes `site/dist` to the **`deploy` branch**. Hostinger's Git integration (hPanel → Advanced → Git) pulls that branch into the subdomain folder of `ai.boxaiz.com`. The optional `HOSTINGER_DEPLOY_WEBHOOK` secret triggers that pull automatically.
+The workflow builds the site and uploads `site/dist` over **FTPS**. It uses an FTP account that Hostinger restricts to `domains/boxaiz.com/public_html/ai`, the folder of `ai.boxaiz.com`.
+
+- That account cannot reach any other site.
+- Only changed files are uploaded, and nothing is deleted.
+- Secrets live only in GitHub → Settings → Secrets → Actions: `FTP_SERVER`, `FTP_USERNAME`, `FTP_PASSWORD`.
 
 ## Editorial rules
 

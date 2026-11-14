@@ -3,6 +3,7 @@ name: Update catalog, build and deploy
 # Daily: GitHub numbers, releases, new rising repos, build + deploy.
 # Weekly (Mondays) or manual: pricing-page monitor and new-tool discovery.
 # Free: GitHub-hosted runner + GitHub REST API with the built-in GITHUB_TOKEN. No paid AI.
+# Deploy: FTP account restricted by Hostinger to /public_html/ai (ai.boxaiz.com) only.
 on:
   schedule:
     - cron: '15 3 * * *' # 03:15 UTC = 06:15 Amman
@@ -31,7 +32,7 @@ jobs:
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      HOSTINGER_WEBHOOK: ${{ secrets.HOSTINGER_DEPLOY_WEBHOOK }}
+      FTP_SERVER: ${{ secrets.FTP_SERVER }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -92,21 +93,24 @@ jobs:
             gh issue edit "$num" --body "$body"
           fi
 
-      # Deploy: publish the built site to the `deploy` branch. Hostinger's Git
-      # integration pulls that branch into the subdomain folder (webhook).
-      - name: Publish deploy branch
-        run: |
-          cd dist
-          git init -q -b deploy
-          git config user.name "boxaiz-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
-          git commit -q -m "deploy $(date -u +%FT%TZ) from ${GITHUB_SHA::7}"
-          git push -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" deploy
-      - name: Notify Hostinger (auto-deploy webhook)
-        if: env.HOSTINGER_WEBHOOK != ''
-        continue-on-error: true
-        run: curl -fsS -X POST "$HOSTINGER_WEBHOOK" -o /dev/null && echo "webhook sent"
+      # Deploy over FTP with an account that Hostinger locks to public_html/ai only:
+      # it cannot see or change boxaiz.com or any other site. Credentials live only in
+      # the repo's Actions secrets (FTP_SERVER, FTP_USERNAME, FTP_PASSWORD).
+      # Only changed files are uploaded; nothing outside the build is deleted.
+      - name: Deploy to ai.boxaiz.com (FTP, ai folder only)
+        if: env.FTP_SERVER != ''
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          local-dir: site/dist/
+          server-dir: ./
+          dangerous-clean-slate: false
+      - name: Deploy skipped
+        if: env.FTP_SERVER == ''
+        run: echo "::warning::FTP secrets are not set yet; site built and checked but not deployed."
 
       - name: Summary
         if: always()
