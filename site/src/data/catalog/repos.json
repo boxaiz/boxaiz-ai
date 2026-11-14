@@ -1,0 +1,654 @@
+[
+  {
+    "id": "horizon",
+    "fullName": "Thysrael/Horizon",
+    "url": "https://github.com/Thysrael/Horizon",
+    "category": "agents-automation",
+    "description": "نظام يجمع الأخبار التقنية من مصادر كثيرة، ويقيّم أهميتها، ويزيل المكرر، ويكتب ملخصات بالذكاء الاصطناعي. هو المحرك الذي سيعتمد عليه هذا الموقع.",
+    "language": "Python",
+    "license": "MIT",
+    "licenseNote": null,
+    "install": "git clone https://github.com/Thysrael/Horizon.git\ncd Horizon\nuv sync",
+    "installNote": "يحتاج Python 3.11 أو أحدث. بعد التثبيت شغّل uv run horizon-wizard لضبط الإعدادات.",
+    "hardware": "لا يحتاج بطاقة رسوميات، لأن التلخيص يتم عبر مزوّد نماذج.",
+    "gpu": "none",
+    "paidApi": "optional",
+    "fullyFree": true,
+    "freeNote": "يحتاج مزوّد نماذج: مفتاح API مدفوع، أو اشتراك ChatGPT عبر تسجيل الدخول، أو نموذج محلي عبر Ollama الذي يدعمه في إعداداته.",
+    "stats": {
+      "stars": 14163,
+      "forks": 2039,
+      "pushedAt": "2026-11-14T00:02:07Z",
+      "archived": false,
+      "fetchedAt": "2026-11-14T11:43:16.890Z"
+    },
+    "sources": [
+      {
+        "url": "https://github.com/Thysrael/Horizon#readme",
+        "note": "التثبيت ومزوّدو النماذج"
+      },
+      {
+        "url": "https://github.com/Thysrael/Horizon/blob/main/src/models.py",
+        "note": "قائمة المزوّدين تتضمن Ollama"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14"
+  },
+  {
+    "id": "ollama",
+    "fullName": "ollama/ollama",
+    "url": "https://github.com/ollama/ollama",
+    "category": "local-llm",
+    "description": "أسهل طريقة لتنزيل النماذج اللغوية المفتوحة وتشغيلها على جهازك، مع واجهة برمجية محلية تستخدمها تطبيقات أخرى.",
+    "language": "Go",
+    "license": "MIT",
+    "licenseNote": null,
+    "install": "curl -fsSL https://ollama.com/install.sh | sh",
+    "installNote": "على ويندوز: irm https://ollama.com/install.ps1 | iex",
+    "hardware": "يعتمد على حجم النموذج الذي تختاره.",
+    "gpu": "optional",
+    "paidApi": "no",
+    "fullyFree": true,
+    "freeNote": null,
+    "stats": {
+      "stars": 186934,
+      "forks": 19080,
+      "pushedAt": "2026-11-14T00:00:10Z",
+      "archived": false,
+      "fetchedAt": "2026-11-14T11:43:16.890Z"
+    },
+    "sources": [
+      {
+        "url": "https://github.com/ollama/ollama#readme",
+        "note": "أوامر التثبيت"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14"
+  },
+  {
+    "id": "llama-cpp",
+    "fullName": "ggml-org/llama.cpp",
+    "url": "https://github.com/ggml-org/llama.cpp",
+    "category": "local-llm",
+    "description": "محرك سريع لتشغيل النماذج اللغوية محلياً بلغة C/C++، وعليه تُبنى أدوات كثيرة لتشغيل النماذج على الأجهزة الشخصية.",
+    "language": "C++",
+    "license": "MIT",
+    "licenseNote": null,
+    "install": "curl -LsSf https://llama.app/install.sh | sh",
+    "installNote": "على ويندوز: irm https://llama.app/install.ps1 | iex",
+    "hardware": "يعمل على المعالج، ويدعم تسريع بطاقات NVIDIA وAMD وIntel وApple، ويوزّع النماذج الكبيرة بين المعالج وبطاقة الرسوميات.",
+    "gpu": "optional",
+    "paidApi": "no",
+    "fullyFree": true,
+    "freeNote": null,
+    "stats": {
+      "stars": 134969,
+      "forks": 25591,
+      "pushedAt": "2026-11-14T08:58:39Z",
+      "archived": false,
+      "fetchedAt": "2026-11-14T11:43:16.890Z"
+    },
+    "sources": [
+      {
+        "url": "https://github.com/ggml-org/llama.cpp#readme",
+        "note": "التثبيت ودعم العتاد"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14"
+  },
+  {
+    "id": "open-webui",
+    "fullName": "open-webui/open-webui",
+    "url": "https://github.com/open-webui/open-webui",
+    "category": "local-llm",
+    "description": "واجهة محادثة تشبه ChatGPT تعمل على خادمك، وتتصل بالنماذج المحلية عبر Ollama أو بمزوّدين متوافقين مع OpenAI.",
+    "language": "Svelte",
+    "license": "Open WebUI License",
+    "licenseNote": "رخصة خاصة مبنية على BSD مع شروط إضافية؛ راجع ملف LICENSE قبل إعادة التوزيع.",
+    "install": "pip install open-webui",
+    "installNote": "يتطلب Python 3.12، أو التشغيل عبر Docker حسب README.",
+    "hardware": "الواجهة نفسها خفيفة؛ متطلبات النماذج تعتمد على النموذج المستخدم.",
+    "gpu": "optional",
+    "paidApi": "optional",
+    "fullyFree": true,
+    "freeNote": "مجانية بالكامل مع نماذج محلية، ومفاتيح المزوّدين السحابية اختيارية.",
+    "stats": {
+      "stars": 158627,
+      "forks": 23062,
+      "pushedAt": "2026-11-14T10:53:12Z",
+      "archived": false,
+      "fetchedAt": "2026-11-14T11:43:16.890Z"
+    },
+    "sources": [
+      {
+        "url": "https://github.com/open-webui/open-webui#readme",
+        "note": "التثبيت"
+      },
+      {
+        "url": "https://github.com/open-webui/open-webui/blob/main/LICENSE",
+        "note": "نص الرخصة"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14"
+  },
+  {
+    "id": "comfyui",
+    "fullName": "Comfy-Org/ComfyUI",
+    "url": "https://github.com/Comfy-Org/ComfyUI",
+    "category": "image-video",
+    "description": "واجهة عُقد مرئية لتوليد الصور والفيديو والصوت بالنماذج المفتوحة على جهازك، بتحكم كامل في كل خطوة.",
+    "language": "Python",
+    "license": "GPL-3.0",
+    "licenseNote": null,
+    "install": "pip install comfy-cli\ncomfy install",
+    "installNote": "يتوفر أيضاً تطبيق سطح مكتب ونسخة محمولة لويندوز.",
+    "hardware": "حسب README: يشغّل أكبر النماذج المفتوحة بذاكرة رسوميات من 4GB وذاكرة 8GB، ويعمل مع NVIDIA وAMD وIntel وApple.",
+    "gpu": "required",
+    "paidApi": "no",
+    "fullyFree": true,
+    "freeNote": "الخدمة السحابية اختيارية ومدفوعة؛ التشغيل المحلي مجاني.",
+    "stats": {
+      "stars": 146756,
+      "forks": 17504,
+      "pushedAt": "2026-11-14T08:15:39Z",
+      "archived": false,
+      "fetchedAt": "2026-11-14T11:43:16.890Z"
+    },
+    "sources": [
+      {
+        "url": "https://github.com/Comfy-Org/ComfyUI#readme",
+        "note": "التثبيت ومتطلبات الذاكرة"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14"
+  },
+  {
+    "id": "sd-webui",
+    "fullName": "AUTOMATIC1111/stable-diffusion-webui",
+    "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+    "category": "image-video",
+    "description": "واجهة ويب كلاسيكية لتوليد الصور بنماذج Stable Diffusion محلياً، مع إضافات كثيرة من المجتمع.",
+    "language": "Python",
+    "license": "AGPL-3.0",
+    "licenseNote": null,
+    "install": "حزمة sd.webui.zip لويندوز مع NVIDIA من صفحة الإصدارات، أو التثبيت التلقائي بعد تثبيت Python 3.10.6 وGit",
+    "installNote": "README يشترط Python 3.10.6 لأن الإصدارات الأحدث لا تدعم torch.",
+    "hardware": "يدعم بطاقات رسوميات بذاكرة 4GB (مع تقارير عن عمله على 2GB)، وNVIDIA هي الموصى بها.",
+    "gpu": "required",
+    "paidApi": "no",
+    "fullyFree": true,
+    "freeNote": null,
+    "stats": {
+      "stars": 165312,
+      "forks": 31136,
+      "pushedAt": "2026-03-02T07:00:53Z",
+      "archived": false,
+      "fetchedAt": "2026-11-14T11:43:16.890Z"
+    },
+    "sources": [
+      {
+        "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui#readme",
+        "note": "التثبيت ومتطلبات بطاقة الرسوميات"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14"
+  },
+  {
+    "id": "krita-ai-diffusion",
+    "fullName": "Acly/krita-ai-diffusion",
+    "url": "https://github.com/Acly/krita-ai-diffusion",
+    "category": "image-video",
+    "description": "إضافة لبرنامج الرسم Krita تولّد الصور وتعدّلها وتكملها بالذكاء الاصطناعي داخل لوحة الرسم.",
+    "language": "Python",
+    "license": "GPL-3.0",
+    "licenseNote": null,
+    "install": "ثبّت Krita 5.2 أو أحدث، ونزّل ملف ZIP للإضافة من صفحة الإصدارات، ثم استورده من Tools ‹ Scripts ‹ Import Python Plugin from File",
+    "installNote": null,
+    "hardware": "للتشغيل المحلي: بطاقة NVIDIA بذاكرة 6GB على الأقل، وتدعم AMD وIntel؛ المعالج وحده مدعوم لكنه بطيء جداً.",
+    "gpu": "required",
+    "paidApi": "no",
+    "fullyFree": true,
+    "freeNote": null,
+    "stats": {
+      "stars": 10896,
+      "forks": 663,
+      "pushedAt": "2026-11-06T14:32:51Z",
+      "archived": false,
+      "fetchedAt": "2026-11-14T11:43:16.890Z"
+    },
+    "sources": [
+      {
+        "url": "https://github.com/Acly/krita-ai-diffusion#readme",
+        "note": "التثبيت ومتطلبات العتاد"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14"
+  },
+  {
+    "id": "wan2-2",
+    "fullName": "Wan-Video/Wan2.2",
+    "url": "https://github.com/Wan-Video/Wan2.2",
+    "category": "image-video",
+    "description": "نماذج مفتوحة لتوليد الفيديو من النص أو الصورة، ومنها نموذج 5B يولّد فيديو بدقة 720p.",
+    "language": "Python",
+    "license": "Apache-2.0",
+    "licenseNote": null,
+    "install": "git clone https://github.com/Wan-Video/Wan2.2.git\ncd Wan2.2\npip install -r requirements.txt",
+    "installNote": "تُنزَّل أوزان النماذج بشكل منفصل حسب README.",
+    "hardware": "حسب README: نموذج 5B يعمل على بطاقات استهلاكية مثل 4090؛ النماذج الأكبر مصممة لعدة بطاقات.",
+    "gpu": "required",
+    "paidApi": "no",
+    "fullyFree": true,
+    "freeNote": "مجاني لكنه يحتاج بطاقة رسوميات قوية جداً.",
+    "stats": {
+      "stars": 18640,
+      "forks": 2480,
+      "pushedAt": "2026-09-21T06:16:22Z",
+      "archived": false,
+      "fetchedAt": "2026-11-14T11:43:16.890Z"
+    },
+    "sources": [
+      {
+        "url": "https://github.com/Wan-Video/Wan2.2#readme",
+        "note": "التثبيت ومتطلبات بطاقة الرسوميات"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14"
+  },
+  {
+    "id": "whisper",
+    "fullName": "openai/whisper",
+    "url": "https://github.com/openai/whisper",
+    "category": "speech-audio",
+    "description": "نموذج OpenAI المفتوح للتعرف على الكلام وتفريغه نصاً بلغات متعددة، وترجمته إلى الإنجليزية.",
+    "language": "Python",
+    "license": "MIT",
+    "licenseNote": null,
+    "install": "pip install -U openai-whisper",
+    "installNote": "يحتاج أداة ffmpeg مثبتة على النظام.",
+    "hardware": "حسب README: من نحو 1GB من ذاكرة الرسوميات لأصغر النماذج، وتزداد مع حجم النموذج.",
+    "gpu": "optional",
+    "paidApi": "no",
+    "fullyFree": true,
+    "freeNote": null,
+    "stats": {
+      "stars": 112686,
+      "forks": 13669,
+      "pushedAt": "2026-08-31T17:19:19Z",
+      "archived": false,
+      "fetchedAt": "2026-11-14T11:43:16.890Z"
+    },
+    "sources": [
+      {
+        "url": "https://github.com/openai/whisper#readme",
+        "note": "التثبيت وجدول أحجام النماذج والذاكرة"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14"
+  },
+  {
+    "id": "whisper-cpp",
+    "fullName": "ggml-org/whisper.cpp",
+    "url": "https://github.com/ggml-org/whisper.cpp",
+    "category": "speech-audio",
+    "description": "نسخة خفيفة وسريعة من Whisper بلغة C/C++ تفرّغ الكلام على المعالج دون بطاقة رسوميات.",
+    "language": "C++",
+    "license": "MIT",
+    "licenseNote": null,
+    "install": "git clone https://github.com/ggml-org/whisper.cpp.git\ncd whisper.cpp\nsh ./models/download-ggml-model.sh base.en",
+    "installNote": "ثم تُبنى الأداة حسب تعليمات README.",
+    "hardware": "يدعم التشغيل على المعالج فقط، مع تسريع اختياري لبطاقات NVIDIA وAMD وApple.",
+    "gpu": "optional",
+    "paidApi": "no",
+    "fullyFree": true,
+    "freeNote": null,
+    "stats": {
+      "stars": 55184,
+      "forks": 6300,
+      "pushedAt": "2026-11-13T07:04:38Z",
+      "archived": false,
+      "fetchedAt": "2026-11-14T11:43:16.890Z"
+    },
+    "sources": [
+      {
+        "url": "https://github.com/ggml-org/whisper.cpp#readme",
+        "note": "التثبيت ودعم المعالج"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14"
+  },
+  {
+    "id": "buzz",
+    "fullName": "chidiwilliams/buzz",
+    "url": "https://github.com/chidiwilliams/buzz",
+    "category": "speech-audio",
+    "description": "برنامج سطح مكتب يفرّغ الصوت ويترجمه على جهازك دون إنترنت، بواجهة سهلة مبنية على Whisper.",
+    "language": "Python",
+    "license": "MIT",
+    "licenseNote": null,
+    "install": "flatpak install flathub io.github.chidiwilliams.Buzz",
+    "installNote": "لويندوز وماك: ملفات التثبيت من SourceForge، وهي غير موقّعة فيظهر تحذير عند التثبيت.",
+    "hardware": "يعمل على المعالج، مع تسريع اختياري لبطاقات NVIDIA وتسريع Vulkan على معظم البطاقات.",
+    "gpu": "optional",
+    "paidApi": "no",
+    "fullyFree": true,
+    "freeNote": null,
+    "stats": {
+      "stars": 22768,
+      "forks": 1681,
+      "pushedAt": "2026-11-09T07:32:55Z",
+      "archived": false,
+      "fetchedAt": "2026-11-14T11:43:16.890Z"
+    },
+    "sources": [
+      {
+        "url": "https://github.com/chidiwilliams/buzz#readme",
+        "note": "التثبيت والتسريع"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14"
+  },
+  {
+    "id": "chatterbox",
+    "fullName": "resemble-ai/chatterbox",
+    "url": "https://github.com/resemble-ai/chatterbox",
+    "category": "speech-audio",
+    "description": "نماذج مفتوحة لتحويل النص إلى كلام واستنساخ الأصوات، منها نسخة متعددة اللغات تدعم أكثر من 23 لغة.",
+    "language": "Python",
+    "license": "MIT",
+    "licenseNote": null,
+    "install": "pip install chatterbox-tts",
+    "installNote": null,
+    "hardware": "نموذج Nano يعمل على المعالج بسرعة 3 أضعاف الزمن الحقيقي على 8 أنوية، والنماذج الأخرى أسرع مع بطاقة رسوميات.",
+    "gpu": "optional",
+    "paidApi": "no",
+    "fullyFree": true,
+    "freeNote": "لم نتحقق من وجود العربية ضمن اللغات المدعومة.",
+    "stats": {
+      "stars": 27804,
+      "forks": 3745,
+      "pushedAt": "2026-11-04T18:48:12Z",
+      "archived": false,
+      "fetchedAt": "2026-11-14T11:43:16.890Z"
+    },
+    "sources": [
+      {
+        "url": "https://github.com/resemble-ai/chatterbox#readme",
+        "note": "النماذج والتثبيت والتشغيل على المعالج"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14"
+  },
+  {
+    "id": "piper",
+    "fullName": "OHF-Voice/piper1-gpl",
+    "url": "https://github.com/OHF-Voice/piper1-gpl",
+    "category": "speech-audio",
+    "description": "محرك سريع لتحويل النص إلى كلام يعمل محلياً بالكامل، وهو الامتداد النشط لمشروع Piper الأصلي المؤرشف.",
+    "language": "C++",
+    "license": "GPL-3.0",
+    "licenseNote": null,
+    "install": "pip install piper-tts",
+    "installNote": null,
+    "hardware": "README لا يحدد متطلبات العتاد.",
+    "gpu": "none",
+    "paidApi": "no",
+    "fullyFree": true,
+    "freeNote": null,
+    "stats": {
+      "stars": 6282,
+      "forks": 626,
+      "pushedAt": "2026-11-13T20:31:21Z",
+      "archived": false,
+      "fetchedAt": "2026-11-14T11:43:16.890Z"
+    },
+    "sources": [
+      {
+        "url": "https://github.com/OHF-Voice/piper1-gpl#readme",
+        "note": "الوصف والتثبيت"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14"
+  },
+  {
+    "id": "audiocraft",
+    "fullName": "facebookresearch/audiocraft",
+    "url": "https://github.com/facebookresearch/audiocraft",
+    "category": "speech-audio",
+    "description": "مكتبة Meta لتوليد الموسيقى والأصوات، وتتضمن نموذج MusicGen لتوليد الموسيقى من وصف نصي.",
+    "language": "Jupyter Notebook",
+    "license": "MIT",
+    "licenseNote": "الكود برخصة MIT، لكن أوزان النماذج برخصة CC-BY-NC 4.0 غير التجارية.",
+    "install": "python -m pip install 'torch==2.1.0'\npython -m pip install -U audiocraft",
+    "installNote": null,
+    "hardware": "لم نتحقق من متطلبات العتاد في README.",
+    "gpu": "optional",
+    "paidApi": "no",
+    "fullyFree": true,
+    "freeNote": "مجاني للاستخدام غير التجاري فقط بسبب رخصة الأوزان.",
+    "stats": {
+      "stars": 23869,
+      "forks": 2712,
+      "pushedAt": "2026-03-03T21:50:32Z",
+      "archived": false,
+      "fetchedAt": "2026-11-14T11:43:16.890Z"
+    },
+    "sources": [
+      {
+        "url": "https://github.com/facebookresearch/audiocraft#readme",
+        "note": "التثبيت ورخصة الأوزان"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14"
+  },
+  {
+    "id": "uvr",
+    "fullName": "Anjok07/ultimatevocalremovergui",
+    "url": "https://github.com/Anjok07/ultimatevocalremovergui",
+    "category": "speech-audio",
+    "description": "برنامج لفصل صوت المغني عن الموسيقى أو فصل الآلات عن بعضها بنماذج ذكاء اصطناعي.",
+    "language": "Python",
+    "license": "MIT",
+    "licenseNote": null,
+    "install": "مثبّت ويندوز UVR_v5.6.0_setup.exe من صفحة الإصدارات",
+    "installNote": "التشغيل من الكود المصدري يحتاج Python و ffmpeg حسب README.",
+    "hardware": "يعمل على المعالج، وبطاقات NVIDIA المتوافقة تسرّعه.",
+    "gpu": "optional",
+    "paidApi": "no",
+    "fullyFree": true,
+    "freeNote": null,
+    "stats": {
+      "stars": 27146,
+      "forks": 2081,
+      "pushedAt": "2026-10-06T22:39:26Z",
+      "archived": false,
+      "fetchedAt": "2026-11-14T11:43:16.890Z"
+    },
+    "sources": [
+      {
+        "url": "https://github.com/Anjok07/ultimatevocalremovergui#readme",
+        "note": "التثبيت وتسريع NVIDIA"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14"
+  },
+  {
+    "id": "upscayl",
+    "fullName": "upscayl/upscayl",
+    "url": "https://github.com/upscayl/upscayl",
+    "category": "image-video",
+    "description": "برنامج مجاني لتكبير الصور وتحسين دقتها بالذكاء الاصطناعي على ويندوز وماك ولينكس.",
+    "language": "TypeScript",
+    "license": "AGPL-3.0",
+    "licenseNote": null,
+    "install": "brew install --cask upscayl",
+    "installNote": "لويندوز ولينكس: نزّل الملف المناسب من صفحة الإصدارات.",
+    "hardware": "يحتاج بطاقة رسوميات تدعم Vulkan، وكثير من البطاقات المدمجة لا تعمل.",
+    "gpu": "required",
+    "paidApi": "no",
+    "fullyFree": true,
+    "freeNote": null,
+    "stats": {
+      "stars": 52541,
+      "forks": 2754,
+      "pushedAt": "2026-10-05T19:13:12Z",
+      "archived": false,
+      "fetchedAt": "2026-11-14T11:43:16.890Z"
+    },
+    "sources": [
+      {
+        "url": "https://github.com/upscayl/upscayl#readme",
+        "note": "التثبيت ومتطلب Vulkan"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14"
+  },
+  {
+    "id": "anything-llm",
+    "fullName": "Mintplex-Labs/anything-llm",
+    "url": "https://github.com/Mintplex-Labs/anything-llm",
+    "category": "documents",
+    "description": "تطبيق متكامل للمحادثة مع مستنداتك ووكلاء الذكاء الاصطناعي، ويعمل محلياً افتراضياً.",
+    "language": "JavaScript",
+    "license": "MIT",
+    "licenseNote": null,
+    "install": "نزّل تطبيق سطح المكتب من anythingllm.com/download، أو شغّله عبر Docker",
+    "installNote": null,
+    "hardware": "محرك النماذج المدمج يعمل على المعالج أو بطاقة الرسوميات (NVIDIA، وAMD وIntel عبر Vulkan).",
+    "gpu": "optional",
+    "paidApi": "optional",
+    "fullyFree": true,
+    "freeNote": "يعمل بنماذج محلية مجاناً، ويمكن ربطه بمزوّدين مدفوعين اختيارياً.",
+    "stats": {
+      "stars": 68266,
+      "forks": 7704,
+      "pushedAt": "2026-11-13T22:55:56Z",
+      "archived": false,
+      "fetchedAt": "2026-11-14T11:43:16.890Z"
+    },
+    "sources": [
+      {
+        "url": "https://github.com/Mintplex-Labs/anything-llm#readme",
+        "note": "التنزيل والمحرك المحلي والمزوّدون"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14"
+  },
+  {
+    "id": "jan",
+    "fullName": "janhq/jan",
+    "url": "https://github.com/janhq/jan",
+    "category": "local-llm",
+    "description": "تطبيق سطح مكتب لتنزيل النماذج المفتوحة وتشغيلها بخصوصية كاملة، مع خادم محلي متوافق مع OpenAI.",
+    "language": "Rust",
+    "license": "Apache-2.0",
+    "licenseNote": "واجهة GitHub لا تتعرف على الرخصة، لكن ملف LICENSE ينص على Apache 2.0.",
+    "install": "نزّل التطبيق من jan.ai أو من صفحة الإصدارات على GitHub",
+    "installNote": null,
+    "hardware": "يدعم التشغيل على المعالج، وتسريع Vulkan وMetal وCUDA وROCm.",
+    "gpu": "optional",
+    "paidApi": "optional",
+    "fullyFree": true,
+    "freeNote": "النماذج المحلية مجانية، والربط بالمزوّدين السحابيين اختياري.",
+    "stats": {
+      "stars": 45718,
+      "forks": 3173,
+      "pushedAt": "2026-11-14T02:53:25Z",
+      "archived": false,
+      "fetchedAt": "2026-11-14T11:43:16.890Z"
+    },
+    "sources": [
+      {
+        "url": "https://github.com/janhq/jan#readme",
+        "note": "التنزيل والمزايا والمحركات"
+      },
+      {
+        "url": "https://github.com/janhq/jan/blob/main/LICENSE",
+        "note": "Apache 2.0"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14"
+  },
+  {
+    "id": "browser-use",
+    "fullName": "browser-use/browser-use",
+    "url": "https://github.com/browser-use/browser-use",
+    "category": "agents-automation",
+    "description": "مكتبة مفتوحة تجعل نموذج الذكاء الاصطناعي يتحكم في متصفح حقيقي لإنجاز المهام على المواقع.",
+    "language": "Python",
+    "license": "MIT",
+    "licenseNote": null,
+    "install": "pip install 'browser-use==1.0.5'",
+    "installNote": "README يحدد هذا الإصدار وقت التحقق.",
+    "hardware": "متصفح Chrome أو Chromium أو Edge محلي.",
+    "gpu": "none",
+    "paidApi": "optional",
+    "fullyFree": true,
+    "freeNote": "يحتاج نموذجاً: مفتاح OpenAI أو Anthropic أو Google، أو أي خادم متوافق مع OpenAI مثل نموذج محلي.",
+    "stats": {
+      "stars": 120983,
+      "forks": 13531,
+      "pushedAt": "2026-11-14T08:26:36Z",
+      "archived": false,
+      "fetchedAt": "2026-11-14T11:43:16.890Z"
+    },
+    "sources": [
+      {
+        "url": "https://github.com/browser-use/browser-use#readme",
+        "note": "التثبيت والنماذج المدعومة"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14"
+  },
+  {
+    "id": "markitdown",
+    "fullName": "microsoft/markitdown",
+    "url": "https://github.com/microsoft/markitdown",
+    "category": "documents",
+    "description": "أداة من Microsoft تحوّل ملفات PDF وWord وPowerPoint وغيرها إلى Markdown نظيف لتغذية النماذج اللغوية.",
+    "language": "Python",
+    "license": "MIT",
+    "licenseNote": null,
+    "install": "pip install 'markitdown[all]'",
+    "installNote": null,
+    "hardware": "التحويل الأساسي يستخدم موارد الجهاز فقط.",
+    "gpu": "none",
+    "paidApi": "optional",
+    "fullyFree": true,
+    "freeNote": "التحويل الأساسي مجاني محلياً؛ خيارات Azure وOCR بالنماذج اختيارية ومدفوعة.",
+    "stats": {
+      "stars": 195316,
+      "forks": 14748,
+      "pushedAt": "2026-11-07T00:14:01Z",
+      "archived": false,
+      "fetchedAt": "2026-11-14T11:43:16.890Z"
+    },
+    "sources": [
+      {
+        "url": "https://github.com/microsoft/markitdown#readme",
+        "note": "التثبيت وجدول التكلفة"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14"
+  }
+]

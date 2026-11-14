@@ -1,0 +1,97 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import RepoCard from '../../components/RepoCard.astro';
+import { repos, repoCategoryName, full, type Repo } from '../../data/extras';
+import { formatDate, relative } from '../../lib/format';
+
+export function getStaticPaths() {
+  return repos.map((r) => ({ params: { id: r.id }, props: { repo: r } }));
+}
+const { repo } = Astro.props as { repo: Repo };
+const s = repo.stats!;
+const related = repos.filter((r) => r.id !== repo.id && r.category === repo.category).slice(0, 4);
+const [owner, name] = repo.fullName.split('/');
+const gpuText = { none: 'لا يحتاجها', optional: 'اختيارية للتسريع', required: 'مطلوبة' }[repo.gpu];
+const apiText = { no: 'لا يحتاج', optional: 'اختياري (يعمل بنموذج محلي أيضاً)', required: 'يحتاج' }[repo.paidApi];
+---
+<Base title={repo.fullName} description={repo.description} active="github">
+  <PageHead title={name} lead={repo.description} crumbs={[{ href: 'github', label: 'مشاريع GitHub' }]}>
+    <span slot="eyebrow" class="badge free">{repo.paidApi === 'no' ? 'مجاني بالكامل ومفتوح المصدر' : 'مجاني · API اختياري'}</span>
+    <p class="owner mono">{owner}/{name}</p>
+    <div class="acts">
+      <a class="btn solid" href={repo.url} target="_blank" rel="noopener nofollow">فتح المستودع على GitHub</a>
+    </div>
+  </PageHead>
+
+  <section class="container detail">
+    <div class="nums">
+      <div><b class="latin">{full(s.stars)}</b><span>نجمة</span></div>
+      <div><b class="latin">{full(s.forks)}</b><span>تفرّع</span></div>
+      <div><b>{relative(s.pushedAt)}</b><span>آخر تحديث</span></div>
+      <div><b class="latin">{repo.license}</b><span>الرخصة</span></div>
+    </div>
+    <p class="muted small center">الأرقام من GitHub API بتاريخ {formatDate(s.fetchedAt)}، وتُحدَّث لاحقاً.</p>
+
+    <h2>طريقة التثبيت</h2>
+    <pre class="code"><code>{repo.install}</code></pre>
+    {repo.installNote && <p class="note">{repo.installNote}</p>}
+
+    <dl class="facts">
+      <div><dt>المجال</dt><dd>{repoCategoryName[repo.category]}</dd></div>
+      <div><dt>متطلبات الجهاز</dt><dd>{repo.hardware}</dd></div>
+      <div><dt>بطاقة الرسوميات</dt><dd>{gpuText}</dd></div>
+      <div><dt>API مدفوع؟</dt><dd>{apiText}</dd></div>
+      <div><dt>مجاني بالكامل؟</dt><dd>{repo.fullyFree ? 'نعم' : 'لا'}{repo.freeNote && <span class="sub">{repo.freeNote}</span>}</dd></div>
+      {repo.licenseNote && <div><dt>ملاحظة الرخصة</dt><dd>{repo.licenseNote}</dd></div>}
+      {repo.language && <div><dt>لغة البرمجة</dt><dd class="latin">{repo.language}</dd></div>}
+      <div><dt>آخر تحقق</dt><dd>{formatDate(repo.verifiedAt)}</dd></div>
+    </dl>
+
+    <h2>مصادر التحقق</h2>
+    <ul class="sources">
+      {repo.sources.map((src) => <li><a href={src.url} target="_blank" rel="noopener nofollow" class="latin">{src.url.replace(/^https?:\/\//, '')}</a><span>{src.note}</span></li>)}
+    </ul>
+    <p class="muted small">المشروع ملك لأصحابه ويخضع لرخصته. الوصف العربي من صياغتنا اعتماداً على README.</p>
+  </section>
+
+  {related.length > 0 && (
+    <section class="section">
+      <div class="container">
+        <header class="sec-head"><h2>مشاريع من المجال نفسه</h2></header>
+        <div class="grid-4">{related.map((r) => <RepoCard repo={r} />)}</div>
+      </div>
+    </section>
+  )}
+</Base>
+<style>
+  .owner { margin-top: 12px !important; font-size: 14px !important; color: var(--ink-3) !important; }
+  .acts { margin-top: 24px; display: flex; gap: 12px; justify-content: center; }
+  .detail { max-width: 760px; padding-bottom: 72px; }
+  .nums { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border: 1px solid var(--line); border-radius: var(--r-card); }
+  .nums > div { padding: 18px 12px; text-align: center; display: flex; flex-direction: column; gap: 2px; }
+  .nums > div + div { border-inline-start: 1px solid var(--line); }
+  .nums b { font-size: 20px; font-weight: 600; overflow-wrap: anywhere; }
+  .nums span { font-size: 13px; color: var(--ink-3); }
+  .center { text-align: center; }
+  .detail h2 { font-size: 21px; margin: 36px 0 12px; }
+  .code { margin: 0; direction: ltr; text-align: left; background: var(--raised); border-radius: var(--r-card); padding: 16px 18px; overflow-x: auto; font-family: var(--font-mono); font-size: 14px; line-height: 1.7; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .note { margin-top: 10px; font-size: 15px; color: var(--ink-2); }
+  .facts { margin: 36px 0 0; border-top: 1px solid var(--line); }
+  .facts > div { display: grid; grid-template-columns: 150px 1fr; gap: 16px; padding: 13px 0; border-bottom: 1px solid var(--line); font-size: 15.5px; }
+  dt { color: var(--ink-3); }
+  dd { margin: 0; line-height: 1.85; }
+  dd.latin { text-align: right; }
+  .sub { display: block; font-size: 14px; color: var(--ink-3); }
+  .sources { list-style: none; margin: 0; padding: 0; }
+  .sources li { display: flex; flex-direction: column; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .sources a { color: var(--accent); font-size: 14px; direction: ltr; text-align: right; overflow-wrap: anywhere; }
+  .sources span { font-size: 14px; color: var(--ink-3); }
+  .small { font-size: 13.5px; margin-top: 14px; }
+  @media (max-width: 640px) {
+    .nums { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .nums > div:nth-child(3) { border-inline-start: 0; }
+    .nums > div:nth-child(n + 3) { border-top: 1px solid var(--line); }
+    .facts > div { grid-template-columns: 1fr; gap: 2px; }
+  }
+</style>

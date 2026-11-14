@@ -1,0 +1,77 @@
+---
+// Client-side filtering for any [data-filters] block on the page.
+// Pills:   [data-group="cat"] > button[data-value]      (value "" = all)
+// Selects: select[data-select="lang"]                   (value "" = all)
+// Search:  input[data-search]                           (Arabic-normalised, all words must match)
+// Items:   [data-item] with data-cat / data-lang / … and data-text
+// Output:  [data-count], [data-empty]
+// State is mirrored to the URL (?q=…&cat=…) so filtered views can be shared.
+---
+<script is:inline>
+  (() => {
+    const norm = (s) => (s || '').toLowerCase()
+      .replace(/[ً-ْٰـ]/g, '')
+      .replace(/[إأآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/ؤ/g, 'و').replace(/ئ/g, 'ي');
+    document.querySelectorAll('[data-filters]').forEach((root) => {
+      const items = [...root.querySelectorAll('[data-item]')];
+      const search = root.querySelector('[data-search]');
+      const groups = [...root.querySelectorAll('[data-group]')];
+      const selects = [...root.querySelectorAll('[data-select]')];
+      const count = root.querySelector('[data-count]');
+      const empty = root.querySelector('[data-empty]');
+      const sync = root.hasAttribute('data-url');
+      const state = {};
+      const params = new URLSearchParams(location.search);
+
+      groups.forEach((g) => {
+        const key = g.dataset.group;
+        const initial = sync ? params.get(key) || '' : '';
+        state[key] = initial;
+        g.querySelectorAll('[data-value]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.value === initial)));
+        g.addEventListener('click', (e) => {
+          const b = e.target.closest('[data-value]');
+          if (!b) return;
+          state[key] = b.dataset.value;
+          g.querySelectorAll('[data-value]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+          apply();
+        });
+      });
+      selects.forEach((s) => {
+        const key = s.dataset.select;
+        if (sync && params.get(key)) s.value = params.get(key);
+        state[key] = s.value;
+        s.addEventListener('change', () => { state[key] = s.value; apply(); });
+      });
+      if (search) {
+        if (sync && params.get('q')) search.value = params.get('q');
+        search.addEventListener('input', apply);
+      }
+
+      function apply() {
+        const terms = search ? norm(search.value.trim()).split(/\s+/).filter(Boolean) : [];
+        let n = 0;
+        items.forEach((it) => {
+          let ok = Object.entries(state).every(([k, v]) => !v || (it.dataset[k] || '').split(' ').includes(v));
+          if (ok && terms.length) {
+            const hay = it._hay || (it._hay = norm(it.dataset.text));
+            ok = terms.every((t) => hay.includes(t));
+          }
+          it.hidden = !ok;
+          if (ok) n++;
+        });
+        if (count) count.textContent = n === 0 ? 'لا نتائج' : n === 1 ? 'نتيجة واحدة' : n === 2 ? 'نتيجتان' : `${n} نتائج`;
+        if (empty) empty.hidden = n > 0;
+        if (sync) {
+          const p = new URLSearchParams();
+          if (search && search.value.trim()) p.set('q', search.value.trim());
+          Object.entries(state).forEach(([k, v]) => v && p.set(k, v));
+          history.replaceState(null, '', p.toString() ? `?${p}` : location.pathname);
+        }
+      }
+      apply();
+    });
+  })();
+</script>
+<style is:global>
+  [data-item][hidden] { display: none !important; }
+</style>

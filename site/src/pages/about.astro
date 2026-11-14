@@ -1,0 +1,49 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import { freeTools, freemiumTools, repos } from '../data/extras';
+---
+<Base title="عن الموقع ومنهجية التحقق" active="about">
+  <PageHead title="عن BOXAIZ AI" lead="دليل عربي لاكتشاف أدوات الذكاء الاصطناعي المجانية ومشاريعه مفتوحة المصدر." />
+  <article class="container prose">
+    <h2>ما الذي نعرضه؟</h2>
+    <ul>
+      <li><strong>أدوات مجانية بالكامل ({freeTools.length}):</strong> تعمل دون اشتراك مدفوع ودون رصيد ينفد.</li>
+      <li><strong>أدوات مجانية جزئياً ({freemiumTools.length}):</strong> لها خطة مجانية دائمة بحدود يومية أو شهرية، ونكتب الحدود كما تنشرها الأداة.</li>
+      <li><strong>مشاريع GitHub مفتوحة المصدر ({repos.length}):</strong> مع أرقام GitHub الحقيقية، والرخصة، وطريقة التثبيت، ومتطلبات الجهاز.</li>
+      <li><strong>إصدارات المشاريع:</strong> تُجلب آلياً من GitHub مع رابط ملاحظات الإصدار الرسمية.</li>
+    </ul>
+
+    <h2>كيف نتحقق؟</h2>
+    <ol>
+      <li>نقرأ صفحة الأسعار الرسمية لكل أداة، ونسجّل رابطها وتاريخ التحقق في صفحة الأداة.</li>
+      <li>إذا كانت الأداة لا تقدّم إلا رصيداً تجريبياً لمرة واحدة، أو لا خطة مجانية لها، فلا ندرجها.</li>
+      <li>ما لم نتمكن من التحقق منه نكتبه صراحة: «لم نتحقق بعد».</li>
+      <li>أرقام المشاريع (النجوم والتفرعات وآخر تحديث) تُحدَّث يومياً من GitHub API الرسمي.</li>
+      <li>نراقب صفحات أسعار الأدوات أسبوعياً. إذا تغيّرت، نضع الأداة في حالة «بحاجة لإعادة التحقق» ولا نعرضها مجانية حتى نراجعها.</li>
+      <li>الأدوات والمشاريع الجديدة التي يكتشفها النظام لا تُنشر آلياً، بل تدخل قائمة مراجعة.</li>
+    </ol>
+
+    <h2>ما لا نفعله</h2>
+    <ul>
+      <li>لا نعرض أرقاماً أو معلومات لم نتحقق منها على أنها حقائق.</li>
+      <li>لا ننشر صوراً أو شعارات لا نملك حق استخدامها.</li>
+      <li>لا نستخدم الذكاء الاصطناعي المدفوع حالياً؛ التلخيص الآلي معطّل.</li>
+    </ul>
+
+    <h2 id="sources">المصادر والنسب</h2>
+    <p>كل صفحة أداة ومشروع تعرض روابط المصادر التي تحققنا منها. أسماء الأدوات والمشاريع وعلاماتها التجارية ملك لأصحابها، والأوصاف العربية من صياغتنا.</p>
+
+    <h2 id="licenses">التراخيص</h2>
+    <p>نظام جمع البيانات مستوحى من مشروع <a class="latin" href="https://github.com/Thysrael/Horizon" target="_blank" rel="noopener">Horizon</a> مفتوح المصدر (رخصة MIT، حقوق النشر 2026 Thysrael)، وسيُستخدم محركاً لتلخيص الأخبار عند تفعيل تلك الميزة. نص الرخصة مرفق في مستودع المشروع (THIRD_PARTY_NOTICES.md).</p>
+  </article>
+</Base>
+<style>
+  .prose { max-width: 720px; padding-bottom: 88px; }
+  h2 { font-size: 24px; margin: 40px 0 10px; }
+  h2:first-child { margin-top: 0; }
+  li { margin: 8px 0; color: var(--ink-2); font-size: 17px; line-height: 1.9; }
+  li strong { color: var(--ink); }
+  p { color: var(--ink-2); font-size: 17px; line-height: 1.9; }
+  .prose a { color: var(--accent); }
+</style>

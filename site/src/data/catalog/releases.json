@@ -1,0 +1,812 @@
+[
+  {
+    "id": "llama-cpp@b12377",
+    "repoId": "llama-cpp",
+    "fullName": "ggml-org/llama.cpp",
+    "tag": "b12377",
+    "name": "b12377",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12377",
+    "publishedAt": "2026-11-14T09:46:55Z",
+    "prerelease": true
+  },
+  {
+    "id": "llama-cpp@b12376",
+    "repoId": "llama-cpp",
+    "fullName": "ggml-org/llama.cpp",
+    "tag": "b12376",
+    "name": "b12376",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12376",
+    "publishedAt": "2026-11-14T08:42:49Z",
+    "prerelease": true
+  },
+  {
+    "id": "browser-use@1.0.5",
+    "repoId": "browser-use",
+    "fullName": "browser-use/browser-use",
+    "tag": "1.0.5",
+    "name": "browser-use 1.0.5",
+    "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.5",
+    "publishedAt": "2026-11-14T08:24:22Z",
+    "prerelease": false
+  },
+  {
+    "id": "llama-cpp@b12375",
+    "repoId": "llama-cpp",
+    "fullName": "ggml-org/llama.cpp",
+    "tag": "b12375",
+    "name": "b12375",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12375",
+    "publishedAt": "2026-11-14T04:14:54Z",
+    "prerelease": true
+  },
+  {
+    "id": "llama-cpp@b12374",
+    "repoId": "llama-cpp",
+    "fullName": "ggml-org/llama.cpp",
+    "tag": "b12374",
+    "name": "b12374",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12374",
+    "publishedAt": "2026-11-14T00:08:02Z",
+    "prerelease": true
+  },
+  {
+    "id": "browser-use@1.0.4",
+    "repoId": "browser-use",
+    "fullName": "browser-use/browser-use",
+    "tag": "1.0.4",
+    "name": "browser-use 1.0.4",
+    "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.4",
+    "publishedAt": "2026-11-13T20:50:13Z",
+    "prerelease": false
+  },
+  {
+    "id": "browser-use@1.0.4rc1",
+    "repoId": "browser-use",
+    "fullName": "browser-use/browser-use",
+    "tag": "1.0.4rc1",
+    "name": "1.0.4rc1: release candidate for 1.0.4",
+    "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.4rc1",
+    "publishedAt": "2026-11-13T20:03:00Z",
+    "prerelease": true
+  },
+  {
+    "id": "llama-cpp@v1.0.0",
+    "repoId": "llama-cpp",
+    "fullName": "ggml-org/llama.cpp",
+    "tag": "v1.0.0",
+    "name": "v1.0.0",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.0.0",
+    "publishedAt": "2026-11-13T10:20:19Z",
+    "prerelease": false
+  },
+  {
+    "id": "browser-use@1.0.3",
+    "repoId": "browser-use",
+    "fullName": "browser-use/browser-use",
+    "tag": "1.0.3",
+    "name": "browser-use 1.0.3",
+    "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.3",
+    "publishedAt": "2026-11-12T16:52:54Z",
+    "prerelease": false
+  },
+  {
+    "id": "browser-use@1.0.3rc1",
+    "repoId": "browser-use",
+    "fullName": "browser-use/browser-use",
+    "tag": "1.0.3rc1",
+    "name": "1.0.3rc1: release candidate for 1.0.3",
+    "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.3rc1",
+    "publishedAt": "2026-11-12T02:11:28Z",
+    "prerelease": true
+  },
+  {
+    "id": "ollama@v0.40.17-rc0",
+    "repoId": "ollama",
+    "fullName": "ollama/ollama",
+    "tag": "v0.40.17-rc0",
+    "name": "v0.40.17",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.17-rc0",
+    "publishedAt": "2026-11-10T22:25:00Z",
+    "prerelease": true
+  },
+  {
+    "id": "comfyui@v0.45.0",
+    "repoId": "comfyui",
+    "fullName": "Comfy-Org/ComfyUI",
+    "tag": "v0.45.0",
+    "name": "v0.45.0",
+    "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.45.0",
+    "publishedAt": "2026-11-10T21:42:42Z",
+    "prerelease": false
+  },
+  {
+    "id": "ollama@v0.40.16",
+    "repoId": "ollama",
+    "fullName": "ollama/ollama",
+    "tag": "v0.40.16",
+    "name": "v0.40.16",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.16",
+    "publishedAt": "2026-11-09T18:21:19Z",
+    "prerelease": false
+  },
+  {
+    "id": "open-webui@v0.13.3",
+    "repoId": "open-webui",
+    "fullName": "open-webui/open-webui",
+    "tag": "v0.13.3",
+    "name": "v0.13.3",
+    "url": "https://github.com/open-webui/open-webui/releases/tag/v0.13.3",
+    "publishedAt": "2026-11-08T23:48:24Z",
+    "prerelease": false
+  },
+  {
+    "id": "open-webui@v0.13.2",
+    "repoId": "open-webui",
+    "fullName": "open-webui/open-webui",
+    "tag": "v0.13.2",
+    "name": "v0.13.2",
+    "url": "https://github.com/open-webui/open-webui/releases/tag/v0.13.2",
+    "publishedAt": "2026-11-08T11:53:42Z",
+    "prerelease": false
+  },
+  {
+    "id": "open-webui@v0.13.1",
+    "repoId": "open-webui",
+    "fullName": "open-webui/open-webui",
+    "tag": "v0.13.1",
+    "name": "v0.13.1",
+    "url": "https://github.com/open-webui/open-webui/releases/tag/v0.13.1",
+    "publishedAt": "2026-11-08T11:07:53Z",
+    "prerelease": false
+  },
+  {
+    "id": "comfyui@v0.44.0",
+    "repoId": "comfyui",
+    "fullName": "Comfy-Org/ComfyUI",
+    "tag": "v0.44.0",
+    "name": "v0.44.0",
+    "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.44.0",
+    "publishedAt": "2026-11-04T01:12:27Z",
+    "prerelease": false
+  },
+  {
+    "id": "ollama@v0.40.15",
+    "repoId": "ollama",
+    "fullName": "ollama/ollama",
+    "tag": "v0.40.15",
+    "name": "v0.40.15",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.15",
+    "publishedAt": "2026-11-03T22:52:31Z",
+    "prerelease": false
+  },
+  {
+    "id": "open-webui@v0.13.0",
+    "repoId": "open-webui",
+    "fullName": "open-webui/open-webui",
+    "tag": "v0.13.0",
+    "name": "v0.13.0",
+    "url": "https://github.com/open-webui/open-webui/releases/tag/v0.13.0",
+    "publishedAt": "2026-11-03T12:23:16Z",
+    "prerelease": false
+  },
+  {
+    "id": "ollama@v0.40.14",
+    "repoId": "ollama",
+    "fullName": "ollama/ollama",
+    "tag": "v0.40.14",
+    "name": "v0.40.14",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.14",
+    "publishedAt": "2026-11-03T01:40:40Z",
+    "prerelease": false
+  },
+  {
+    "id": "open-webui@v0.12.5",
+    "repoId": "open-webui",
+    "fullName": "open-webui/open-webui",
+    "tag": "v0.12.5",
+    "name": "v0.12.5",
+    "url": "https://github.com/open-webui/open-webui/releases/tag/v0.12.5",
+    "publishedAt": "2026-10-29T09:08:03Z",
+    "prerelease": false
+  },
+  {
+    "id": "ollama@v0.40.13",
+    "repoId": "ollama",
+    "fullName": "ollama/ollama",
+    "tag": "v0.40.13",
+    "name": "v0.40.13",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.13",
+    "publishedAt": "2026-10-28T19:55:04Z",
+    "prerelease": false
+  },
+  {
+    "id": "jan@v0.8.8",
+    "repoId": "jan",
+    "fullName": "janhq/jan",
+    "tag": "v0.8.8",
+    "name": "0.8.8",
+    "url": "https://github.com/janhq/jan/releases/tag/v0.8.8",
+    "publishedAt": "2026-10-28T03:31:54Z",
+    "prerelease": false
+  },
+  {
+    "id": "comfyui@v0.43.0",
+    "repoId": "comfyui",
+    "fullName": "Comfy-Org/ComfyUI",
+    "tag": "v0.43.0",
+    "name": "v0.43.0",
+    "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.43.0",
+    "publishedAt": "2026-10-27T02:40:46Z",
+    "prerelease": false
+  },
+  {
+    "id": "anything-llm@v1.19.0",
+    "repoId": "anything-llm",
+    "fullName": "Mintplex-Labs/anything-llm",
+    "tag": "v1.19.0",
+    "name": "AnythingLLM v1.19.0",
+    "url": "https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.19.0",
+    "publishedAt": "2026-10-26T16:14:51Z",
+    "prerelease": false
+  },
+  {
+    "id": "markitdown@v0.1.9",
+    "repoId": "markitdown",
+    "fullName": "microsoft/markitdown",
+    "tag": "v0.1.9",
+    "name": "Version 0.1.9",
+    "url": "https://github.com/microsoft/markitdown/releases/tag/v0.1.9",
+    "publishedAt": "2026-10-21T19:40:32Z",
+    "prerelease": false
+  },
+  {
+    "id": "jan@v0.8.7",
+    "repoId": "jan",
+    "fullName": "janhq/jan",
+    "tag": "v0.8.7",
+    "name": "0.8.7",
+    "url": "https://github.com/janhq/jan/releases/tag/v0.8.7",
+    "publishedAt": "2026-10-20T04:33:57Z",
+    "prerelease": false
+  },
+  {
+    "id": "comfyui@v0.42.1",
+    "repoId": "comfyui",
+    "fullName": "Comfy-Org/ComfyUI",
+    "tag": "v0.42.1",
+    "name": "v0.42.1",
+    "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.42.1",
+    "publishedAt": "2026-10-19T01:33:54Z",
+    "prerelease": false
+  },
+  {
+    "id": "comfyui@v0.42.0",
+    "repoId": "comfyui",
+    "fullName": "Comfy-Org/ComfyUI",
+    "tag": "v0.42.0",
+    "name": "v0.42.0",
+    "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.42.0",
+    "publishedAt": "2026-10-18T22:10:38Z",
+    "prerelease": false
+  },
+  {
+    "id": "anything-llm@v1.18.0",
+    "repoId": "anything-llm",
+    "fullName": "Mintplex-Labs/anything-llm",
+    "tag": "v1.18.0",
+    "name": "AnythingLLM v1.18.0",
+    "url": "https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.18.0",
+    "publishedAt": "2026-10-13T16:15:52Z",
+    "prerelease": false
+  },
+  {
+    "id": "jan@v0.8.6",
+    "repoId": "jan",
+    "fullName": "janhq/jan",
+    "tag": "v0.8.6",
+    "name": "0.8.6",
+    "url": "https://github.com/janhq/jan/releases/tag/v0.8.6",
+    "publishedAt": "2026-10-09T09:03:08Z",
+    "prerelease": false
+  },
+  {
+    "id": "jan@v0.8.5",
+    "repoId": "jan",
+    "fullName": "janhq/jan",
+    "tag": "v0.8.5",
+    "name": "0.8.5",
+    "url": "https://github.com/janhq/jan/releases/tag/v0.8.5",
+    "publishedAt": "2026-10-08T08:32:06Z",
+    "prerelease": false
+  },
+  {
+    "id": "whisper-cpp@v1.9.5",
+    "repoId": "whisper-cpp",
+    "fullName": "ggml-org/whisper.cpp",
+    "tag": "v1.9.5",
+    "name": "v1.9.5",
+    "url": "https://github.com/ggml-org/whisper.cpp/releases/tag/v1.9.5",
+    "publishedAt": "2026-10-06T17:39:17Z",
+    "prerelease": false
+  },
+  {
+    "id": "whisper-cpp@b5454",
+    "repoId": "whisper-cpp",
+    "fullName": "ggml-org/whisper.cpp",
+    "tag": "b5454",
+    "name": "b5454",
+    "url": "https://github.com/ggml-org/whisper.cpp/releases/tag/b5454",
+    "publishedAt": "2026-10-06T16:51:27Z",
+    "prerelease": true
+  },
+  {
+    "id": "krita-ai-diffusion@v1.54.0-pre",
+    "repoId": "krita-ai-diffusion",
+    "fullName": "Acly/krita-ai-diffusion",
+    "tag": "v1.54.0-pre",
+    "name": "Version 1.54.0-pre",
+    "url": "https://github.com/Acly/krita-ai-diffusion/releases/tag/v1.54.0-pre",
+    "publishedAt": "2026-10-03T11:10:01Z",
+    "prerelease": true
+  },
+  {
+    "id": "anything-llm@v1.17.0",
+    "repoId": "anything-llm",
+    "fullName": "Mintplex-Labs/anything-llm",
+    "tag": "v1.17.0",
+    "name": "AnythingLLM v1.17.0",
+    "url": "https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.17.0",
+    "publishedAt": "2026-10-01T22:17:40Z",
+    "prerelease": false
+  },
+  {
+    "id": "anything-llm@v1.16.2",
+    "repoId": "anything-llm",
+    "fullName": "Mintplex-Labs/anything-llm",
+    "tag": "v1.16.2",
+    "name": "AnythingLLM v1.16.2",
+    "url": "https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.16.2",
+    "publishedAt": "2026-09-22T19:06:03Z",
+    "prerelease": false
+  },
+  {
+    "id": "markitdown@v0.1.8",
+    "repoId": "markitdown",
+    "fullName": "microsoft/markitdown",
+    "tag": "v0.1.8",
+    "name": "Version 0.1.8",
+    "url": "https://github.com/microsoft/markitdown/releases/tag/v0.1.8",
+    "publishedAt": "2026-09-21T21:22:51Z",
+    "prerelease": false
+  },
+  {
+    "id": "markitdown@v0.1.8b2",
+    "repoId": "markitdown",
+    "fullName": "microsoft/markitdown",
+    "tag": "v0.1.8b2",
+    "name": "Version 0.1.8b2",
+    "url": "https://github.com/microsoft/markitdown/releases/tag/v0.1.8b2",
+    "publishedAt": "2026-09-14T16:56:23Z",
+    "prerelease": true
+  },
+  {
+    "id": "whisper-cpp@v1.9.4",
+    "repoId": "whisper-cpp",
+    "fullName": "ggml-org/whisper.cpp",
+    "tag": "v1.9.4",
+    "name": "v1.9.4",
+    "url": "https://github.com/ggml-org/whisper.cpp/releases/tag/v1.9.4",
+    "publishedAt": "2026-09-11T05:31:55Z",
+    "prerelease": false
+  },
+  {
+    "id": "whisper-cpp@b5130",
+    "repoId": "whisper-cpp",
+    "fullName": "ggml-org/whisper.cpp",
+    "tag": "b5130",
+    "name": "b5130",
+    "url": "https://github.com/ggml-org/whisper.cpp/releases/tag/b5130",
+    "publishedAt": "2026-09-11T05:29:10Z",
+    "prerelease": true
+  },
+  {
+    "id": "whisper-cpp@b5127",
+    "repoId": "whisper-cpp",
+    "fullName": "ggml-org/whisper.cpp",
+    "tag": "b5127",
+    "name": "b5127",
+    "url": "https://github.com/ggml-org/whisper.cpp/releases/tag/b5127",
+    "publishedAt": "2026-09-10T11:55:26Z",
+    "prerelease": true
+  },
+  {
+    "id": "piper@v1.8.0",
+    "repoId": "piper",
+    "fullName": "OHF-Voice/piper1-gpl",
+    "tag": "v1.8.0",
+    "name": "v1.8.0",
+    "url": "https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.8.0",
+    "publishedAt": "2026-09-04T16:47:48Z",
+    "prerelease": false
+  },
+  {
+    "id": "markitdown@v0.1.8b1",
+    "repoId": "markitdown",
+    "fullName": "microsoft/markitdown",
+    "tag": "v0.1.8b1",
+    "name": "Version 0.1.8b1",
+    "url": "https://github.com/microsoft/markitdown/releases/tag/v0.1.8b1",
+    "publishedAt": "2026-09-04T03:46:43Z",
+    "prerelease": true
+  },
+  {
+    "id": "anything-llm@v1.16.1",
+    "repoId": "anything-llm",
+    "fullName": "Mintplex-Labs/anything-llm",
+    "tag": "v1.16.1",
+    "name": "AnythingLLM v1.16.1",
+    "url": "https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.16.1",
+    "publishedAt": "2026-08-27T16:42:21Z",
+    "prerelease": false
+  },
+  {
+    "id": "buzz@v1.4.5",
+    "repoId": "buzz",
+    "fullName": "chidiwilliams/buzz",
+    "tag": "v1.4.5",
+    "name": "v1.4.5",
+    "url": "https://github.com/chidiwilliams/buzz/releases/tag/v1.4.5",
+    "publishedAt": "2026-08-23T08:28:36Z",
+    "prerelease": false
+  },
+  {
+    "id": "krita-ai-diffusion@v1.53.0",
+    "repoId": "krita-ai-diffusion",
+    "fullName": "Acly/krita-ai-diffusion",
+    "tag": "v1.53.0",
+    "name": "Version 1.53.0",
+    "url": "https://github.com/Acly/krita-ai-diffusion/releases/tag/v1.53.0",
+    "publishedAt": "2026-08-22T19:38:06Z",
+    "prerelease": false
+  },
+  {
+    "id": "piper@v1.7.0",
+    "repoId": "piper",
+    "fullName": "OHF-Voice/piper1-gpl",
+    "tag": "v1.7.0",
+    "name": "v1.7.0",
+    "url": "https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.7.0",
+    "publishedAt": "2026-08-15T18:51:35Z",
+    "prerelease": false
+  },
+  {
+    "id": "piper@v1.6.1",
+    "repoId": "piper",
+    "fullName": "OHF-Voice/piper1-gpl",
+    "tag": "v1.6.1",
+    "name": "v1.6.1",
+    "url": "https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.6.1",
+    "publishedAt": "2026-08-13T15:24:25Z",
+    "prerelease": false
+  },
+  {
+    "id": "markitdown@v0.1.7",
+    "repoId": "markitdown",
+    "fullName": "microsoft/markitdown",
+    "tag": "v0.1.7",
+    "name": "Version 0.1.7",
+    "url": "https://github.com/microsoft/markitdown/releases/tag/v0.1.7",
+    "publishedAt": "2026-07-29T18:19:15Z",
+    "prerelease": false
+  },
+  {
+    "id": "piper@v1.6.0",
+    "repoId": "piper",
+    "fullName": "OHF-Voice/piper1-gpl",
+    "tag": "v1.6.0",
+    "name": "v1.6.0",
+    "url": "https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.6.0",
+    "publishedAt": "2026-07-23T16:12:10Z",
+    "prerelease": false
+  },
+  {
+    "id": "jan@v0.8.4",
+    "repoId": "jan",
+    "fullName": "janhq/jan",
+    "tag": "v0.8.4",
+    "name": "0.8.4",
+    "url": "https://github.com/janhq/jan/releases/tag/v0.8.4",
+    "publishedAt": "2026-07-23T06:29:15Z",
+    "prerelease": false
+  },
+  {
+    "id": "piper@v1.5.0",
+    "repoId": "piper",
+    "fullName": "OHF-Voice/piper1-gpl",
+    "tag": "v1.5.0",
+    "name": "v1.5.0",
+    "url": "https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.5.0",
+    "publishedAt": "2026-07-17T20:06:41Z",
+    "prerelease": false
+  },
+  {
+    "id": "krita-ai-diffusion@v1.52.1",
+    "repoId": "krita-ai-diffusion",
+    "fullName": "Acly/krita-ai-diffusion",
+    "tag": "v1.52.1",
+    "name": "Version 1.52.1",
+    "url": "https://github.com/Acly/krita-ai-diffusion/releases/tag/v1.52.1",
+    "publishedAt": "2026-06-30T12:39:14Z",
+    "prerelease": false
+  },
+  {
+    "id": "krita-ai-diffusion@v1.52.0",
+    "repoId": "krita-ai-diffusion",
+    "fullName": "Acly/krita-ai-diffusion",
+    "tag": "v1.52.0",
+    "name": "Version 1.52.0",
+    "url": "https://github.com/Acly/krita-ai-diffusion/releases/tag/v1.52.0",
+    "publishedAt": "2026-06-28T12:46:18Z",
+    "prerelease": false
+  },
+  {
+    "id": "krita-ai-diffusion@v1.51.1",
+    "repoId": "krita-ai-diffusion",
+    "fullName": "Acly/krita-ai-diffusion",
+    "tag": "v1.51.1",
+    "name": "Version 1.51.1",
+    "url": "https://github.com/Acly/krita-ai-diffusion/releases/tag/v1.51.1",
+    "publishedAt": "2026-06-05T20:49:34Z",
+    "prerelease": false
+  },
+  {
+    "id": "buzz@v1.4.4",
+    "repoId": "buzz",
+    "fullName": "chidiwilliams/buzz",
+    "tag": "v1.4.4",
+    "name": "v1.4.4",
+    "url": "https://github.com/chidiwilliams/buzz/releases/tag/v1.4.4",
+    "publishedAt": "2026-03-14T10:37:39Z",
+    "prerelease": false
+  },
+  {
+    "id": "buzz@v1.4.3",
+    "repoId": "buzz",
+    "fullName": "chidiwilliams/buzz",
+    "tag": "v1.4.3",
+    "name": "v1.4.3",
+    "url": "https://github.com/chidiwilliams/buzz/releases/tag/v1.4.3",
+    "publishedAt": "2026-01-25T14:54:29Z",
+    "prerelease": false
+  },
+  {
+    "id": "buzz@v1.4.2",
+    "repoId": "buzz",
+    "fullName": "chidiwilliams/buzz",
+    "tag": "v1.4.2",
+    "name": "v1.4.2",
+    "url": "https://github.com/chidiwilliams/buzz/releases/tag/v1.4.2",
+    "publishedAt": "2026-01-03T21:34:48Z",
+    "prerelease": false
+  },
+  {
+    "id": "buzz@v1.4.1",
+    "repoId": "buzz",
+    "fullName": "chidiwilliams/buzz",
+    "tag": "v1.4.1",
+    "name": "v1.4.1",
+    "url": "https://github.com/chidiwilliams/buzz/releases/tag/v1.4.1",
+    "publishedAt": "2026-01-03T12:49:06Z",
+    "prerelease": false
+  },
+  {
+    "id": "whisper@v20250625",
+    "repoId": "whisper",
+    "fullName": "openai/whisper",
+    "tag": "v20250625",
+    "name": "v20250625",
+    "url": "https://github.com/openai/whisper/releases/tag/v20250625",
+    "publishedAt": "2025-06-26T01:06:09Z",
+    "prerelease": false
+  },
+  {
+    "id": "chatterbox@v0.1.2",
+    "repoId": "chatterbox",
+    "fullName": "resemble-ai/chatterbox",
+    "tag": "v0.1.2",
+    "name": "v0.1.2",
+    "url": "https://github.com/resemble-ai/chatterbox/releases/tag/v0.1.2",
+    "publishedAt": "2025-06-13T14:42:01Z",
+    "prerelease": false
+  },
+  {
+    "id": "sd-webui@v1.10.1",
+    "repoId": "sd-webui",
+    "fullName": "AUTOMATIC1111/stable-diffusion-webui",
+    "tag": "v1.10.1",
+    "name": "1.10.1",
+    "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases/tag/v1.10.1",
+    "publishedAt": "2025-02-09T08:00:10Z",
+    "prerelease": false
+  },
+  {
+    "id": "upscayl@v2.15.0",
+    "repoId": "upscayl",
+    "fullName": "upscayl/upscayl",
+    "tag": "v2.15.0",
+    "name": "2.15 New Year Update",
+    "url": "https://github.com/upscayl/upscayl/releases/tag/v2.15.0",
+    "publishedAt": "2024-12-25T13:44:34Z",
+    "prerelease": false
+  },
+  {
+    "id": "upscayl@v2.15.0-pre-release",
+    "repoId": "upscayl",
+    "fullName": "upscayl/upscayl",
+    "tag": "v2.15.0-pre-release",
+    "name": "2.15.0-pre-release",
+    "url": "https://github.com/upscayl/upscayl/releases/tag/v2.15.0-pre-release",
+    "publishedAt": "2024-12-19T10:14:32Z",
+    "prerelease": true
+  },
+  {
+    "id": "whisper@v20240930",
+    "repoId": "whisper",
+    "fullName": "openai/whisper",
+    "tag": "v20240930",
+    "name": "v20240930",
+    "url": "https://github.com/openai/whisper/releases/tag/v20240930",
+    "publishedAt": "2024-09-30T18:21:20Z",
+    "prerelease": false
+  },
+  {
+    "id": "whisper@v20240927",
+    "repoId": "whisper",
+    "fullName": "openai/whisper",
+    "tag": "v20240927",
+    "name": "v20240927",
+    "url": "https://github.com/openai/whisper/releases/tag/v20240927",
+    "publishedAt": "2024-09-27T23:44:27Z",
+    "prerelease": false
+  },
+  {
+    "id": "sd-webui@v1.10.0",
+    "repoId": "sd-webui",
+    "fullName": "AUTOMATIC1111/stable-diffusion-webui",
+    "tag": "v1.10.0",
+    "name": "1.10.0",
+    "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases/tag/v1.10.0",
+    "publishedAt": "2024-07-27T03:55:24Z",
+    "prerelease": false
+  },
+  {
+    "id": "sd-webui@v1.10.0-RC",
+    "repoId": "sd-webui",
+    "fullName": "AUTOMATIC1111/stable-diffusion-webui",
+    "tag": "v1.10.0-RC",
+    "name": "1.10.0-RC",
+    "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases/tag/v1.10.0-RC",
+    "publishedAt": "2024-07-06T08:28:39Z",
+    "prerelease": true
+  },
+  {
+    "id": "upscayl@v2.11.5",
+    "repoId": "upscayl",
+    "fullName": "upscayl/upscayl",
+    "tag": "v2.11.5",
+    "name": "2.11.5",
+    "url": "https://github.com/upscayl/upscayl/releases/tag/v2.11.5",
+    "publishedAt": "2024-06-01T14:48:20Z",
+    "prerelease": false
+  },
+  {
+    "id": "sd-webui@v1.9.4",
+    "repoId": "sd-webui",
+    "fullName": "AUTOMATIC1111/stable-diffusion-webui",
+    "tag": "v1.9.4",
+    "name": "1.9.4",
+    "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases/tag/v1.9.4",
+    "publishedAt": "2024-05-28T18:21:30Z",
+    "prerelease": false
+  },
+  {
+    "id": "upscayl@v2.11.0",
+    "repoId": "upscayl",
+    "fullName": "upscayl/upscayl",
+    "tag": "v2.11.0",
+    "name": "2.11.0",
+    "url": "https://github.com/upscayl/upscayl/releases/tag/v2.11.0",
+    "publishedAt": "2024-04-25T04:29:38Z",
+    "prerelease": false
+  },
+  {
+    "id": "sd-webui@v1.9.3",
+    "repoId": "sd-webui",
+    "fullName": "AUTOMATIC1111/stable-diffusion-webui",
+    "tag": "v1.9.3",
+    "name": "1.9.3",
+    "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases/tag/v1.9.3",
+    "publishedAt": "2024-04-22T15:03:02Z",
+    "prerelease": false
+  },
+  {
+    "id": "upscayl@v2.10.9",
+    "repoId": "upscayl",
+    "fullName": "upscayl/upscayl",
+    "tag": "v2.10.9",
+    "name": "2.11 Pre-Release",
+    "url": "https://github.com/upscayl/upscayl/releases/tag/v2.10.9",
+    "publishedAt": "2024-04-22T09:49:13Z",
+    "prerelease": true
+  },
+  {
+    "id": "whisper@v20231117",
+    "repoId": "whisper",
+    "fullName": "openai/whisper",
+    "tag": "v20231117",
+    "name": "v20231117",
+    "url": "https://github.com/openai/whisper/releases/tag/v20231117",
+    "publishedAt": "2023-11-17T19:59:53Z",
+    "prerelease": false
+  },
+  {
+    "id": "whisper@v20231106",
+    "repoId": "whisper",
+    "fullName": "openai/whisper",
+    "tag": "v20231106",
+    "name": "v20231106",
+    "url": "https://github.com/openai/whisper/releases/tag/v20231106",
+    "publishedAt": "2023-11-06T18:16:19Z",
+    "prerelease": false
+  },
+  {
+    "id": "uvr@v5.6",
+    "repoId": "uvr",
+    "fullName": "Anjok07/ultimatevocalremovergui",
+    "tag": "v5.6",
+    "name": "v5.6 - UVR GUI",
+    "url": "https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v5.6",
+    "publishedAt": "2023-09-26T02:29:28Z",
+    "prerelease": false
+  },
+  {
+    "id": "uvr@v5.5.0",
+    "repoId": "uvr",
+    "fullName": "Anjok07/ultimatevocalremovergui",
+    "tag": "v5.5.0",
+    "name": "v5.5 - UVR GUI",
+    "url": "https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v5.5.0",
+    "publishedAt": "2022-12-19T03:20:49Z",
+    "prerelease": false
+  },
+  {
+    "id": "uvr@v5.4.0",
+    "repoId": "uvr",
+    "fullName": "Anjok07/ultimatevocalremovergui",
+    "tag": "v5.4.0",
+    "name": "v5.4.0 - UVR GUI",
+    "url": "https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v5.4.0",
+    "publishedAt": "2022-07-23T09:02:43Z",
+    "prerelease": false
+  },
+  {
+    "id": "uvr@v5.3.0",
+    "repoId": "uvr",
+    "fullName": "Anjok07/ultimatevocalremovergui",
+    "tag": "v5.3.0",
+    "name": "v5.3.0 - GUI",
+    "url": "https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v5.3.0",
+    "publishedAt": "2022-05-11T21:10:22Z",
+    "prerelease": false
+  },
+  {
+    "id": "uvr@v5.1.0",
+    "repoId": "uvr",
+    "fullName": "Anjok07/ultimatevocalremovergui",
+    "tag": "v5.1.0",
+    "name": "v5.1.0 - GUI",
+    "url": "https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v5.1.0",
+    "publishedAt": "2022-04-07T08:16:53Z",
+    "prerelease": false
+  }
+]

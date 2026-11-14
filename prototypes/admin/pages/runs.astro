@@ -1,0 +1,66 @@
+---
+import Admin from '../../layouts/Admin.astro';
+import { runs, dailyCost, monthlyBudgetUsd } from '../../data/mock-admin';
+import { formatDateTime } from '../../lib/format';
+const statusLabel = { success: 'نجح', partial: 'نجح جزئياً', failed: 'فشل', budget_stop: 'أُوقف بسبب السقف' };
+const statusClass = { success: 'ok', partial: 'warn', failed: 'danger', budget_stop: 'danger' };
+const max = Math.max(...dailyCost);
+const total = dailyCost.reduce((a, b) => a + b, 0);
+const avg = total / dailyCost.length;
+const projected = avg * 30;
+---
+<Admin title="التشغيل والأخطاء والتكلفة" active="runs">
+  <div slot="actions">
+    <button class="btn primary" data-demo="سيُطلب من GitHub تشغيل التحديث الآن.">تشغيل يدوي</button>
+  </div>
+
+  <div class="kpis">
+    <div class="kpi"><small>إنفاق الشهر حتى الآن</small><b class="num">${total.toFixed(2)}</b></div>
+    <div class="kpi"><small>متوسط يومي</small><b class="num">${avg.toFixed(3)}</b></div>
+    <div class="kpi"><small>المتوقع لنهاية الشهر</small><b class="num">${projected.toFixed(2)}</b><span class="sub">السقف <span class="num">${monthlyBudgetUsd}</span></span></div>
+    <div class="kpi"><small>النموذج</small><b class="latin" style="font-size:16px">claude-haiku-5-5</b><span class="sub">احتياطي: لا يوجد</span></div>
+  </div>
+
+  <section class="panel">
+    <h2>التكلفة اليومية — نوفمبر (دولار)</h2>
+    <div class="bars" role="img" aria-label={`تكلفة يومية بين ${Math.min(...dailyCost).toFixed(2)} و ${max.toFixed(2)} دولار`}>
+      {dailyCost.map((v, i) => (
+        <div class="bar" title={`${i + 1} نوفمبر: $${v.toFixed(3)}`}>
+          <i style={`height:${(v / max) * 100}%`}></i>
+          <span class="num">{i + 1}</span>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="panel" style="margin-top:16px">
+    <h2>سجل التشغيل</h2>
+    <div class="rows">
+      {runs.map((r) => (
+        <details class="run">
+          <summary class="row">
+            <span class={`chip ${statusClass[r.status]}`}>{statusLabel[r.status]}</span>
+            <div class="grow"><div class="t">{formatDateTime(r.startedAt)}</div><div class="s">{r.trigger === 'manual' ? 'يدوي' : 'مجدول'} · <span class="num">{Math.round(r.durationSec / 60)}</span> دقائق · جُمع {r.fetched} · مُدمج {r.merged} · نُشر {r.published} · للمراجعة {r.review}</div></div>
+            <span class="num muted">${r.costUsd.toFixed(3)}</span>
+          </summary>
+          <div class="detail">
+            <p class="s">التوكنات: إدخال <span class="num">{r.inputTokens.toLocaleString('en')}</span> · إخراج <span class="num">{r.outputTokens.toLocaleString('en')}</span></p>
+            {r.errors.length ? <ul class="errs">{r.errors.map((e) => <li>{e}</li>)}</ul> : <p class="s">لا أخطاء.</p>}
+            <a class="btn sm" href="#" data-demo="سيُفتح سجل GitHub Actions الكامل لهذا التشغيل.">السجل الكامل</a>
+          </div>
+        </details>
+      ))}
+    </div>
+  </section>
+</Admin>
+<style>
+  .bars { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 6px; height: 160px; align-items: end; }
+  .bar { height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 4px; }
+  .bar i { display: block; width: 100%; max-width: 26px; border-radius: 4px 4px 0 0; background: var(--brand); min-height: 2px; }
+  .bar:last-child i { background: var(--brand-2); }
+  .bar span { font-size: 11px; color: var(--ink-3); }
+  .run summary { list-style: none; cursor: pointer; }
+  .run summary::-webkit-details-marker { display: none; }
+  .detail { padding: 0 0 14px; }
+  .errs { margin: 6px 0 10px; color: var(--danger); font-size: 14px; }
+</style>

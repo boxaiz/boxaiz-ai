@@ -1,0 +1,19 @@
+# dependencies & builds
+node_modules/
+site/dist/
+site/.astro/
+# reference clone (not part of the project)
+_ref/
+# secrets: never commit
+.env
+.env.*
+*.pem
+*.key
+secrets/
+# local backups of hosting files
+backup/
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

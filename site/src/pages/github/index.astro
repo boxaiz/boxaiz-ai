@@ -1,0 +1,37 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import Toolbar from '../../components/Toolbar.astro';
+import RepoCard from '../../components/RepoCard.astro';
+import { repos, repoCategoryName } from '../../data/extras';
+import { formatDate } from '../../lib/format';
+const licenses = [...new Set(repos.map((r) => r.license))].sort();
+const fetched = repos[0]?.stats?.fetchedAt;
+---
+<Base title="مشاريع GitHub مجانية ومفتوحة المصدر" active="github">
+  <PageHead title="مشاريع GitHub مفتوحة المصدر" lead={`${repos.length} مشروعاً تستطيع تشغيلها بنفسك مجاناً. الأرقام من GitHub API${fetched ? ` بتاريخ ${formatDate(fetched)}` : ''}، وطريقة التثبيت منقولة من ملف README لكل مشروع.`}>
+    <span slot="eyebrow" class="badge free">مجاني ومفتوح المصدر</span>
+  </PageHead>
+  <section class="container list" data-filters data-url>
+    <Toolbar
+      placeholder="ابحث باسم المشروع أو الفكرة…"
+      selects={[
+        { key: 'license', label: 'الرخصة', options: licenses.map((l) => ({ value: l, label: l })) },
+        { key: 'gpu', label: 'بطاقة الرسوميات', options: [{ value: 'none', label: 'لا يحتاجها' }, { value: 'optional', label: 'اختيارية للتسريع' }, { value: 'required', label: 'مطلوبة' }] },
+        { key: 'api', label: 'API مدفوع', options: [{ value: 'no', label: 'لا يحتاج' }, { value: 'optional', label: 'اختياري' }] },
+      ]}
+    />
+    <div class="pills start" data-group="cat" role="group" aria-label="المجال">
+      <button type="button" class="pill" data-value="">الكل</button>
+      {Object.entries(repoCategoryName).map(([slug, name]) => <button type="button" class="pill" data-value={slug}>{name}</button>)}
+    </div>
+    <div class="grid-4">{repos.map((r) => <RepoCard repo={r} />)}</div>
+    <p class="empty-note" data-empty hidden>لا نتائج مطابقة. جرّب كلمة أخرى أو امسح الفلاتر.</p>
+    <p class="muted fine">الرخصة كما في المستودع وقت التحقق. راجع ملف الرخصة قبل أي استخدام تجاري، فبعض المشاريع تقيّد أوزان النماذج بالاستخدام غير التجاري.</p>
+  </section>
+</Base>
+<style>
+  .list { padding-bottom: 88px; }
+  .pills.start { justify-content: flex-start; margin-bottom: 28px; }
+  .fine { margin-top: 48px; font-size: 13.5px; text-align: center; }
+</style>

@@ -1,0 +1,37 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import Toolbar from '../../components/Toolbar.astro';
+import ToolCard from '../../components/ToolCard.astro';
+import { freemiumTools, toolCategoryName } from '../../data/extras';
+const base = import.meta.env.BASE_URL;
+const used = Object.entries(toolCategoryName).filter(([k]) => freemiumTools.some((t) => t.category === k));
+---
+<Base title="أدوات مجانية جزئياً" active="freemium">
+  <PageHead title="أدوات بخطة مجانية محدودة" lead="هذه الأدوات ليست مجانية بالكامل. لكل أداة خطة مجانية دائمة بحدود يومية أو شهرية، ونكتب الحدود كما تنشرها الأداة في صفحة أسعارها.">
+    <span slot="eyebrow" class="badge partial">مجاني جزئياً</span>
+  </PageHead>
+  <section class="container list" data-filters data-url>
+    <div class="note" role="note">
+      <strong>تنبيه:</strong> الحدود المجانية تتغير كثيراً. آخر تحقق مكتوب في كل بطاقة، والمرجع النهائي هو صفحة الأسعار في موقع الأداة. الأدوات التي لا تقدم سوى رصيد تجريبي لمرة واحدة غير مدرجة هنا.
+    </div>
+    <Toolbar placeholder="ابحث في الأدوات المجانية جزئياً…" />
+    <div class="pills start" data-group="cat" role="group" aria-label="التصنيف">
+      <button type="button" class="pill" data-value="">الكل</button>
+      {used.map(([slug, name]) => <button type="button" class="pill" data-value={slug}>{name}</button>)}
+    </div>
+    <div class="grid-4">{freemiumTools.map((t) => <ToolCard tool={t} />)}</div>
+    <p class="empty-note" data-empty hidden>لا نتائج مطابقة.</p>
+    <aside class="aside">
+      <p>تفضّل ما هو مجاني بالكامل؟</p>
+      <a class="btn" href={`${base}tools`}>الأدوات المجانية بالكامل</a>
+    </aside>
+  </section>
+</Base>
+<style>
+  .list { padding-bottom: 88px; }
+  .note { margin-bottom: 24px; padding: 14px 16px; border-radius: var(--r-card); background: var(--partial-soft); color: var(--ink-2); font-size: 15px; line-height: 1.8; }
+  .note strong { color: var(--partial); }
+  .pills.start { justify-content: flex-start; margin-bottom: 28px; }
+  .aside { margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; color: var(--ink-2); }
+</style>

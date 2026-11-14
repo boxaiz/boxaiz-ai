@@ -1,0 +1,115 @@
+name: Update catalog, build and deploy
+
+# Daily: GitHub numbers, releases, new rising repos, build + deploy.
+# Weekly (Mondays) or manual: pricing-page monitor and new-tool discovery.
+# Free: GitHub-hosted runner + GitHub REST API with the built-in GITHUB_TOKEN. No paid AI.
+on:
+  schedule:
+    - cron: '15 3 * * *' # 03:15 UTC = 06:15 Amman
+  workflow_dispatch:
+    inputs:
+      weekly:
+        description: 'Also run the weekly jobs (pricing monitor, tool discovery)'
+        type: boolean
+        default: false
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: site
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      HOSTINGER_WEBHOOK: ${{ secrets.HOSTINGER_DEPLOY_WEBHOOK }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - run: npm ci
+
+      - name: Decide weekly jobs
+        id: when
+        run: |
+          if [ "$(date -u +%u)" = "1" ] || [ "${{ inputs.weekly }}" = "true" ]; then echo "weekly=true" >> "$GITHUB_OUTPUT"; else echo "weekly=false" >> "$GITHUB_OUTPUT"; fi
+
+      # Each data job may fail on its own (network, rate limit); the site keeps the last good data.
+      - name: Refresh GitHub numbers
+        continue-on-error: true
+        run: node scripts/refresh-github.mjs
+      - name: Follow new releases
+        continue-on-error: true
+        run: node scripts/fetch-releases.mjs
+      - name: Discover rising repos (review queue only)
+        continue-on-error: true
+        run: node scripts/discover-repos.mjs
+      - name: Watch pricing pages (weekly)
+        if: steps.when.outputs.weekly == 'true'
+        continue-on-error: true
+        run: node scripts/watch-pricing.mjs
+      - name: Discover new tools (weekly, review queue only)
+        if: steps.when.outputs.weekly == 'true'
+        continue-on-error: true
+        run: node scripts/discover-tools.mjs
+      - name: Build review queue
+        continue-on-error: true
+        run: node scripts/build-review.mjs
+
+      - name: Build site
+        run: npm run build
+      - name: Check site (links, free/freemium separation, no secrets)
+        run: node scripts/check-site.mjs
+
+      - name: Commit data and archive
+        run: |
+          git config user.name "boxaiz-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data data
+          if git diff --cached --quiet; then echo "no data changes"; else git commit -m "data: daily update $(date -u +%F)" && git push; fi
+
+      - name: Update review-queue issue
+        continue-on-error: true
+        run: |
+          body=$(head -c 60000 data/review/REVIEW.md)
+          num=$(gh issue list --label review-queue --state open --json number --jq '.[0].number')
+          if [ -z "$num" ]; then
+            gh label create review-queue --color FBCA04 --description "BOXAIZ review queue" 2>/dev/null || true
+            gh issue create --title "قائمة المراجعة" --label review-queue --body "$body"
+          else
+            gh issue edit "$num" --body "$body"
+          fi
+
+      # Deploy: publish the built site to the `deploy` branch. Hostinger's Git
+      # integration pulls that branch into the subdomain folder (webhook).
+      - name: Publish deploy branch
+        run: |
+          cd dist
+          git init -q -b deploy
+          git config user.name "boxaiz-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "deploy $(date -u +%FT%TZ) from ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" deploy
+      - name: Notify Hostinger (auto-deploy webhook)
+        if: env.HOSTINGER_WEBHOOK != ''
+        continue-on-error: true
+        run: curl -fsS -X POST "$HOSTINGER_WEBHOOK" -o /dev/null && echo "webhook sent"
+
+      - name: Summary
+        if: always()
+        run: |
+          echo "## BOXAIZ update" >> "$GITHUB_STEP_SUMMARY"
+          node -e "const r=require('./data/logs/runs.json').slice(0,6);for(const x of r)console.log('- '+x.job+': '+(x.ok?'OK':'errors')+' '+JSON.stringify(x.info)+(x.errors.length?' — '+x.errors.slice(0,3).join('; '):''))" >> "$GITHUB_STEP_SUMMARY" || true

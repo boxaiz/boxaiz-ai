@@ -1,0 +1,33 @@
+---
+// Search box + optional selects + result count, used by list pages inside a [data-filters] root.
+interface Select { key: string; label: string; options: { value: string; label: string }[] }
+interface Props { placeholder: string; selects?: Select[] }
+const { placeholder, selects = [] } = Astro.props;
+---
+<div class="tb">
+  <label class="srch">
+    <span class="sr-only">بحث</span>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="M20 20l-3.5-3.5" /></svg>
+    <input class="input" type="search" data-search placeholder={placeholder} autocomplete="off" />
+  </label>
+  {selects.map((s) => (
+    <label class="sel">
+      <span class="sr-only">{s.label}</span>
+      <select class="input" data-select={s.key} aria-label={s.label}>
+        <option value="">{s.label}: الكل</option>
+        {s.options.map((o) => <option value={o.value}>{o.label}</option>)}
+      </select>
+    </label>
+  ))}
+  <p class="count" data-count aria-live="polite"></p>
+</div>
+<style>
+  .tb { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 18px; }
+  .srch { position: relative; flex: 1 1 320px; }
+  .srch svg { position: absolute; inset-inline-start: 14px; top: 50%; translate: 0 -50%; width: 18px; height: 18px; color: var(--ink-3); pointer-events: none; }
+  .srch .input { padding-inline-start: 42px; }
+  .sel { flex: 0 1 200px; }
+  .sel .input { cursor: pointer; }
+  .count { flex-basis: 100%; font-size: 13.5px; color: var(--ink-3); }
+  @media (max-width: 640px) { .sel { flex: 1 1 140px; } }
+</style>

@@ -1,0 +1,57 @@
+---
+import type { Repo } from '../data/extras';
+import { repoCategoryName, compact, full } from '../data/extras';
+import { relative, formatDate } from '../lib/format';
+interface Props { repo: Repo }
+const { repo } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const [owner, name] = repo.fullName.split('/');
+const s = repo.stats!;
+---
+<a class="card-x repo" href={`${base}github/${repo.id}`}
+   data-item data-cat={repo.category} data-license={repo.license} data-gpu={repo.gpu} data-api={repo.paidApi}
+   data-text={`${repo.fullName} ${repo.description} ${repoCategoryName[repo.category]} ${repo.language ?? ''}`}>
+  <div class="tile">
+    <span class="code-lines" aria-hidden="true"></span>
+    <h3 class="repo-name mono"><span class="owner">{owner}/</span><span class="nm">{name}</span></h3>
+  </div>
+  <div class="txt">
+    <div class="row1">
+      <span class="label">{repoCategoryName[repo.category]}</span>
+      {repo.paidApi === 'no' ? <span class="badge free">مجاني بالكامل</span> : <span class="badge free">مجاني · API اختياري</span>}
+    </div>
+    <p class="desc">{repo.description}</p>
+    <p class="stats" title={`حتى ${formatDate(s.fetchedAt)}: ${full(s.stars)} نجمة و${full(s.forks)} تفرّعاً`}>
+      <span class="st"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z" fill="currentColor" /></svg>{compact(s.stars)}</span>
+      <span class="st"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="6" cy="5" r="2" /><circle cx="18" cy="5" r="2" /><circle cx="12" cy="19" r="2" /><path d="M6 7v2a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V7M12 12v5" /></svg>{compact(s.forks)}</span>
+      <span class="latin lic">{repo.license}</span>
+    </p>
+    <p class="meta">
+      {repo.language && <><span class="latin">{repo.language}</span><span class="dot-sep"></span></>}
+      <span>آخر تحديث {relative(s.pushedAt)}</span>
+    </p>
+  </div>
+</a>
+<style>
+  .card-x { display: flex; flex-direction: column; padding: 10px; border: 1px solid var(--line); border-radius: var(--r-card); background: var(--sheet); transition: border-color 0.15s; min-width: 0; }
+  .card-x:hover { border-color: color-mix(in srgb, var(--ink) 28%, var(--line)); }
+  .tile { position: relative; aspect-ratio: 16 / 9; border-radius: var(--r-img); background: var(--tile-a); overflow: hidden; display: flex; align-items: flex-end; padding: 16px; direction: ltr; }
+  .code-lines { position: absolute; inset: 14px 16px auto 16px; height: 50%; background:
+      linear-gradient(var(--line), var(--line)) 0 0 / 46% 2px no-repeat,
+      linear-gradient(var(--line), var(--line)) 18px 12px / 58% 2px no-repeat,
+      linear-gradient(var(--line), var(--line)) 18px 24px / 36% 2px no-repeat,
+      linear-gradient(var(--line), var(--line)) 36px 36px / 50% 2px no-repeat,
+      linear-gradient(var(--line), var(--line)) 0 48px / 30% 2px no-repeat; }
+  .repo-name { position: relative; display: flex; flex-direction: column; line-height: 1.3; min-width: 0; font-weight: 400; text-align: left; }
+  .owner { font-size: 12.5px; color: var(--ink-3); overflow-wrap: anywhere; }
+  .nm { font-size: 19px; font-weight: 600; color: var(--ink); overflow-wrap: anywhere; }
+  .txt { padding: 14px 6px 6px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
+  .row1 { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .row1 .badge { height: 22px; font-size: 11.5px; padding: 0 7px; }
+  .desc { font-size: 14.5px; line-height: 1.75; color: var(--ink-3); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .stats { margin-top: auto; padding-top: 10px; display: flex; align-items: center; gap: 14px; font-size: 13.5px; color: var(--ink-2); font-weight: 500; }
+  .st { display: inline-flex; align-items: center; gap: 5px; }
+  .st svg { width: 14px; height: 14px; color: var(--ink-3); }
+  .lic { margin-inline-start: auto; font-size: 12px; color: var(--ink-3); }
+  .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: 12.5px; color: var(--ink-3); }
+</style>

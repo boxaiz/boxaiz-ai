@@ -1,0 +1,95 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import ToolCard from '../../components/ToolCard.astro';
+import { tools, toolCategoryName, accessName, type Tool } from '../../data/extras';
+import { formatDate } from '../../lib/format';
+
+export function getStaticPaths() {
+  return tools.map((t) => ({ params: { id: t.id }, props: { tool: t } }));
+}
+const { tool } = Astro.props as { tool: Tool };
+const free = tool.pricing === 'free';
+const ok = tool.status === 'verified';
+const same = tools.filter((t) => t.id !== tool.id && t.category === tool.category && t.pricing === tool.pricing);
+const list = (same.length ? same : tools.filter((t) => t.id !== tool.id && t.pricing === tool.pricing)).slice(0, 4);
+---
+<Base title={tool.name} description={tool.description} active={free ? 'tools' : 'freemium'}>
+  <PageHead title={tool.name} lead={tool.description} crumbs={[free ? { href: 'tools', label: 'الأدوات المجانية' } : { href: 'tools/freemium', label: 'مجانية جزئياً' }]}>
+    <span slot="eyebrow" class:list={['badge', !ok ? 'partial' : free ? 'free' : 'partial']}>{!ok ? 'بحاجة للتحقق' : free ? 'مجاني بالكامل' : 'مجاني جزئياً'}</span>
+    <div class="acts">
+      <a class="btn solid" href={tool.url} target="_blank" rel="noopener nofollow">زيارة الموقع الرسمي</a>
+    </div>
+    <p class="verified">آخر تحقق: {formatDate(tool.verifiedAt)}</p>
+  </PageHead>
+
+  <section class="container detail">
+    {tool.status !== 'verified' && (
+      <div class="recheck" role="note"><strong>بحاجة لإعادة التحقق:</strong> {tool.review?.reason} لا نعتبرها {free ? 'مجانية بالكامل' : 'مجانية جزئياً'} حتى نراجع صفحة أسعارها.</div>
+    )}
+    <div class:list={['price', free ? 'is-free' : 'is-partial']}>
+      <h2>{free ? 'لماذا نعتبرها مجانية بالكامل؟' : 'ما الذي تحصل عليه مجاناً؟'}</h2>
+      <p>{tool.pricingNote}</p>
+      {tool.freeLimits.length > 0 && <ul>{tool.freeLimits.map((l) => <li>{l}</li>)}</ul>}
+    </div>
+
+    <h2>المزايا</h2>
+    <ul class="list">{tool.features.map((f) => <li>{f}</li>)}</ul>
+
+    <h2>القيود</h2>
+    <ul class="list">{tool.limitations.map((f) => <li>{f}</li>)}</ul>
+
+    <h2>طريقة الاستخدام</h2>
+    <p class="how">{tool.howToUse}</p>
+
+    <dl class="facts">
+      <div><dt>التصنيف</dt><dd>{toolCategoryName[tool.category]}</dd></div>
+      <div><dt>طريقة الوصول</dt><dd>{tool.access.map((a) => accessName[a]).join('، ')}</dd></div>
+      <div><dt>المنصات</dt><dd>{tool.platforms ? tool.platforms.join('، ') : <span class="muted">لم نتحقق بعد</span>}</dd></div>
+      <div><dt>دعم العربية</dt><dd>{tool.arabic === 'confirmed' ? 'مؤكد' : <span class="muted">لم نتحقق بعد</span>}</dd></div>
+      <div><dt>آخر تحقق</dt><dd>{formatDate(tool.verifiedAt)}</dd></div>
+    </dl>
+
+    <h2>مصادر التحقق</h2>
+    <ul class="sources">
+      {tool.sources.map((s) => <li><a href={s.url} target="_blank" rel="noopener nofollow" class="latin">{s.url.replace(/^https?:\/\//, '')}</a><span>{s.note}</span></li>)}
+    </ul>
+    <p class="muted small">اسم الأداة وعلامتها التجارية ملك لأصحابها. الأسعار والحدود قد تتغير؛ راجع الموقع الرسمي قبل الاعتماد عليها.</p>
+  </section>
+
+  {list.length > 0 && (
+    <section class="section">
+      <div class="container">
+        <header class="sec-head"><h2>أدوات مشابهة</h2></header>
+        <div class="grid-4">{list.map((t) => <ToolCard tool={t} />)}</div>
+      </div>
+    </section>
+  )}
+</Base>
+<style>
+  .acts { margin-top: 26px; display: flex; gap: 12px; justify-content: center; }
+  .verified { margin-top: 12px !important; font-size: 13.5px !important; color: var(--ink-3) !important; }
+  .detail { max-width: 720px; padding-bottom: 72px; }
+  .recheck { margin-bottom: 20px; padding: 14px 18px; border-radius: var(--r-card); background: var(--danger-soft); font-size: 15px; line-height: 1.8; }
+  .recheck strong { color: var(--danger); }
+  .detail h2 { font-size: 21px; margin: 36px 0 10px; }
+  .price { padding: 20px 22px; border-radius: var(--r-card); }
+  .price h2 { margin-top: 0; font-size: 18px; }
+  .price.is-free { background: var(--free-soft); }
+  .price.is-partial { background: var(--partial-soft); }
+  .price p, .price li { font-size: 16px; line-height: 1.9; color: var(--ink); }
+  .price ul { margin: 8px 0 0; padding-inline-start: 20px; }
+  .list { margin: 0; padding-inline-start: 20px; }
+  .list li { font-size: 16.5px; line-height: 1.9; color: var(--ink-2); margin: 4px 0; }
+  .how { font-size: 16.5px; line-height: 1.95; color: var(--ink-2); }
+  .facts { margin: 36px 0 0; border-top: 1px solid var(--line); }
+  .facts > div { display: grid; grid-template-columns: 140px 1fr; gap: 16px; padding: 13px 0; border-bottom: 1px solid var(--line); font-size: 15.5px; }
+  dt { color: var(--ink-3); }
+  dd { margin: 0; }
+  .sources { list-style: none; margin: 0; padding: 0; }
+  .sources li { display: flex; flex-direction: column; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .sources a { color: var(--accent); font-size: 14px; direction: ltr; text-align: right; overflow-wrap: anywhere; }
+  .sources span { font-size: 14px; color: var(--ink-3); }
+  .small { font-size: 13.5px; margin-top: 18px; }
+  @media (max-width: 520px) { .facts > div { grid-template-columns: 110px 1fr; } }
+</style>

@@ -1,0 +1,23 @@
+{
+  "name": "boxaiz-ai",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "BOXAIZ AI — Arabic directory of free AI tools and open-source GitHub projects (static Astro site).",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "node scripts/check-site.mjs",
+    "update:daily": "node scripts/refresh-github.mjs && node scripts/fetch-releases.mjs && node scripts/discover-repos.mjs && node scripts/build-review.mjs",
+    "update:weekly": "node scripts/watch-pricing.mjs && node scripts/discover-tools.mjs && node scripts/build-review.mjs"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-sans-arabic": "5.3.0",
+    "@fontsource/inter": "5.3.0",
+    "astro": "7.4.11"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

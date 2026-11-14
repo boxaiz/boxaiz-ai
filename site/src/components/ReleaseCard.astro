@@ -1,0 +1,53 @@
+---
+import type { Release } from '../data/extras';
+import { repoById, repoCategoryName } from '../data/extras';
+import { formatDate, relative } from '../lib/format';
+interface Props { release: Release; variant?: 'grid' | 'big' }
+const { release, variant = 'grid' } = Astro.props;
+const repo = repoById[release.repoId];
+const base = import.meta.env.BASE_URL;
+const [owner, name] = release.fullName.split('/');
+const title = release.name && release.name !== release.tag && !release.name.includes(release.tag) ? release.name : null;
+---
+<article class:list={['rel', variant]} data-item data-cat={repo.category} data-text={`${release.fullName} ${release.tag} ${release.name ?? ''} ${repo.description}`}>
+  <a class="tile" href={release.url} target="_blank" rel="noopener nofollow" tabindex="-1" aria-hidden="true">
+    <span class="code-lines"></span>
+    <span class="rn mono"><span class="owner">{owner}/{name}</span><span class="tag">{release.tag}</span></span>
+  </a>
+  <div class="txt">
+    <p class="label">{repoCategoryName[repo.category]}</p>
+    <h3><a href={release.url} target="_blank" rel="noopener nofollow">إصدار جديد من <span class="latin">{name}</span>: <span class="latin">{release.tag}</span></a></h3>
+    {title && <p class="nm latin">{title}</p>}
+    {variant === 'big' && <p class="ex">{repo.description}</p>}
+    <p class="meta">
+      <time datetime={release.publishedAt} title={formatDate(release.publishedAt)}>{relative(release.publishedAt)}</time>
+      <span class="dot-sep"></span>
+      <a href={`${base}github/${repo.id}`}>صفحة المشروع</a>
+      <span class="dot-sep"></span>
+      <a href={release.url} target="_blank" rel="noopener nofollow">ملاحظات الإصدار على GitHub</a>
+    </p>
+  </div>
+</article>
+<style>
+  .rel { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+  .tile { position: relative; display: flex; align-items: flex-end; aspect-ratio: 16 / 9; padding: 16px; border-radius: var(--r-img); background: var(--tile-a); overflow: hidden; direction: ltr; transition: opacity 0.15s; }
+  .rel:hover .tile { opacity: 0.9; }
+  .code-lines { position: absolute; inset: 14px 16px auto 16px; height: 50%; background:
+      linear-gradient(var(--line), var(--line)) 0 0 / 46% 2px no-repeat,
+      linear-gradient(var(--line), var(--line)) 18px 12px / 58% 2px no-repeat,
+      linear-gradient(var(--line), var(--line)) 18px 24px / 36% 2px no-repeat,
+      linear-gradient(var(--line), var(--line)) 36px 36px / 50% 2px no-repeat; }
+  .rn { position: relative; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .owner { font-size: 12.5px; color: var(--ink-3); overflow-wrap: anywhere; }
+  .tag { align-self: flex-start; font-size: 17px; font-weight: 600; color: var(--ink); padding: 3px 10px; border-radius: 6px; background: var(--sheet); box-shadow: 0 0 0 1px var(--line); overflow-wrap: anywhere; }
+  .big .tag { font-size: 24px; }
+  .txt { display: flex; flex-direction: column; gap: 6px; }
+  h3 { font-size: 17.5px; line-height: 1.6; }
+  h3 a:hover { color: var(--accent); }
+  .big h3 { font-size: 26px; line-height: 1.5; }
+  .nm { font-size: 14.5px; color: var(--ink-2); text-align: right; overflow-wrap: anywhere; }
+  .ex { font-size: 16px; line-height: 1.85; color: var(--ink-2); }
+  .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: 12.5px; color: var(--ink-3); }
+  .meta a:hover { color: var(--ink); }
+  @media (max-width: 640px) { .big h3 { font-size: 21px; } }
+</style>

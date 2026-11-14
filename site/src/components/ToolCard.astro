@@ -1,0 +1,47 @@
+---
+import type { Tool } from '../data/extras';
+import { toolCategoryName, accessName } from '../data/extras';
+import { formatDate } from '../lib/format';
+interface Props { tool: Tool }
+const { tool } = Astro.props;
+const base = import.meta.env.BASE_URL;
+let h = 0;
+for (const ch of tool.id) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+const free = tool.pricing === 'free';
+---
+<a class="card-x tool" href={`${base}tools/${tool.id}`}
+   data-item data-cat={tool.category} data-access={tool.access.join(' ')}
+   data-text={`${tool.name} ${tool.description} ${toolCategoryName[tool.category]} ${tool.features.join(' ')}`}>
+  <div class="tile" aria-hidden="true">
+    <span class="glow" style={`--x:${20 + (h % 60)}%;--y:${15 + ((h >> 4) % 60)}%`}></span>
+    <span class="grid-bg"></span>
+    <span class="mono-mark latin" style={`--rot:${(h % 7) - 3}deg`}>{tool.name.slice(0, 1)}</span>
+  </div>
+  <div class="txt">
+    <div class="row1">
+      <h3 class="latin">{tool.name}</h3>
+      {free ? <span class="badge free">مجاني</span> : <span class="badge partial">مجاني جزئياً</span>}
+    </div>
+    <p class="desc">{tool.description}</p>
+    {!free && tool.freeLimits[0] && <p class="limit">المجاني: {tool.freeLimits[0]}</p>}
+    <p class="meta">
+      <span>{toolCategoryName[tool.category]}</span><span class="dot-sep"></span>
+      <span>{accessName[tool.access[0]]}</span><span class="dot-sep"></span>
+      <span>تحقق: {formatDate(tool.verifiedAt)}</span>
+    </p>
+  </div>
+</a>
+<style>
+  .card-x { display: flex; flex-direction: column; padding: 10px; border: 1px solid var(--line); border-radius: var(--r-card); background: var(--sheet); transition: border-color 0.15s; min-width: 0; }
+  .card-x:hover { border-color: color-mix(in srgb, var(--ink) 28%, var(--line)); }
+  .tile { position: relative; aspect-ratio: 16 / 9; border-radius: var(--r-img); background: var(--tile-a); overflow: hidden; display: grid; place-items: center; }
+  .glow { position: absolute; inset: 0; background: radial-gradient(circle at var(--x) var(--y), color-mix(in srgb, var(--art) 22%, transparent), transparent 60%); }
+  .grid-bg { position: absolute; inset: 0; background-image: radial-gradient(circle, color-mix(in srgb, var(--ink) 14%, transparent) 1px, transparent 1.2px); background-size: 14px 14px; mask-image: radial-gradient(ellipse at center, #000 30%, transparent 75%); }
+  .mono-mark { position: relative; width: 64px; height: 64px; border-radius: 16px; display: grid; place-items: center; background: var(--sheet); color: var(--ink); font-size: 30px; font-weight: 600; box-shadow: 0 0 0 1px var(--line); transform: rotate(var(--rot)); }
+  .txt { padding: 14px 6px 6px; display: flex; flex-direction: column; gap: 4px; flex: 1; }
+  .row1 { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  h3 { font-size: 17.5px; line-height: 1.5; text-align: right; overflow-wrap: anywhere; }
+  .desc { font-size: 14.5px; line-height: 1.75; color: var(--ink-3); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .limit { font-size: 13.5px; color: var(--partial); line-height: 1.6; }
+  .meta { margin-top: auto; padding-top: 8px; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: 12.5px; color: var(--ink-3); }
+</style>

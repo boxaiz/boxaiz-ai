@@ -1,0 +1,68 @@
+---
+import Admin from '../../layouts/Admin.astro';
+import { reviewQueue } from '../../data/mock-admin';
+import { news, sortedNews } from '../../data/mock-news';
+import { categories, categoryBySlug } from '../../data/categories';
+import { formatDateTime, verificationLabel } from '../../lib/format';
+
+const queue = reviewQueue.map((q) => ({ ...q, item: news.find((n) => n.id === q.id)! }));
+const published = sortedNews.filter((n) => !reviewQueue.some((q) => q.id === n.id)).slice(0, 6);
+---
+<Admin title="مراجعة الأخبار" active="review">
+  <section class="panel">
+    <h2>بانتظار المراجعة ({queue.length})</h2>
+    <p class="muted hint">تصل هنا الأخبار منخفضة الثقة أو غير المؤكدة. لا تُنشر حتى توافق — يمكن تغيير هذه القاعدة من الإعدادات.</p>
+    {queue.map(({ item, reason }) => (
+      <details class="rv">
+        <summary>
+          <span class="chip warn">{verificationLabel[item.verification]}</span>
+          <span class="grow"><span class="t">{item.title}</span><span class="s">{item.source.name} · {formatDateTime(item.publishedAt)} · السبب: {reason}</span></span>
+          <span class="act">
+            <button class="btn sm primary" data-demo="سيُنشر الخبر في البناء القادم مع شارة التحقق الحالية.">نشر</button>
+            <button class="btn sm" data-demo="سيُخفى الخبر ولن يُعرض. يبقى في السجل للتدقيق.">إخفاء</button>
+          </span>
+        </summary>
+        <form class="edit" onsubmit="return false">
+          <label>العنوان العربي<input class="input" value={item.title} /></label>
+          <label>الملخص<textarea class="input" rows="3">{item.summary}</textarea></label>
+          <label>لماذا يهم<textarea class="input" rows="2">{item.whyItMatters}</textarea></label>
+          <div class="two">
+            <label>القسم<select class="input">{categories.map((c) => <option value={c.slug} selected={c.slug === item.category}>{c.short}</option>)}</select></label>
+            <label>حالة التحقق<select class="input"><option selected={item.verification === 'confirmed'}>مؤكد</option><option selected={item.verification === 'unconfirmed'}>غير مؤكد</option><option selected={item.verification === 'rumor'}>شائعة</option></select></label>
+          </div>
+          <label>ملاحظة التحقق (تظهر للقارئ)<input class="input" value={item.verificationNote ?? ''} /></label>
+          <p class="muted s">المصدر: <a href={item.source.url} target="_blank" rel="noopener" style="color:var(--brand)">{item.source.url}</a> — العنوان الأصلي: <span class="latin">{item.originalTitle}</span></p>
+          <div><button class="btn primary sm" data-demo="سيُحفظ التعديل في overrides.json على GitHub، ويُنشر في البناء القادم.">حفظ التعديل والنشر</button></div>
+        </form>
+      </details>
+    ))}
+  </section>
+
+  <section class="panel" style="margin-top:16px">
+    <h2>منشور مؤخراً</h2>
+    <div class="rows">
+      {published.map((n) => (
+        <div class="row">
+          <span class="chip brand">{categoryBySlug[n.category].short}</span>
+          <div class="grow"><div class="t">{n.title}</div><div class="s">{n.source.name} · درجة <span class="num">{n.score?.toFixed(1)}</span></div></div>
+          <button class="btn sm ghost" data-demo="سيُثبَّت الخبر في أعلى الصفحة الرئيسية لمدة 24 ساعة.">تثبيت</button>
+          <button class="btn sm ghost" data-demo="سيُخفى الخبر من الموقع في البناء القادم.">إخفاء</button>
+        </div>
+      ))}
+    </div>
+  </section>
+</Admin>
+<style>
+  .hint { margin: -6px 0 10px; font-size: 13.5px; }
+  .rv { border-top: 1px solid var(--line); }
+  .rv summary { display: flex; align-items: center; gap: 12px; padding: 14px 0; cursor: pointer; list-style: none; flex-wrap: wrap; }
+  .rv summary::-webkit-details-marker { display: none; }
+  .grow { flex: 1; min-width: 220px; display: flex; flex-direction: column; }
+  .t { font-weight: 600; }
+  .s { font-size: 13px; color: var(--ink-3); }
+  .act { display: flex; gap: 6px; }
+  .edit { display: grid; gap: 10px; padding: 4px 0 18px; }
+  .edit label { display: grid; gap: 4px; font-size: 13.5px; color: var(--ink-2); }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  textarea.input { resize: vertical; }
+</style>

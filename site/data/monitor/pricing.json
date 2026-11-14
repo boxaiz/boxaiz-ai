@@ -1,0 +1,311 @@
+{
+  "https://www.shotcut.org/features/": {
+    "hash": "7ba8b5b1c5dc986b",
+    "lines": [
+      "Shotcut is a free, open source, cross-platform video editor for Windows, Mac and Linux. Major features include support for a wide range of formats; no import required meaning native timeline editing; Blackmagic Design support for input and preview monitoring; and resolution support to 4k."
+    ],
+    "known": [
+      "7ba8b5b1c5dc986b"
+    ],
+    "at": "2026-11-14T13:22:30.890Z"
+  },
+  "https://cline.bot/pricing": {
+    "hash": "587fda89b60b52d8",
+    "lines": [
+      "No! Cline is open source and supports providers like Anthropic, Gemini, OpenAI, OpenRouter, AWS Bedrock, GCP Vertex, Groq, Cerebras, Vercel AI Gateway, DeepSeek, and many more. You&#x27;re never locked into our platform or pricing. Switch providers or self-host anytime."
+    ],
+    "known": [
+      "587fda89b60b52d8"
+    ],
+    "at": "2026-11-14T13:22:30.890Z"
+  },
+  "https://n8n.io/pricing/": {
+    "hash": "11fd8bf3b2ba97cb",
+    "lines": [
+      ". Additionally, if you are a Business plan user you will receive a weekly email providing you with your production execution counts across all instances where you may have applied your Business plan license key. For annual Business plan subscribers, the n8n team will reach out to you when you are close to reaching 80% of your annual quota.",
+      ". Keep in mind that n8n won't automatically cancel any of your existing subscriptions (like Starter, Pro, Startup, Enterprise, or other Business plans). If you want to cancel one of those, you'll need to do it yourself. If you're on an annual plan and want to switch to Business, reach out to",
+      "1,600 Assistant credits/month",
+      "800 Assistant credits, plus 100 AI credits",
+      "Assistant (currently in preview) is included in all n8n Cloud plans except Enterprise. Each plan comes with a monthly allowance of Assistant credits: 1,600 on Starter and 4,000 or 9,600 on Pro, depending on your plan size.",
+      "Free trials include 800 credits, which expire when the trial ends.",
+      "If you're already using n8n, you can assess your weekly or monthly usage by reviewing your instance's execution logs.If you're not yet using n8n, you can estimate your usage by listing your main use cases and evaluating how often each one will run. Here are a few examples:",
+      "If you’d like to use the Business plan hosted by n8n,",
+      "Is the Business plan available on n8n Cloud?",
+      "No credit card is required for the n8n Cloud trial. A credit card is only required for the Business plan free trial.",
+      "Not yet. The Business plan is currently only available for self-hosted n8n.",
+      "On self-hosted n8n, Assistant is available in preview. You bring your own key (BYOK), so no credit limits apply.",
+      "Our pricing is not tied to how much it cost us to run n8n but the value it brings to you and your organisation.",
+      "Scheduled workflows: For workflows triggered on a regular schedule, count how many times the schedule runs in a month. For instance, a daily schedule would result in 30 or 31 executions per month, while one that runs every 5 minutes would result in about 8,600–8,900 executions monthly.",
+      "This makes your usage more predictable than other tools where you pay individually for every step or task. Plus n8n workflows you can do things in a single execution that would take 10,000 operations in other tools.",
+      "Trial limits: 1,000 executions, 5 concurrent executions, a 180-second execution timeout, and 1 team project",
+      "Under 20 employees? Check if you qualify for our Startup plan and get 50% off Business.",
+      "Up to 9,600 Assistant credits/month",
+      "What’s included in the n8n free trial?",
+      "When you start a free trial of n8n Cloud, you get:",
+      "When you start a free trial on the Business plan, you’ll get full access to all Business features for 14 days.",
+      "Yes, if you're on a monthly commitment, you can cancel at any time. Your subscription will then end at the close of your current billing cycle. If you're on an annual commitment, the cancellation will take effect at the end of the annual term. n8n does not offer pro-rata refunds.",
+      "n8n Plans and Pricing - n8n.io"
+    ],
+    "known": [
+      "11fd8bf3b2ba97cb"
+    ],
+    "at": "2026-11-14T13:22:30.890Z"
+  },
+  "https://chatgpt.com/pricing": {
+    "hash": "d50ece8ffe97f155",
+    "lines": [
+      ", a free plan for verified U.S. K–12 educators through June 2027, and",
+      "All data is encrypted in transit (TLS 1.2). Data at rest is encrypted at rest (AES-256), and strict access controls are used to limit who can access data. Our security team has an on-call rotation that has 24/7/365 coverage and is paged in case of any potential security incident. We offer a",
+      "Go, Free, and Plus plans are designed to be used by individuals. Business and Enterprise are for businesses. Business plans are available starting at 2 users. Please",
+      "Plan: Free, Feature: GPT Instant input maximum***, ~12 pages of text",
+      "Plan: Free, Feature: GPT Instant total context window, 27K",
+      "Plan: Free, Feature: GPT-5 Thinking Mini, Yes",
+      "Plan: Free, Feature: GPT-5.6 Luna, No",
+      "Plan: Free, Feature: GPT-5.6 Sol Pro, No",
+      "Plan: Free, Feature: GPT-5.6 Sol, No",
+      "Plan: Free, Feature: GPT-5.6 Terra, Limited access in Work and Codex on desktop",
+      "Plan: Free, Feature: GPT-6 Astra, No",
+      "Plan: Free, Feature: GPT-6 Luna, Yes",
+      "Plan: Free, Feature: GPT-6 Sol, No",
+      "Plan: Free, Feature: GPT-6.1 Sol, No",
+      "Plan: Go, Feature: GPT Instant input maximum***, ~40 pages of text",
+      "Plan: Go, Feature: GPT Instant total context window, 54K",
+      "Plan: Go, Feature: GPT Reasoning input maximum***, ~320 pages of text",
+      "Plan: Go, Feature: GPT Reasoning total context window, 256K",
+      "Plan: Go, Feature: GPT-5 Thinking Mini, Yes",
+      "Plan: Go, Feature: GPT-5.6 Luna, No",
+      "Plan: Go, Feature: GPT-5.6 Sol Pro, No",
+      "Plan: Go, Feature: GPT-5.6 Sol, No",
+      "Plan: Go, Feature: GPT-5.6 Terra, Limited access in Work and Codex on desktop",
+      "Plan: Go, Feature: GPT-6 Astra, No",
+      "Plan: Go, Feature: GPT-6 Luna, Yes",
+      "Plan: Go, Feature: GPT-6 Sol, No",
+      "Plan: Go, Feature: GPT-6.1 Sol, No",
+      "Plan: Plus, Feature: GPT Instant input maximum***, ~40 pages of text",
+      "Plan: Plus, Feature: GPT Instant total context window, 54K",
+      "Plan: Plus, Feature: GPT Reasoning input maximum***, ~320 pages of text",
+      "Plan: Plus, Feature: GPT Reasoning total context window, 256K",
+      "Plan: Plus, Feature: GPT-5 Thinking Mini, Expanded",
+      "Plan: Plus, Feature: GPT-5.6 Luna, Yes",
+      "Plan: Plus, Feature: GPT-5.6 Sol Pro, No",
+      "Plan: Plus, Feature: GPT-5.6 Sol, Yes",
+      "Plan: Plus, Feature: GPT-5.6 Terra, Yes",
+      "Plan: Plus, Feature: GPT-6 Astra, Yes",
+      "Plan: Plus, Feature: GPT-6 Luna, Yes",
+      "Plan: Plus, Feature: GPT-6 Sol, Yes",
+      "Plan: Plus, Feature: GPT-6.1 Sol, Yes",
+      "Plan: Pro, Feature: GPT Instant input maximum***, ~250 pages of text",
+      "Plan: Pro, Feature: GPT Instant total context window, 128K",
+      "Plan: Pro, Feature: GPT Reasoning input maximum***, ~680 pages of text",
+      "Plan: Pro, Feature: GPT Reasoning total context window, 400K",
+      "Plan: Pro, Feature: GPT-5 Thinking Mini, Unlimited*",
+      "Plan: Pro, Feature: GPT-5.6 Luna, Unlimited*",
+      "Plan: Pro, Feature: GPT-5.6 Sol Pro, Yes",
+      "Plan: Pro, Feature: GPT-5.6 Sol, Unlimited*",
+      "Plan: Pro, Feature: GPT-5.6 Terra, Unlimited*",
+      "Plan: Pro, Feature: GPT-6 Astra, Expanded",
+      "Plan: Pro, Feature: GPT-6 Luna, Expanded",
+      "Plan: Pro, Feature: GPT-6 Sol, Expanded",
+      "Plan: Pro, Feature: GPT-6.1 Sol, Expanded",
+      "Plan: Pro, Feature: Monthly API credits, with Pro 100, with Pro 200, or with Pro 500.****"
+    ],
+    "known": [
+      "d50ece8ffe97f155"
+    ],
+    "at": "2026-11-14T13:22:30.890Z"
+  },
+  "https://claude.com/pricing": {
+    "hash": "674f3ead5ea9c9f3",
+    "lines": [
+      "$100 a month in API credits to build on the Claude Platform",
+      "$200 a month in API credits, up from $100 on Max",
+      ". Both plans include Fable, our top model, for up to half your weekly limit, and a monthly API credit to build on the Claude Platform: $100 on Max, $200 on Ultra. Both plans are billed monthly. See the cards above for current pricing.",
+      ". On Team plans, Standard seats give more than Pro and Premium seats give 5x more than Standard. To manage capacity and make sure all users have fair access, we may limit your usage in other ways, such as weekly and monthly caps or model and feature usage, at our discretion. When you reach a limit, you can wait for it to reset, move to a higher plan, or, on paid plans, turn on",
+      "50% of weekly limits*",
+      "Canceling doesn&#x27;t delete your data. Your chats, projects, and files stay with your account, though some features aren&#x27;t available on the Free plan. For Pro, Max, and Ultra, your account moves to the Free plan once the period ends. For step-by-step help, see",
+      "Downgrades take effect at the end of your current billing period, and your chats, projects, and files stay with your account whichever plan you&#x27;re on.",
+      "For workloads that need to run in the US, US-only inference is available at 1.1x pricing for input and output tokens.",
+      "Get up to 2.5x faster speeds with fast mode for Opus 5.5 and Fable 5.2 at 2x standard pricing.",
+      "Limit every 5 hours",
+      "No 5-hour limit",
+      "No 5-hour limit for",
+      "Prompt caching pricing reflects 5-minute TTL. Learn about",
+      "Prompts &gt; 100K tokens",
+      "Prompts ≤ 100K tokens",
+      "Run Python code in a sandboxed environment for advanced data analysis. 50 free hours of usage daily per organization.",
+      "US$20/seat/month, billed annually, 20 seat minimum. Usage cost scales with model and task.",
+      "Up to $500 per month in pooled API credits",
+      "Upgrades take effect right away, and any unused time on your current plan is credited toward the new one, so you won&#x27;t pay twice for the same days.",
+      "When you choose to pay annually, you&#x27;re billed once up front for the year. If you&#x27;re already on a monthly plan, you can switch to annual in",
+      "Yes, Claude Enterprise and Claude API pricing can be customized for your organization with volume and committed-spend discounts through our sales team. We don&#x27;t publish discount rates, so figures you see elsewhere may not reflect our pricing.",
+      "You can cancel anytime, and your plan stays active until the end of your current billing period. To avoid the next charge, cancel at least 24 hours before your renewal date.",
+      "are built for people who work with Claude throughout the day and want longer, uninterrupted sessions. You get everything in Pro, plus more usage. Max gives you 5x the usage of Pro, every 5 hours and every week. Ultra gives you 10x the weekly usage of Pro, with no 5-hour limit for",
+      "gives you everything in a Free plan with more usage and more of Claude&#x27;s capabilities. That includes Claude Code, along with projects to organize your chats and documents, access to more Claude models, and Claude for Microsoft 365. You can choose a monthly or annual subscription.",
+      "is built for large businesses operating at scale. Pricing is $20 per seat per month plus usage billed at API rates, so cost scales with the models and tasks your team runs. Enterprise is billed annually and includes everything in Team plus advanced security and admin controls, including SCIM, audit logs, custom data retention, and role-based access. You can get started self-serve or"
+    ],
+    "known": [
+      "674f3ead5ea9c9f3"
+    ],
+    "at": "2026-11-14T13:22:30.890Z"
+  },
+  "https://www.deepl.com/en/pro": {
+    "hash": "d9492b18970aec63",
+    "lines": [
+      "1. The whole team shares the available limit",
+      "100 file translations per month",
+      "2. You set a limit per team member",
+      "20 file translations per month",
+      "3 file translations per month",
+      "A trial period is available for our Individual and Team plans. You won&#x27;t have to pay anything until the end of the trial, and you can cancel at any time. Trials aren&#x27;t available to users who have previously received a DeepL trial.",
+      "Free for 30 days. Cancel anytime.",
+      "We accept payment by credit or debit card, SEPA Direct Debit, and bank transfer (invoice). We don&#x27;t accept PayPal currently.",
+      "Yes, you can. When you add users, the changes take effect immediately. We&#x27;ll credit any previous payments on a prorated basis and deduct them from the first payment of your updated subscription."
+    ],
+    "known": [
+      "d9492b18970aec63",
+      "8dab1c99a797848a"
+    ],
+    "at": "2026-11-14T13:22:30.890Z"
+  },
+  "https://suno.com/pricing": {
+    "hash": "dd2ec1147f2ff6b4",
+    "lines": [
+      "10,000 credits per month",
+      "2,500 credits per month",
+      "20 song downloads per month",
+      "50 credits per day",
+      "60 song downloads per month",
+      "Best free model (v6-mini)"
+    ],
+    "known": [
+      "dd2ec1147f2ff6b4"
+    ],
+    "at": "2026-11-14T13:22:30.890Z"
+  },
+  "https://elevenlabs.io/pricing": {
+    "hash": "ad0fb1a76f76eba7",
+    "lines": [
+      "1.8M credits",
+      "10k credits",
+      "12 Months free",
+      "121k credits",
+      "30,000 credits for $1",
+      "30k credits",
+      "33M Characters",
+      "600k credits",
+      "6M credits",
+      "Each text character you generate consumes credits, with the exact cost depending on the model used. For V2 Multilingual models, 1 text character equals 1 credit. For V2 Flash/Turbo English and V2.5 Flash/Turbo Multilingual models, discounted pricing applies for API usage, costing between 0.5 and 1 credit per character.",
+      "Monthly price and included credits per plan: Free $0 (10,000 credits); Starter $6 (30,000 credits); Creator $22 (121,000 credits, $11 for the first month); Pro $99 (600,000 credits); Scale $299 (1,800,000 credits, 3 seats); Business $990 (6,000,000 credits, 10 seats); Enterprise is custom. Credits are shared across every product — see the per-product credit costs below.",
+      "Start with 30,000 credits for only $1.",
+      "Then $22 per month",
+      "Then $6 per month",
+      "Yes. Annual billing works out to two months free — you pay for 10 months (annual price = monthly price × 10). The equivalent monthly price on an annual plan is $5 for Starter, $18.33 for Creator, $82.50 for Pro, $249.17 for Scale, and $825 for Business."
+    ],
+    "known": [
+      "ad0fb1a76f76eba7"
+    ],
+    "at": "2026-11-14T13:22:30.890Z"
+  },
+  "https://www.krea.ai/pricing": {
+    "hash": "6f131e644996d1bf",
+    "lines": [
+      "Business plan is team-based. You pay for the compute pack you choose, and up to 50 members are included at no extra cost per member. Every member automatically receives all Business plan features and entitlements. All members share the workspace's compute units from your chosen pack. Teams that need more than 50 seats should talk to us about Enterprise.",
+      "Credits are added instantly after purchase and expire after 90 days.",
+      "New to Krea? Save up to 50% on your first plan",
+      "Purchase one-time compute packs for additional credits. Applied instantly and valid for 90",
+      "Workspaces share a pool of compute units that can be allocated across all members. Business plans offer flexible packs from 20k to 1.5M units per month at discounted rates. Enterprise plans have custom packages with volume discounts. You can monitor usage per member and set individual limits in Business plans."
+    ],
+    "known": [
+      "6f131e644996d1bf",
+      "a9dd7b917bb87538"
+    ],
+    "at": "2026-11-14T13:22:30.890Z"
+  },
+  "https://clipchamp.com/en/pricing/": {
+    "hash": "811f2bb3c25fe8ea",
+    "lines": [
+      "Access additional premium features with a Microsoft 365 Personal or Family subscription. Explore high-definition 4K UHD video exports, premium stock assets, and access the brand kit tool.",
+      "Compare free editing tools and premium access with Microsoft 365",
+      "Start editing videos with beginner-friendly tools for free. Premium features are now included with Microsoft 365 Personal and Family plans.",
+      "The standard plan of Clipchamp&#x27;s work version is an included service in some Microsoft 365 business and education licenses.",
+      "like AI subtitles, voiceovers, and silence removal. Export videos in up to 1080p (full HD) video resolution for free, with no watermarks."
+    ],
+    "known": [
+      "811f2bb3c25fe8ea"
+    ],
+    "at": "2026-11-14T13:22:30.890Z"
+  },
+  "https://bolt.new/pricing": {
+    "hash": "001c177f8c817a19",
+    "lines": [
+      "100MB file upload limit",
+      "10MB file upload limit",
+      "1M tokens per month",
+      "300K tokens daily limit",
+      "Start at 10M tokens per month",
+      "The Free plan includes 1 million tokens a month, with a daily limit of 300,000. Free plan tokens don’t roll over."
+    ],
+    "known": [
+      "001c177f8c817a19"
+    ],
+    "at": "2026-11-14T13:22:30.890Z"
+  },
+  "https://lovable.dev/pricing": {
+    "hash": "a48cdfc124f9455f",
+    "lines": [
+      "1 credit per message",
+      "No. Credits aren&#x27;t refundable or redeemable for cash or any other value.",
+      "No. Workspaces support unlimited members on all plans, and plans are priced by the credits they include, not by seats. Inviting more people doesn&#x27;t change your subscription cost; what changes is how quickly the group uses the workspace&#x27;s shared credits.",
+      "Paid subscribers get their plan&#x27;s credits added to their balance monthly. This balance can be used flexibly to cover building, Cloud, and AI features in user apps. On top, subscriptions include daily grants of 5 build credits (some regional plans cap these at 30 per month) and a monthly grant of 20 Cloud credits.",
+      "Start for free. Upgrade to get the capacity that exactly matches your team&#x27;s needs.",
+      "The free plan includes a daily grant of 5 build credits (up to 30 a month), plus monthly grants of 20 Cloud credits. The free plan also grants 4 credits usable by AI features built into user apps, to try the feature before subscribing.",
+      "Yes. If unused, monthly plan credits expire two (2) months after they&#x27;re issued, and annual plan credits expire one (1) month after your annual period ends. Top-up credits last twelve (12) months from purchase. Included grants of daily build credits expire at the end of each day and don&#x27;t roll over."
+    ],
+    "known": [
+      "a48cdfc124f9455f"
+    ],
+    "at": "2026-11-14T13:22:30.890Z"
+  },
+  "https://zapier.com/pricing": {
+    "hash": "265c8b581bdb9ffa",
+    "lines": [
+      "** Live Chat is included starting at the Professional 2,000 task tier plan and up.",
+      ". Zapier offers integrations for more than 9,000 apps and helps you easily move data between them to automate repetitive tasks.",
+      "1,500 activities per month",
+      "1.5K tasks /mo",
+      "1.5M tasks /mo",
+      "1.75M tasks /mo",
+      "100 tasks /mo",
+      "100K tasks /mo",
+      "10K tasks /mo",
+      "1M tasks /mo",
+      "200K tasks /mo",
+      "20K tasks /mo",
+      "2K tasks /mo",
+      "2M tasks /mo",
+      "300K tasks /mo",
+      "400 activities per month",
+      "400K tasks /mo",
+      "500K tasks /mo",
+      "50K tasks /mo",
+      "5K tasks /mo",
+      "750 tasks /mo",
+      "750K tasks /mo",
+      "Contact us for a custom plan with more than 20 chatbots",
+      "Pick any task tier, and if you reach your limit, you&#x27;ll be switched to pay-as-you-go unless you turn it off or move up to a higher tier.",
+      "Run automated behaviors up to 1,500 times per month.",
+      "Run automated behaviors up to 400 times per month.",
+      "Start automating with AI. Zaps, Tables, and Forms included (100 tasks per month).",
+      "Team and Enterprise. Team includes up to 25 users, and Enterprise includes unlimited users. Both let your organization build, share and manage automations in one account. Free and Professional plans are for one user.",
+      "The higher the task tier, the lower the cost per task. No matter which plan you choose, you&#x27;ll get more value the more you use Zapier.",
+      "What&#x27;s the difference between Zap workflows, triggers, actions, and tasks?",
+      "Will I be charged a task for any of Zapier&#x27;s built-in data tools?",
+      "Yes! When you choose to pre-pay for a year of service, you'll receive a discount compared to monthly payments, please view the pricing above. We also offer non-profits a 15% discount on any paid plan (excluding any pay-per-task charges). Learn more about",
+      "free 14-day trial"
+    ],
+    "known": [
+      "265c8b581bdb9ffa"
+    ],
+    "at": "2026-11-14T13:22:30.890Z"
+  }
+}

@@ -1,0 +1,47 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import Toolbar from '../../components/Toolbar.astro';
+import ToolCard from '../../components/ToolCard.astro';
+import { freeTools, needsCheckTools, toolCategoryName, accessName } from '../../data/extras';
+const base = import.meta.env.BASE_URL;
+const accessUsed = Object.entries(accessName).filter(([k]) => freeTools.some((t) => t.access.includes(k as never)));
+---
+<Base title="أدوات ومواقع ذكاء اصطناعي مجانية" active="tools">
+  <PageHead title="أدوات ومواقع مجانية بالكامل" lead={`${freeTools.length} أدوات تعمل دون اشتراك مدفوع ودون رصيد ينفد. تحققنا من كل أداة في موقعها الرسمي، والمصادر مذكورة في صفحة كل أداة.`}>
+    <span slot="eyebrow" class="badge free">مجاني بالكامل</span>
+  </PageHead>
+  <section class="container list" data-filters data-url>
+    <Toolbar
+      placeholder="ابحث باسم الأداة أو ما تريد فعله…"
+      selects={[{ key: 'access', label: 'طريقة الاستخدام', options: accessUsed.map(([value, label]) => ({ value, label })) }]}
+    />
+    <div class="pills start" data-group="cat" role="group" aria-label="التصنيف">
+      <button type="button" class="pill" data-value="">الكل</button>
+      {Object.entries(toolCategoryName).map(([slug, name]) => <button type="button" class="pill" data-value={slug}>{name}</button>)}
+    </div>
+    <div class="grid-4">{freeTools.map((t) => <ToolCard tool={t} />)}</div>
+    <p class="empty-note" data-empty hidden>لا أدوات مجانية بالكامل متحقق منها في هذا التصنيف بعد. جرّب «مجانية جزئياً».</p>
+    {needsCheckTools.length > 0 && (
+      <section class="check" aria-labelledby="check-h">
+        <h2 id="check-h">بحاجة لإعادة التحقق</h2>
+        <p>لاحظ نظام المراقبة تغيّراً في صفحات أسعار هذه الأدوات، لذلك لم نعد نصنّفها مجانية حتى نراجعها.</p>
+        <ul>{needsCheckTools.map((t) => <li><a href={`${base}tools/${t.id}`} class="latin">{t.name}</a> — {t.review?.reason}</li>)}</ul>
+      </section>
+    )}
+    <aside class="aside">
+      <p>كثير من أدوات توليد الصور والفيديو والصوت تقدّم خطة مجانية محدودة فقط، لذلك تجدها في قسم منفصل.</p>
+      <a class="btn" href={`${base}tools/freemium`}>الأدوات المجانية جزئياً</a>
+    </aside>
+  </section>
+</Base>
+<style>
+  .list { padding-bottom: 88px; }
+  .pills.start { justify-content: flex-start; margin-bottom: 28px; }
+  .aside { margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; color: var(--ink-2); }
+  .aside p { max-width: 60ch; }
+  .check { margin-top: 56px; padding: 18px 20px; border-radius: var(--r-card); background: var(--partial-soft); }
+  .check h2 { font-size: 18px; }
+  .check p, .check li { font-size: 15px; color: var(--ink-2); line-height: 1.8; }
+  .check a { color: var(--accent); }
+</style>

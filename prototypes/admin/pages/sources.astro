@@ -1,0 +1,53 @@
+---
+import Admin from '../../layouts/Admin.astro';
+import { sources } from '../../data/mock-admin';
+import { categories, categoryBySlug } from '../../data/categories';
+const typeLabel = { rss: 'RSS', github: 'GitHub', hackernews: 'Hacker News', reddit: 'Reddit', google_news: 'Google News' };
+const st = { ok: ['ok', 'يعمل'], empty: ['', 'لا جديد'], error: ['danger', 'خطأ'] } as const;
+---
+<Admin title="المصادر" active="sources">
+  <div slot="actions">
+    <a class="btn primary" href="#add">+ إضافة مصدر</a>
+  </div>
+  <section class="panel">
+    <div class="rows">
+      {sources.map((s) => (
+        <div class="row">
+          <label class="switch" title={s.enabled ? 'مفعّل' : 'معطّل'}>
+            <input type="checkbox" checked={s.enabled} aria-label={`تفعيل ${s.name}`} data-demo={`سيُحفظ تغيير حالة «${s.name}» في config.json على GitHub.`} />
+            <span></span>
+          </label>
+          <div class="grow">
+            <div class="t">{s.name} {s.official && <span class="chip ok">رسمي</span>}</div>
+            <div class="s"><span class="latin">{typeLabel[s.type]}</span> · {s.category === 'auto' ? 'تصنيف آلي' : categoryBySlug[s.category].short} · <span class="latin">{s.url}</span></div>
+            {s.lastError && <div class="s err">{s.lastError}</div>}
+          </div>
+          <span class={`chip ${st[s.lastStatus][0]}`}>{st[s.lastStatus][1]}{s.lastItems ? ` · ${s.lastItems}` : ''}</span>
+          <button class="btn sm ghost" data-demo="سيُفتح نموذج تعديل المصدر.">تعديل</button>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="panel" id="add" style="margin-top:16px">
+    <h2>إضافة مصدر</h2>
+    <form class="form" onsubmit="return false">
+      <label>الاسم<input class="input" placeholder="مثال: Mistral News" /></label>
+      <label>النوع<select class="input"><option>RSS</option><option>GitHub releases</option><option>Reddit</option><option>Hacker News</option></select></label>
+      <label class="full">الرابط<input class="input latin" placeholder="https://…/feed.xml" /></label>
+      <label>القسم<select class="input"><option value="auto">تصنيف آلي</option>{categories.map((c) => <option value={c.slug}>{c.short}</option>)}</select></label>
+      <label class="check"><input type="checkbox" /> مصدر رسمي (صادر عن الجهة نفسها)</label>
+      <div class="full"><button class="btn primary" data-demo="سيُختبر الرابط أولاً (هل يعيد أخباراً؟) ثم يُضاف إلى config.json.">اختبار وإضافة</button></div>
+    </form>
+  </section>
+</Admin>
+<style>
+  .grow .t { display: flex; gap: 8px; align-items: center; }
+  .s { overflow-wrap: anywhere; }
+  .err { color: var(--danger); }
+  .form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .form label { display: grid; gap: 4px; font-size: 13.5px; color: var(--ink-2); }
+  .form .full { grid-column: 1 / -1; }
+  .form .check { display: flex; align-items: center; gap: 8px; align-self: end; padding-bottom: 10px; }
+  @media (max-width: 640px) { .form { grid-template-columns: 1fr; } }
+</style>

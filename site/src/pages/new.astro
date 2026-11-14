@@ -1,0 +1,43 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import { discoveries } from '../data/extras';
+import { formatDate } from '../lib/format';
+const base = import.meta.env.BASE_URL;
+---
+<Base title="أحدث الاكتشافات المجانية" active="new">
+  <PageHead title="أحدث الاكتشافات المجانية" lead="كل أداة مجانية أو مشروع مفتوح أضفناه مؤخراً، بترتيب الإضافة." />
+  <section class="container list" data-filters data-url>
+    <div class="pills" data-group="kind" role="group" aria-label="النوع">
+      <button type="button" class="pill" data-value="">الكل</button>
+      <button type="button" class="pill" data-value="tool">أدوات</button>
+      <button type="button" class="pill" data-value="repo">مشاريع GitHub</button>
+    </div>
+    <ol class="disc">
+      {discoveries.map((d) => (
+        <li data-item data-kind={d.kind} data-text={`${d.name} ${d.text}`}>
+          <a href={`${base}${d.href}`}>
+            <span class:list={['kind', d.kind]}>{d.kind === 'tool' ? 'أداة' : 'GitHub'}</span>
+            <span class="body"><strong class={d.kind === 'repo' ? 'mono' : 'latin'}>{d.name}</strong><span class="t">{d.text}</span></span>
+            <time datetime={d.addedAt}>{formatDate(d.addedAt)}</time>
+          </a>
+        </li>
+      ))}
+    </ol>
+  </section>
+</Base>
+<style>
+  .list { padding-bottom: 88px; max-width: 820px; }
+  .disc { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+  .disc li { border-bottom: 1px solid var(--line); }
+  .disc a { display: flex; align-items: flex-start; gap: 14px; padding: 18px 0; }
+  .disc a:hover strong { color: var(--accent); }
+  .kind { flex: none; width: 64px; height: 26px; display: grid; place-items: center; border-radius: 6px; font-size: 12px; font-weight: 600; margin-top: 2px; }
+  .kind.tool { background: var(--free-soft); color: var(--free); }
+  .kind.repo { background: var(--raised); color: var(--ink-2); font-family: var(--font-latin); }
+  .body { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+  .body strong { font-size: 16px; font-weight: 600; text-align: right; overflow-wrap: anywhere; }
+  .t { font-size: 14.5px; color: var(--ink-3); line-height: 1.7; }
+  time { flex: none; font-size: 12.5px; color: var(--ink-3); margin-top: 4px; }
+  @media (max-width: 520px) { time { display: none; } }
+</style>

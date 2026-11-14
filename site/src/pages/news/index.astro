@@ -1,0 +1,26 @@
+---
+import Base from '../../layouts/Base.astro';
+import PageHead from '../../components/PageHead.astro';
+import Toolbar from '../../components/Toolbar.astro';
+import ReleaseCard from '../../components/ReleaseCard.astro';
+import { releases, repoCategoryName } from '../../data/extras';
+---
+<Base title="إصدارات المشاريع" active="news">
+  <PageHead title="إصدارات المشاريع المفتوحة" lead="كل إصدار مستقر جديد من مشاريع الدليل، يُجلب آلياً من GitHub يومياً. نعرض الحقائق كما نشرها أصحاب المشروع، مع رابط ملاحظات الإصدار الرسمية." />
+  <section class="container list" data-filters data-url>
+    <Toolbar placeholder="ابحث باسم المشروع أو رقم الإصدار…" />
+    <div class="pills start" data-group="cat" role="group" aria-label="المجال">
+      <button type="button" class="pill" data-value="">الكل</button>
+      {Object.entries(repoCategoryName).map(([slug, name]) => <button type="button" class="pill" data-value={slug}>{name}</button>)}
+    </div>
+    <div class="grid-4 rel-grid">{releases.map((r) => <ReleaseCard release={r} />)}</div>
+    <p class="empty-note" data-empty hidden>لا إصدارات مطابقة.</p>
+    <p class="muted fine">التلخيص العربي للإصدارات بالذكاء الاصطناعي غير مفعّل حالياً، لأنه يحتاج خدمة مدفوعة.</p>
+  </section>
+</Base>
+<style>
+  .list { padding-bottom: 88px; }
+  .pills.start { justify-content: flex-start; margin-bottom: 32px; }
+  .rel-grid { row-gap: 44px; }
+  .fine { margin-top: 48px; font-size: 13.5px; text-align: center; }
+</style>

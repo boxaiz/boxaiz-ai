@@ -1,0 +1,35 @@
+---
+import Admin from '../../layouts/Admin.astro';
+import { categories } from '../../data/categories';
+import { sortedNews } from '../../data/mock-news';
+import { sources } from '../../data/mock-admin';
+const thresholds: Record<string, number> = { models: 7, creative: 6.5, assistants: 6.5, dev: 7, 'open-source': 6.5 };
+---
+<Admin title="التصنيفات" active="categories">
+  <section class="panel">
+    <p class="muted hint">«الأهم اليوم والأسبوع» قسم محسوب آلياً من درجة الأهمية، لذلك لا يظهر هنا. عتبة النشر: أقل درجة يُنشر بها الخبر في القسم.</p>
+    <div class="rows">
+      {categories.map((c) => (
+        <div class="row">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d={c.icon} /></svg></span>
+          <div class="grow">
+            <div class="t">{c.name}</div>
+            <div class="s">{c.description}</div>
+            <div class="s">{sortedNews.filter((n) => n.category === c.slug).length} خبر · {sources.filter((s) => s.category === c.slug).length} مصدر مخصص · المعرّف <span class="latin">/{c.slug}</span></div>
+          </div>
+          <label class="th">عتبة النشر
+            <input class="input num" type="number" min="0" max="10" step="0.5" value={thresholds[c.slug]} />
+          </label>
+          <button class="btn sm" data-demo="سيُحفظ الاسم والوصف والعتبة في config.json.">حفظ</button>
+        </div>
+      ))}
+    </div>
+  </section>
+</Admin>
+<style>
+  .hint { margin: 0 0 8px; font-size: 13.5px; }
+  .ic { width: 40px; height: 40px; border-radius: 11px; display: grid; place-items: center; background: var(--brand-soft); color: var(--brand); flex: none; }
+  .ic svg { width: 22px; height: 22px; }
+  .th { display: grid; gap: 2px; font-size: 12.5px; color: var(--ink-3); width: 110px; }
+  .th .input { padding: 6px 10px; }
+</style>

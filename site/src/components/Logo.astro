@@ -1,0 +1,27 @@
+---
+// BOXAIZ mark: an open box seen from above, with one signal dot.
+interface Props { size?: number; withText?: boolean; onFrame?: boolean }
+const { size = 30, withText = true, onFrame = false } = Astro.props;
+---
+<span class:list={['logo', { 'on-frame': onFrame }]}>
+  <svg width={size} height={size} viewBox="0 0 32 32" aria-hidden="true">
+    <rect x="1" y="1" width="30" height="30" rx="8" class="lg-bg" />
+    <path d="M9 12.5 16 8.5l7 4v8l-7 4-7-4z" fill="none" class="lg-ink" stroke-width="1.8" stroke-linejoin="round" />
+    <path d="M9 12.5 16 16.5l7-4M16 16.5v8" fill="none" class="lg-ink" stroke-width="1.8" stroke-linejoin="round" opacity=".55" />
+    <circle cx="23.5" cy="8.5" r="2.6" class="lg-dot" />
+  </svg>
+  {withText && <span class="word latin">BOXAIZ<span class="ai">AI</span></span>}
+</span>
+<style>
+  .logo { display: inline-flex; align-items: center; gap: 10px; direction: ltr; }
+  .lg-bg { fill: var(--raised); stroke: var(--line); }
+  .lg-ink { stroke: var(--ink); }
+  .lg-dot { fill: var(--accent); }
+  .word { font-weight: 600; font-size: 18px; letter-spacing: 0.3px; color: var(--ink); display: inline-flex; align-items: center; gap: 6px; }
+  .ai { font-size: 11px; font-weight: 600; letter-spacing: 0.5px; padding: 1px 6px; border-radius: 5px; background: var(--accent-soft); color: var(--accent); }
+  .on-frame .lg-bg { fill: #ffffff; stroke: #ffffff; }
+  .on-frame .lg-ink { stroke: #171717; }
+  .on-frame .lg-dot { fill: #4b5bd7; }
+  .on-frame .word { color: #fff; }
+  .on-frame .ai { background: rgb(255 255 255 / 0.14); color: #fff; }
+</style>

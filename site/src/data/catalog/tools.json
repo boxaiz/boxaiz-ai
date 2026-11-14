@@ -1,0 +1,809 @@
+[
+  {
+    "id": "kdenlive",
+    "name": "Kdenlive",
+    "url": "https://kdenlive.org/",
+    "category": "editing",
+    "pricing": "free",
+    "pricingNote": "محرر فيديو مجاني ومفتوح المصدر من مجتمع KDE، دون خطط مدفوعة.",
+    "freeLimits": [],
+    "description": "محرر فيديو احترافي مجاني يضيف ترجمة نصية تلقائية للمقاطع بتحويل الكلام إلى نص.",
+    "features": [
+      "تحرير فيديو متعدد المسارات",
+      "إنشاء الترجمة النصية بالتفريغ الآلي للكلام",
+      "يدعم محرّكَي التعرف على الكلام Whisper وVOSK"
+    ],
+    "limitations": [
+      "يجب تنزيل نماذج التعرف على الكلام من الإعدادات قبل الاستخدام",
+      "ميزة الترجمة الآلية بين اللغات تنزّل نموذجاً بحجم 9GB وقد تستهلك الذاكرة والمعالج بالكامل",
+      "لم نتحقق من جودة التفريغ للعربية"
+    ],
+    "howToUse": "نزّل البرنامج من الموقع الرسمي، ثم من الإعدادات اختر قسم «تحويل الكلام إلى نص» وحمّل نموذج Whisper أو VOSK، وبعدها استخدم أداة الترجمة النصية على المقطع.",
+    "access": [
+      "desktop"
+    ],
+    "platforms": null,
+    "arabic": null,
+    "logo": null,
+    "sources": [
+      {
+        "url": "https://kdenlive.org/",
+        "note": "محرر فيديو مجاني ومفتوح المصدر، وترجمة نصية بالتفريغ الآلي"
+      },
+      {
+        "url": "https://docs.kdenlive.org/effects_and_filters/speech_to_text.html",
+        "note": "محركا VOSK وWhisper، وتنزيل النماذج، وحجم نموذج الترجمة"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14",
+    "status": "verified",
+    "review": null
+  },
+  {
+    "id": "shotcut",
+    "name": "Shotcut",
+    "url": "https://www.shotcut.org/",
+    "category": "editing",
+    "pricing": "free",
+    "pricingNote": "محرر فيديو مجاني ومفتوح المصدر، دون خطط مدفوعة.",
+    "freeLimits": [],
+    "description": "محرر فيديو مجاني متعدد المنصات، يحوّل الكلام المنطوق في المقطع إلى ترجمة نصية ويحوّل النص إلى كلام.",
+    "features": [
+      "تحرير فيديو على ويندوز وماك ولينكس",
+      "تحويل الكلام المنطوق إلى نص ترجمة",
+      "تحويل النص إلى كلام"
+    ],
+    "limitations": [
+      "صفحة المزايا لا تذكر التقنية المستخدمة في التفريغ، ولا إن كان يعمل دون إنترنت",
+      "لم نتحقق من دعم العربية في التفريغ"
+    ],
+    "howToUse": "نزّل البرنامج من الموقع الرسمي، وافتح المقطع، ثم استخدم ميزة تحويل الكلام إلى نص من أدوات الترجمة النصية.",
+    "access": [
+      "desktop"
+    ],
+    "platforms": [
+      "ويندوز",
+      "ماك",
+      "لينكس"
+    ],
+    "arabic": null,
+    "logo": null,
+    "sources": [
+      {
+        "url": "https://www.shotcut.org/features/",
+        "note": "مجاني ومفتوح المصدر ومتعدد المنصات، وتحويل الكلام إلى نص الترجمة"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14",
+    "status": "verified",
+    "review": null
+  },
+  {
+    "id": "audacity-openvino",
+    "name": "OpenVINO AI Plugins for Audacity",
+    "url": "https://www.audacityteam.org/download/openvino/",
+    "category": "audio-music",
+    "pricing": "free",
+    "pricingNote": "إضافات مفتوحة المصدر من Intel برخصة GPL-3.0 لبرنامج Audacity المجاني.",
+    "freeLimits": [],
+    "description": "مجموعة مؤثرات بالذكاء الاصطناعي داخل محرر الصوت Audacity: فصل الآلات، وإزالة الضجيج، وتفريغ الكلام، وتوليد الموسيقى.",
+    "features": [
+      "فصل المقطع إلى طبول وباص وصوت وآلات أخرى",
+      "إزالة الضجيج من التسجيلات الصوتية",
+      "تفريغ الكلام إلى نص بنموذج Whisper وتصديره ترجمة نصية",
+      "توليد الموسيقى أو إكمالها بنموذج MusicGen",
+      "تحسين دقة التسجيلات القديمة منخفضة الجودة"
+    ],
+    "limitations": [
+      "متوفرة لويندوز وماك فقط حسب صفحة التنزيل",
+      "الصفحة الرسمية تنبّه إلى أنها غير متوافقة بعد مع أحدث إصدار من Audacity"
+    ],
+    "howToUse": "ثبّت Audacity بإصدار متوافق، ثم نزّل حزمة إضافات OpenVINO من صفحة Audacity الرسمية وفعّلها من قائمة المؤثرات.",
+    "access": [
+      "desktop"
+    ],
+    "platforms": [
+      "ويندوز",
+      "ماك"
+    ],
+    "arabic": null,
+    "logo": null,
+    "sources": [
+      {
+        "url": "https://www.audacityteam.org/download/openvino/",
+        "note": "المزايا، والمنصات، وتنبيه التوافق"
+      },
+      {
+        "url": "https://github.com/intel/openvino-plugins-ai-audacity",
+        "note": "الرخصة GPL-3.0 من GitHub API"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14",
+    "status": "verified",
+    "review": null
+  },
+  {
+    "id": "edge-read-aloud",
+    "name": "Microsoft Edge Read Aloud",
+    "url": "https://explore.microsoft.com/en-us/edge/features/read-aloud",
+    "category": "audio-music",
+    "pricing": "free",
+    "pricingNote": "ميزة مدمجة في متصفح Edge المجاني، والصفحة الرسمية لا تذكر أي اشتراك أو تكلفة.",
+    "freeLimits": [],
+    "description": "يقرأ صفحات الويب والنصوص بصوت طبيعي داخل المتصفح، مفيد للاستماع إلى المقالات أثناء العمل.",
+    "features": [
+      "أصوات ولهجات متعددة طبيعية النبرة",
+      "قراءة الصفحة كاملة أو نص محدد",
+      "يعمل على الكمبيوتر وعلى تطبيق Edge للجوال"
+    ],
+    "limitations": [
+      "دون إنترنت تتوفر أصوات قليلة فقط",
+      "التوفر قد يختلف حسب الجهاز والدولة وإصدار المتصفح",
+      "لم نتحقق من توفر أصوات عربية"
+    ],
+    "howToUse": "افتح الصفحة في Edge، ثم من «الإعدادات والمزيد ‹ أدوات إضافية» اختر «القراءة بصوت عالٍ»، أو حدّد نصاً واضغط بزر الفأرة الأيمن.",
+    "access": [
+      "browser-built-in",
+      "mobile"
+    ],
+    "platforms": null,
+    "arabic": null,
+    "logo": null,
+    "sources": [
+      {
+        "url": "https://explore.microsoft.com/en-us/edge/features/read-aloud",
+        "note": "طريقة التشغيل، والأصوات، والعمل دون إنترنت، وتطبيقات الجوال"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14",
+    "status": "verified",
+    "review": null
+  },
+  {
+    "id": "google-translate",
+    "name": "Google Translate",
+    "url": "https://translate.google.com/",
+    "category": "chat-writing",
+    "pricing": "free",
+    "pricingNote": "متاح للجميع على الويب والجوال، والصفحة الرسمية لا تعرض أي خطة مدفوعة للأفراد.",
+    "freeLimits": [],
+    "description": "ترجمة آلية للنصوص والصور والمحادثات والمستندات بين عدد كبير من اللغات.",
+    "features": [
+      "ترجمة ما تراه بالكاميرا مباشرة",
+      "وضع المحادثة بين شخصين بلغتين مختلفتين",
+      "تنزيل اللغات للترجمة دون إنترنت",
+      "ترجمة الملفات مع الحفاظ على تنسيقها"
+    ],
+    "limitations": [
+      "الصفحة الرسمية لا تذكر صراحة أنه مجاني ولا تذكر حدوداً للاستخدام",
+      "الترجمة الآلية قد تخطئ في المصطلحات المتخصصة"
+    ],
+    "howToUse": "افتح translate.google.com في المتصفح، أو نزّل التطبيق من Google Play أو App Store.",
+    "access": [
+      "web",
+      "mobile"
+    ],
+    "platforms": [
+      "ويب",
+      "Android",
+      "iOS"
+    ],
+    "arabic": null,
+    "logo": null,
+    "sources": [
+      {
+        "url": "https://translate.google.com/about/",
+        "note": "المنصات، والمزايا: الكاميرا، والمحادثة، والعمل دون إنترنت، والمستندات"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14",
+    "status": "verified",
+    "review": null
+  },
+  {
+    "id": "cline",
+    "name": "Cline",
+    "url": "https://cline.bot/",
+    "category": "coding",
+    "pricing": "free",
+    "pricingNote": "الإضافة مفتوحة المصدر ومجانية بالكامل للأفراد. تدفع فقط لمزوّد النموذج، ويمكن تشغيلها بنموذج محلي عبر Ollama.",
+    "freeLimits": [],
+    "description": "وكيل برمجة داخل محرر الأكواد، يكتب الكود ويعدّل الملفات وينفّذ الأوامر بموافقتك.",
+    "features": [
+      "تستخدم مفاتيحك الخاصة من مزوّدين مثل OpenAI وAnthropic وGoogle",
+      "تعمل مع نماذج محلية على جهازك عبر Ollama",
+      "مفتوحة المصدر"
+    ],
+    "limitations": [
+      "استخدام نماذج المزوّدين السحابية يُدفع حسب الاستهلاك",
+      "النماذج المحلية تحتاج جهازاً قوياً، وجودتها أقل عادةً من النماذج السحابية الكبيرة"
+    ],
+    "howToUse": "ثبّت إضافة Cline في محرر الأكواد، ثم اختر المزوّد من الإعدادات. للاستخدام المجاني بالكامل: ثبّت Ollama وحمّل نموذجاً، واختر Ollama مزوّداً بعنوان http://localhost:11434.",
+    "access": [
+      "extension"
+    ],
+    "platforms": null,
+    "arabic": null,
+    "logo": null,
+    "sources": [
+      {
+        "url": "https://cline.bot/pricing",
+        "note": "مجانية بالكامل للأفراد، والدفع للاستدلال فقط، ودعم مفاتيح المزوّدين"
+      },
+      {
+        "url": "https://docs.cline.bot/provider-config/ollama",
+        "note": "التشغيل المحلي عبر Ollama"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14",
+    "status": "verified",
+    "review": null
+  },
+  {
+    "id": "n8n-self-hosted",
+    "name": "n8n (استضافة ذاتية)",
+    "url": "https://n8n.io/",
+    "category": "automation",
+    "pricing": "free",
+    "pricingNote": "نسخة المجتمع للاستضافة الذاتية مجانية برخصة Sustainable Use License، لكنها ليست رخصة مفتوحة المصدر معتمدة.",
+    "freeLimits": [],
+    "description": "منصة لبناء سير عمل مؤتمت يربط التطبيقات والخدمات ونماذج الذكاء الاصطناعي، وتعمل على خادمك الخاص.",
+    "features": [
+      "نسخة ذاتية الاستضافة متاحة على GitHub",
+      "تربط الخدمات وتؤتمت المهام المتكررة"
+    ],
+    "limitations": [
+      "الرخصة تسمح بالاستخدام الداخلي للأعمال أو الشخصي أو غير التجاري فقط",
+      "تحتاج خادماً تشغّله وتدفع تكلفته بنفسك",
+      "الملفات الخاصة بالمؤسسات (.ee) ليست ضمن الرخصة المجانية"
+    ],
+    "howToUse": "اتبع دليل التثبيت الرسمي لتشغيل نسخة المجتمع على خادمك أو جهازك.",
+    "access": [
+      "self-hosted"
+    ],
+    "platforms": null,
+    "arabic": null,
+    "logo": null,
+    "sources": [
+      {
+        "url": "https://n8n.io/pricing/",
+        "note": "نسخة المجتمع ذاتية الاستضافة متاحة على GitHub"
+      },
+      {
+        "url": "https://github.com/n8n-io/n8n/blob/master/LICENSE.md",
+        "note": "نص الرخصة Sustainable Use License وحدودها"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14",
+    "status": "verified",
+    "review": null
+  },
+  {
+    "id": "chatgpt",
+    "name": "ChatGPT",
+    "url": "https://chatgpt.com/",
+    "category": "chat-writing",
+    "pricing": "freemium",
+    "pricingNote": "خطة مجانية متاحة للجميع، والمحادثات النصية فيها غير محدودة، أما الرفع والصور والصوت فمحدودة.",
+    "freeLimits": [
+      "محادثات نصية غير محدودة، مع قيود لمنع إساءة الاستخدام",
+      "عدد محدود من الرسائل التي تتضمن ملفات مرفوعة",
+      "إنشاء الصور والمحادثات الصوتية والبحث العميق محدودة",
+      "سرعة الاستجابة مرتبطة بالضغط على الخدمة"
+    ],
+    "description": "مساعد محادثة للكتابة والأسئلة والتلخيص وتحليل الملفات وإنشاء الصور.",
+    "features": [
+      "محادثة نصية",
+      "رفع الملفات",
+      "إنشاء الصور",
+      "محادثة صوتية",
+      "بحث عميق"
+    ],
+    "limitations": [
+      "أقوى النماذج غير متاحة في الخطة المجانية",
+      "الحدود الرقمية الدقيقة غير منشورة"
+    ],
+    "howToUse": "افتح chatgpt.com أو التطبيق، وابدأ المحادثة.",
+    "access": [
+      "web",
+      "mobile",
+      "desktop"
+    ],
+    "platforms": null,
+    "arabic": null,
+    "logo": null,
+    "sources": [
+      {
+        "url": "https://chatgpt.com/pricing",
+        "note": "مزايا الخطة المجانية وحدودها"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14",
+    "status": "verified",
+    "review": null
+  },
+  {
+    "id": "claude",
+    "name": "Claude",
+    "url": "https://claude.ai/",
+    "category": "chat-writing",
+    "pricing": "freemium",
+    "pricingNote": "خطة مجانية بسعر $0 مع استخدام محدود يتجدد كل 5 ساعات وكل أسبوع.",
+    "freeLimits": [
+      "استخدام محدود كل 5 ساعات وكل أسبوع، دون أرقام منشورة",
+      "حتى 5 مشاريع",
+      "لا يشمل Opus ولا Claude Code ولا ميزة Research"
+    ],
+    "description": "مساعد محادثة للكتابة والتحليل والبرمجة، مع بحث في الويب وإنشاء ملفات.",
+    "features": [
+      "بحث في الويب",
+      "إنشاء الملفات وتشغيل الأكواد",
+      "الذاكرة بين المحادثات",
+      "Artifacts",
+      "وضع صوتي"
+    ],
+    "limitations": [
+      "سرعة الوصول إلى الحد تعتمد على النموذج وطول المحادثة وحجم الملفات"
+    ],
+    "howToUse": "افتح claude.ai أو التطبيق، وسجّل الدخول.",
+    "access": [
+      "web",
+      "mobile",
+      "desktop"
+    ],
+    "platforms": null,
+    "arabic": null,
+    "logo": null,
+    "sources": [
+      {
+        "url": "https://claude.com/pricing",
+        "note": "مزايا الخطة المجانية وحدود الاستخدام"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14",
+    "status": "verified",
+    "review": null
+  },
+  {
+    "id": "gemini",
+    "name": "Gemini",
+    "url": "https://gemini.google.com/",
+    "category": "chat-writing",
+    "pricing": "freemium",
+    "pricingNote": "خطة مجانية بحساب Google، مع حدود استخدام لا تنشر Google أرقامها.",
+    "freeLimits": [
+      "حدود استخدام غير منشورة رقمياً (الخطة المدفوعة الأدنى ضعف الحد المجاني)",
+      "وصول محدود إلى Nano Banana Pro في Google Flow",
+      "إنشاء الفيديو غير مدرج ضمن الخطة المجانية"
+    ],
+    "description": "مساعد Google للمحادثة والبحث العميق، وإنشاء الصور وتعديلها.",
+    "features": [
+      "إنشاء الصور وتعديلها",
+      "Deep Research",
+      "Gemini Live",
+      "Canvas",
+      "15GB تخزين مشترك مع حساب Google"
+    ],
+    "limitations": [
+      "قد تُفرض حدود على معدل الاستخدام"
+    ],
+    "howToUse": "افتح gemini.google.com بحساب Google، أو استخدم التطبيق.",
+    "access": [
+      "web",
+      "mobile"
+    ],
+    "platforms": null,
+    "arabic": "confirmed",
+    "logo": null,
+    "sources": [
+      {
+        "url": "https://gemini.google/subscriptions/",
+        "note": "الخطة المجانية ومزاياها (الصفحة الرسمية تظهر بالعربية)"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14",
+    "status": "verified",
+    "review": null
+  },
+  {
+    "id": "deepl",
+    "name": "DeepL Translator",
+    "url": "https://www.deepl.com/translator",
+    "category": "chat-writing",
+    "pricing": "freemium",
+    "pricingNote": "نسخة مجانية بحصة شهرية من الأحرف والملفات.",
+    "freeLimits": [
+      "50,000 حرف لكل مستخدم شهرياً",
+      "ترجمة ملف واحد شهرياً بحجم حتى 5MB",
+      "قاموس مصطلحات واحد حتى 5 مداخل لكل زوج لغات"
+    ],
+    "description": "مترجم آلي معروف بجودة الصياغة، يترجم النصوص والملفات.",
+    "features": [
+      "ترجمة النصوص",
+      "ترجمة الملفات",
+      "قواميس مصطلحات"
+    ],
+    "limitations": [
+      "حصة الملفات المجانية صغيرة جداً"
+    ],
+    "howToUse": "افتح deepl.com/translator والصق النص.",
+    "access": [
+      "web",
+      "desktop",
+      "mobile"
+    ],
+    "platforms": null,
+    "arabic": null,
+    "logo": null,
+    "sources": [
+      {
+        "url": "https://www.deepl.com/en/pro",
+        "note": "حدود النسخة المجانية في جدول المقارنة"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14",
+    "status": "verified",
+    "review": null
+  },
+  {
+    "id": "suno",
+    "name": "Suno",
+    "url": "https://suno.com/",
+    "category": "audio-music",
+    "pricing": "freemium",
+    "pricingNote": "خطة مجانية دائمة بـ 50 رصيداً يومياً، لكن دون حقوق استخدام تجاري.",
+    "freeLimits": [
+      "50 رصيداً يومياً",
+      "لا حقوق استخدام تجاري للأغاني",
+      "لا تنزيلات شهرية للأغاني، حسب صفحة الأسعار"
+    ],
+    "description": "توليد أغانٍ كاملة بالموسيقى والكلمات من وصف نصي.",
+    "features": [
+      "أغنية كاملة من وصف نصي",
+      "كلمات من كتابتك أو مولّدة"
+    ],
+    "limitations": [
+      "لا يجوز الاستخدام التجاري في الخطة المجانية"
+    ],
+    "howToUse": "سجّل في suno.com واكتب وصف الأغنية المطلوبة.",
+    "access": [
+      "web",
+      "mobile"
+    ],
+    "platforms": null,
+    "arabic": null,
+    "logo": null,
+    "sources": [
+      {
+        "url": "https://suno.com/pricing",
+        "note": "الرصيد اليومي، والحقوق التجارية، والتنزيلات"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14",
+    "status": "verified",
+    "review": null
+  },
+  {
+    "id": "elevenlabs",
+    "name": "ElevenLabs",
+    "url": "https://elevenlabs.io/",
+    "category": "audio-music",
+    "pricing": "freemium",
+    "pricingNote": "خطة مجانية بـ 10,000 رصيد شهرياً مشتركة بين كل المنتجات.",
+    "freeLimits": [
+      "10,000 رصيد شهرياً دون ترحيل للرصيد غير المستخدم",
+      "الرخصة التجارية مدرجة في خطة Starter المدفوعة، والصفحة لا تذكرها للخطة المجانية"
+    ],
+    "description": "تحويل النص إلى كلام بأصوات طبيعية، واستنساخ الأصوات والدبلجة.",
+    "features": [
+      "تحويل النص إلى كلام",
+      "مكتبة أصوات"
+    ],
+    "limitations": [
+      "الاستخدام التجاري غير مؤكد في الخطة المجانية"
+    ],
+    "howToUse": "سجّل في elevenlabs.io، والصق النص واختر الصوت.",
+    "access": [
+      "web"
+    ],
+    "platforms": null,
+    "arabic": null,
+    "logo": null,
+    "sources": [
+      {
+        "url": "https://elevenlabs.io/pricing",
+        "note": "الرصيد الشهري المجاني وعدم الترحيل"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14",
+    "status": "verified",
+    "review": null
+  },
+  {
+    "id": "adobe-firefly",
+    "name": "Adobe Firefly",
+    "url": "https://firefly.adobe.com/",
+    "category": "video-image",
+    "pricing": "freemium",
+    "pricingNote": "خطة مجانية بتوليدات يومية محدودة للصور والفيديو والصوت.",
+    "freeLimits": [
+      "رصيد توليد «محدود» دون رقم منشور",
+      "المؤثرات الصوتية والموسيقى وترجمة الصوت والفيديو محدودة"
+    ],
+    "description": "إنشاء الصور والفيديو والصوت بالذكاء الاصطناعي من Adobe.",
+    "features": [
+      "توليد الصور",
+      "توليد الفيديو",
+      "مؤثرات صوتية وموسيقى (محدودة)"
+    ],
+    "limitations": [
+      "الصفحة لا توضح موعد تجدد الرصيد بدقة"
+    ],
+    "howToUse": "افتح firefly.adobe.com وسجّل الدخول بحساب Adobe.",
+    "access": [
+      "web"
+    ],
+    "platforms": null,
+    "arabic": null,
+    "logo": null,
+    "sources": [
+      {
+        "url": "https://www.adobe.com/products/firefly/plans.html",
+        "note": "الخطة المجانية وتوليداتها اليومية"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14",
+    "status": "verified",
+    "review": null
+  },
+  {
+    "id": "krea",
+    "name": "Krea",
+    "url": "https://www.krea.ai/",
+    "category": "video-image",
+    "pricing": "freemium",
+    "pricingNote": "خطة مجانية بـ 100 وحدة حوسبة يومياً تتجدد كل يوم.",
+    "freeLimits": [
+      "100 وحدة يومياً تتجدد يومياً",
+      "أمثلة من الصفحة: نحو 5 صور Krea 3، أو 30 صورة Flux.1 Dev، أو مقطعا فيديو LTX-2 يومياً",
+      "صورة واحدة في المرة"
+    ],
+    "description": "منصة لتوليد الصور والفيديو بنماذج متعددة، مع توليد لحظي أثناء الرسم.",
+    "features": [
+      "نماذج صور متعددة",
+      "نماذج فيديو",
+      "توليد لحظي",
+      "تدريب LoRA"
+    ],
+    "limitations": [
+      "الصفحة متناقضة بشأن الرخصة التجارية في الخطة المجانية؛ راجع الشروط قبل الاستخدام التجاري"
+    ],
+    "howToUse": "سجّل في krea.ai واختر أداة الصور أو الفيديو.",
+    "access": [
+      "web"
+    ],
+    "platforms": null,
+    "arabic": null,
+    "logo": null,
+    "sources": [
+      {
+        "url": "https://www.krea.ai/pricing",
+        "note": "الوحدات اليومية وحدود كل نموذج"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14",
+    "status": "verified",
+    "review": null
+  },
+  {
+    "id": "clipchamp",
+    "name": "Microsoft Clipchamp",
+    "url": "https://clipchamp.com/",
+    "category": "editing",
+    "pricing": "freemium",
+    "pricingNote": "خطة مجانية بحساب Microsoft شخصي، مع مزايا إضافية في الخطة المدفوعة.",
+    "freeLimits": [
+      "تصدير حتى 1080p دون علامة مائية",
+      "بعض المزايا مدفوعة، ولم نتأكد إن كانت إزالة الخلفية مجانية"
+    ],
+    "description": "محرر فيديو في المتصفح، مع ترجمة نصية آلية وتعليق صوتي بالذكاء الاصطناعي.",
+    "features": [
+      "ترجمة نصية آلية",
+      "تعليق صوتي من النص",
+      "أدوات صوت بالذكاء الاصطناعي"
+    ],
+    "limitations": [
+      "المزايا المتقدمة تحتاج الخطة المدفوعة"
+    ],
+    "howToUse": "افتح clipchamp.com وسجّل الدخول بحساب Microsoft شخصي.",
+    "access": [
+      "web"
+    ],
+    "platforms": null,
+    "arabic": null,
+    "logo": null,
+    "sources": [
+      {
+        "url": "https://clipchamp.com/en/pricing/",
+        "note": "التصدير المجاني بدقة 1080p، والمزايا المجانية"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14",
+    "status": "verified",
+    "review": null
+  },
+  {
+    "id": "github-copilot",
+    "name": "GitHub Copilot Free",
+    "url": "https://github.com/features/copilot",
+    "category": "coding",
+    "pricing": "freemium",
+    "pricingNote": "خطة مجانية بسعر $0 دون بطاقة ائتمان، بحصة شهرية للإكمال التلقائي.",
+    "freeLimits": [
+      "2,000 إكمال تلقائي للكود شهرياً",
+      "استخدام محدود للمحادثة ووضع الوكيل",
+      "نماذج أساسية فقط"
+    ],
+    "description": "مساعد برمجة يقترح الكود أثناء الكتابة، ويجيب عن الأسئلة داخل المحرر.",
+    "features": [
+      "إكمال تلقائي للكود",
+      "محادثة",
+      "وضع الوكيل",
+      "سطر الأوامر"
+    ],
+    "limitations": [
+      "حدود المحادثة غير منشورة رقمياً"
+    ],
+    "howToUse": "فعّل Copilot Free من حساب GitHub، وثبّت الإضافة في محرر الأكواد.",
+    "access": [
+      "extension"
+    ],
+    "platforms": null,
+    "arabic": null,
+    "logo": null,
+    "sources": [
+      {
+        "url": "https://github.com/features/copilot/plans",
+        "note": "الحصة الشهرية للخطة المجانية"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14",
+    "status": "verified",
+    "review": null
+  },
+  {
+    "id": "bolt",
+    "name": "Bolt.new",
+    "url": "https://bolt.new/",
+    "category": "coding",
+    "pricing": "freemium",
+    "pricingNote": "خطة مجانية دائمة دون بطاقة، بحصة يومية وشهرية من التوكنات.",
+    "freeLimits": [
+      "300,000 توكن يومياً، ومليون توكن شهرياً",
+      "التوكنات لا تُرحَّل",
+      "المواقع المستضافة تحمل علامة Bolt",
+      "حد رفع الملفات 10MB"
+    ],
+    "description": "يبني تطبيقات ومواقع ويب كاملة من وصف نصي، مع استضافة.",
+    "features": [
+      "بناء التطبيقات من وصف",
+      "استضافة المواقع",
+      "قواعد بيانات"
+    ],
+    "limitations": [
+      "المشاريع الكبيرة تستهلك الحصة اليومية بسرعة"
+    ],
+    "howToUse": "افتح bolt.new واكتب وصف التطبيق المطلوب.",
+    "access": [
+      "web"
+    ],
+    "platforms": null,
+    "arabic": null,
+    "logo": null,
+    "sources": [
+      {
+        "url": "https://bolt.new/pricing",
+        "note": "حصص الخطة المجانية"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14",
+    "status": "verified",
+    "review": null
+  },
+  {
+    "id": "lovable",
+    "name": "Lovable",
+    "url": "https://lovable.dev/",
+    "category": "coding",
+    "pricing": "freemium",
+    "pricingNote": "بداية مجانية برصيد بناء يومي ينتهي في آخر اليوم.",
+    "freeLimits": [
+      "5 أرصدة بناء يومياً، بحد أقصى 30 شهرياً، ولا تُرحَّل",
+      "20 رصيد استضافة شهرياً",
+      "4 أرصدة لتجربة مزايا الذكاء الاصطناعي داخل التطبيقات"
+    ],
+    "description": "يبني تطبيقات ويب من المحادثة، مع استضافة سحابية.",
+    "features": [
+      "بناء التطبيقات بالمحادثة",
+      "استضافة"
+    ],
+    "limitations": [
+      "الرصيد اليومي صغير للمشاريع الكبيرة"
+    ],
+    "howToUse": "سجّل في lovable.dev واكتب وصف التطبيق في المحادثة.",
+    "access": [
+      "web"
+    ],
+    "platforms": null,
+    "arabic": null,
+    "logo": null,
+    "sources": [
+      {
+        "url": "https://lovable.dev/pricing",
+        "note": "الأرصدة اليومية والشهرية"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14",
+    "status": "verified",
+    "review": null
+  },
+  {
+    "id": "zapier",
+    "name": "Zapier",
+    "url": "https://zapier.com/",
+    "category": "automation",
+    "pricing": "freemium",
+    "pricingNote": "خطة مجانية بـ 100 مهمة شهرياً، ويتوقف التنفيذ عند بلوغ الحد.",
+    "freeLimits": [
+      "100 مهمة شهرياً",
+      "سير عمل من خطوتين فقط (مُشغِّل واحد وإجراء واحد)",
+      "فحص البيانات الجديدة كل 15 دقيقة",
+      "Zapier Agents: نحو 400 نشاط شهرياً"
+    ],
+    "description": "يربط آلاف التطبيقات ببعضها لأتمتة المهام، مع وكلاء ومساعد بالذكاء الاصطناعي.",
+    "features": [
+      "ربط التطبيقات",
+      "جداول ونماذج",
+      "وكلاء ذكاء اصطناعي (أساسي)"
+    ],
+    "limitations": [
+      "لا تشمل المرشحات والمسارات وWebhooks والتطبيقات المميزة"
+    ],
+    "howToUse": "سجّل في zapier.com وأنشئ أول Zap من القوالب.",
+    "access": [
+      "web"
+    ],
+    "platforms": null,
+    "arabic": null,
+    "logo": null,
+    "sources": [
+      {
+        "url": "https://zapier.com/pricing",
+        "note": "حدود الخطة المجانية ومزايا الذكاء الاصطناعي"
+      }
+    ],
+    "verifiedAt": "2026-11-14",
+    "addedAt": "2026-11-14",
+    "status": "verified",
+    "review": null
+  }
+]

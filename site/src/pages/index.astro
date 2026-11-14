@@ -1,0 +1,196 @@
+---
+import Base from '../layouts/Base.astro';
+import ToolCard from '../components/ToolCard.astro';
+import RepoCard from '../components/RepoCard.astro';
+import ReleaseCard from '../components/ReleaseCard.astro';
+import { freeTools, freemiumTools, repos, discoveries, toolCategoryName, repoCategoryName, latestPerRepo, releases } from '../data/extras';
+import { relative, formatDate } from '../lib/format';
+
+const base = import.meta.env.BASE_URL;
+const usedCats = Object.entries(toolCategoryName).filter(([k]) => freeTools.some((t) => t.category === k)).map(([slug, name]) => ({ slug, name }));
+const usedTopics = Object.entries(repoCategoryName).filter(([k]) => repos.some((r) => r.category === k)).map(([slug, name]) => ({ slug, name }));
+const lead = latestPerRepo[0];
+const side = latestPerRepo.slice(1, 5);
+const more = latestPerRepo.slice(5, 13);
+const usedRelCats = Object.entries(repoCategoryName).filter(([k]) => more.some((r) => repos.find((x) => x.id === r.repoId)?.category === k)).map(([slug, name]) => ({ slug, name }));
+const updatedAt = repos[0]?.stats?.fetchedAt;
+const quick = [
+  { label: 'تحرير الفيديو', href: 'tools?cat=editing' },
+  { label: 'الأصوات والموسيقى', href: 'tools?cat=audio-music' },
+  { label: 'البرمجة', href: 'tools?cat=coding' },
+  { label: 'توليد الصور والفيديو', href: 'github?cat=image-video' },
+  { label: 'تشغيل النماذج محلياً', href: 'github?cat=local-llm' },
+];
+---
+<Base active="home">
+  <section slot="hero" class="hero container">
+    <h1>اكتشف الذكاء الاصطناعي<br /><span>المجاني</span> بالعربية.</h1>
+    <p>مواقع وأدوات مجانية بالكامل، ومشاريع GitHub مفتوحة المصدر، وآخر إصداراتها. نتحقق من كل أداة في موقعها الرسمي ونوضح لك ما المجاني فعلاً.</p>
+    <form class="search" action={`${base}tools`} method="get" role="search">
+      <label class="sr-only" for="hero-q">ابحث عن أداة مجانية</label>
+      <input id="hero-q" name="q" type="search" placeholder="ابحث عن أداة: ترجمة، تفريغ صوتي، فيديو…" />
+      <button type="submit">
+        بحث
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7" /><path d="M20 20l-3.5-3.5" /></svg>
+      </button>
+    </form>
+    <nav class="quick" aria-label="تصفّح سريع">
+      {quick.map((q) => <a href={`${base}${q.href}`}>{q.label}</a>)}
+    </nav>
+  </section>
+
+  <!-- 2. Fully free tools -->
+  <section class="section" id="free-tools" data-filters>
+    <div class="container">
+      <header class="sec-head">
+        <span class="eyebrow badge free">مجاني بالكامل</span>
+        <h2>مواقع وأدوات مجانية</h2>
+        <p>أدوات تعمل دون اشتراك مدفوع ودون رصيد ينفد. تحققنا من كل أداة في موقعها الرسمي، ونذكر تاريخ التحقق.</p>
+      </header>
+      <div class="pills" data-group="cat" role="group" aria-label="تصنيف الأدوات">
+        <button type="button" class="pill" data-value="">الكل</button>
+        {usedCats.map((c) => <button type="button" class="pill" data-value={c.slug}>{c.name}</button>)}
+      </div>
+      <div class="grid-4">{freeTools.slice(0, 8).map((t) => <ToolCard tool={t} />)}</div>
+      <p class="empty-note" data-empty hidden>لا أدوات في هذا التصنيف بعد.</p>
+      <div class="sec-foot"><a class="btn" href={`${base}tools`}>كل الأدوات المجانية <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a></div>
+    </div>
+  </section>
+
+  <!-- 3. GitHub open source (same weight as tools) -->
+  <section class="section" id="github" data-filters>
+    <div class="container">
+      <header class="sec-head">
+        <span class="eyebrow badge free">مجاني ومفتوح المصدر</span>
+        <h2>مشاريع GitHub مفتوحة المصدر</h2>
+        <p>مشاريع تستطيع تشغيلها بنفسك مجاناً، مع أرقام GitHub الحقيقية والرخصة وطريقة التثبيت ومتطلبات الجهاز.</p>
+      </header>
+      <div class="pills" data-group="cat" role="group" aria-label="مجال المشروع">
+        <button type="button" class="pill" data-value="">الكل</button>
+        {usedTopics.map((c) => <button type="button" class="pill" data-value={c.slug}>{c.name}</button>)}
+      </div>
+      <div class="grid-4">{repos.slice(0, 8).map((r) => <RepoCard repo={r} />)}</div>
+      <p class="empty-note" data-empty hidden>لا مشاريع في هذا المجال بعد.</p>
+      <div class="sec-foot"><a class="btn" href={`${base}github`}>كل مشاريع GitHub <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a></div>
+    </div>
+  </section>
+
+  <!-- 4. Latest free discoveries -->
+  <section class="section" id="new">
+    <div class="container">
+      <header class="sec-head">
+        <h2>أحدث الاكتشافات المجانية</h2>
+        <p>آخر ما أضفناه من أدوات ومشاريع مجانية بعد التحقق منها.</p>
+      </header>
+      <ol class="disc">
+        {discoveries.slice(0, 8).map((d) => (
+          <li>
+            <a href={`${base}${d.href}`}>
+              <span class:list={['kind', d.kind]}>{d.kind === 'tool' ? 'أداة' : 'GitHub'}</span>
+              <span class="body">
+                <strong class={d.kind === 'repo' ? 'mono' : 'latin'}>{d.name}</strong>
+                <span class="t">{d.text}</span>
+              </span>
+              <time datetime={d.addedAt}>{relative(d.addedAt)}</time>
+            </a>
+          </li>
+        ))}
+      </ol>
+      <div class="sec-foot"><a class="btn" href={`${base}new`}>كل الاكتشافات <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a></div>
+    </div>
+  </section>
+
+  <!-- 5. Freemium, clearly separated -->
+  <section class="section tinted" id="freemium">
+    <div class="container">
+      <header class="sec-head">
+        <span class="eyebrow badge partial">مجاني جزئياً</span>
+        <h2>أدوات بخطة مجانية محدودة</h2>
+        <p>ليست مجانية بالكامل: لكل أداة خطة مجانية بحدود يومية أو شهرية، ونكتب لك الحدود كما تنشرها الأداة نفسها.</p>
+      </header>
+      <div class="grid-4">{freemiumTools.slice(0, 4).map((t) => <ToolCard tool={t} />)}</div>
+      <div class="sec-foot"><a class="btn" href={`${base}tools/freemium`}>كل الأدوات المجانية جزئياً <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a></div>
+    </div>
+  </section>
+
+  <!-- 6. Latest releases (real, from GitHub) -->
+  {lead && (
+    <section class="section" id="today">
+      <div class="container">
+        <header class="sec-head">
+          <h2>أحدث إصدارات المشاريع</h2>
+          <p>إصدارات جديدة من المشاريع المفتوحة في الدليل، تُجلب يومياً من GitHub مع رابط ملاحظات الإصدار الرسمية.</p>
+        </header>
+        <div class="feature">
+          <ReleaseCard release={lead} variant="big" />
+          <div class="feature-side">{side.map((r) => <ReleaseCard release={r} />)}</div>
+        </div>
+      </div>
+    </section>
+  )}
+
+  <!-- 7. More releases -->
+  {more.length > 0 && (
+    <section class="section" id="news" data-filters>
+      <div class="container">
+        <header class="sec-head">
+          <h2>إصدارات أخرى</h2>
+          <p>آخر إصدار مستقر لكل مشروع{updatedAt ? `، حتى ${formatDate(updatedAt)}` : ''}.</p>
+        </header>
+        <div class="pills" data-group="cat" role="group" aria-label="مجال المشروع">
+          <button type="button" class="pill" data-value="">الكل</button>
+          {usedRelCats.map((c) => <button type="button" class="pill" data-value={c.slug}>{c.name}</button>)}
+        </div>
+        <div class="grid-4">{more.map((r) => <ReleaseCard release={r} />)}</div>
+        <p class="empty-note" data-empty hidden>لا إصدارات في هذا المجال.</p>
+        <div class="sec-foot"><a class="btn" href={`${base}news`}>كل الإصدارات ({releases.length}) <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a></div>
+      </div>
+    </section>
+  )}
+</Base>
+
+<style>
+  .hero { text-align: center; display: flex; flex-direction: column; align-items: center; }
+  .hero h1 { font-size: 60px; line-height: 1.3; color: var(--on-frame); }
+  .hero h1 span { color: #a9b3ff; }
+  .hero > p { margin-top: 20px; max-width: 36em; font-size: 18.5px; line-height: 1.85; color: var(--on-frame-2); }
+  .search { margin-top: 34px; width: min(520px, 100%); display: flex; gap: 6px; padding: 5px; border-radius: 12px; background: #fff; }
+  .search input { flex: 1; min-width: 0; border: 0; background: transparent; padding: 0 12px; font: inherit; font-size: 15.5px; color: #171717; }
+  .search input::placeholder { color: #8a8a8a; }
+  .search input:focus { outline: none; }
+  .search:focus-within { outline: 2px solid #a9b3ff; outline-offset: 2px; }
+  .search button { height: 42px; display: inline-flex; align-items: center; gap: 8px; padding: 0 18px; border: 0; border-radius: var(--r-btn); background: #171717; color: #fff; font-weight: 600; font-size: 14.5px; cursor: pointer; }
+  .search button svg { width: 16px; height: 16px; }
+  .quick { margin-top: 22px; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+  .quick a { height: 32px; display: inline-flex; align-items: center; padding: 0 13px; border-radius: var(--r-btn); border: 1px solid var(--frame-line); font-size: 14px; color: var(--on-frame-2); }
+  .quick a:hover { color: var(--on-frame); background: rgb(255 255 255 / 0.06); }
+
+  .disc { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 48px; max-width: 1040px; margin-inline: auto; }
+  .disc li { border-bottom: 1px solid var(--line); }
+  .disc a { display: flex; align-items: flex-start; gap: 14px; padding: 18px 0; }
+  .disc a:hover strong { color: var(--accent); }
+  .kind { flex: none; width: 64px; height: 26px; display: grid; place-items: center; border-radius: 6px; font-size: 12px; font-weight: 600; margin-top: 2px; }
+  .kind.tool { background: var(--free-soft); color: var(--free); }
+  .kind.repo { background: var(--raised); color: var(--ink-2); font-family: var(--font-latin); }
+  .body { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+  .body strong { font-size: 16px; font-weight: 600; line-height: 1.6; text-align: right; overflow-wrap: anywhere; }
+  .body .t { font-size: 14.5px; color: var(--ink-3); line-height: 1.7; }
+  .disc time { flex: none; font-size: 12.5px; color: var(--ink-3); margin-top: 4px; }
+
+  .feature { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; align-items: start; }
+  .feature-side { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 20px; }
+
+  @media (max-width: 1000px) {
+    .feature { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 860px) {
+    .disc { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 640px) {
+    .hero h1 { font-size: 34px; }
+    .hero > p { font-size: 16.5px; }
+    .search { margin-top: 26px; }
+    .feature-side { grid-template-columns: 1fr; gap: 24px; }
+    .disc time { display: none; }
+  }
+</style>
