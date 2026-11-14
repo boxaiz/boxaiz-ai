@@ -1,5 +1,58 @@
 [
   {
+    "job": "discover-tools",
+    "at": "2026-11-14T14:13:56.881Z",
+    "ok": true,
+    "errors": [],
+    "info": {
+      "added": 0,
+      "candidates": 464
+    }
+  },
+  {
+    "job": "watch-pricing",
+    "at": "2026-11-14T14:13:56.404Z",
+    "ok": true,
+    "errors": [],
+    "info": {
+      "checked": 14,
+      "pending": 0,
+      "changed": 0,
+      "blocked": 0,
+      "noFigures": 7
+    }
+  },
+  {
+    "job": "discover-repos",
+    "at": "2026-11-14T14:11:50.013Z",
+    "ok": true,
+    "errors": [],
+    "info": {
+      "added": 11,
+      "candidates": 200
+    }
+  },
+  {
+    "job": "fetch-releases",
+    "at": "2026-11-14T14:11:22.721Z",
+    "ok": true,
+    "errors": [],
+    "info": {
+      "added": 0,
+      "total": 84
+    }
+  },
+  {
+    "job": "refresh-github",
+    "at": "2026-11-14T14:11:15.982Z",
+    "ok": true,
+    "errors": [],
+    "info": {
+      "updated": 20,
+      "total": 20
+    }
+  },
+  {
     "job": "discover-repos",
     "at": "2026-11-14T14:10:05.992Z",
     "ok": true,

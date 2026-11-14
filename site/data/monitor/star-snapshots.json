@@ -1,10 +1,10 @@
 {
   "ccch1mneyyy/dsh-go": {
-    "stars": 22425,
+    "stars": 22426,
     "at": "2026-11-14"
   },
   "tencent/loopforge": {
-    "stars": 715,
+    "stars": 716,
     "at": "2026-11-14"
   },
   "yetone/magpie": {
@@ -12,7 +12,7 @@
     "at": "2026-11-14"
   },
   "paperclipai/paperclip": {
-    "stars": 113832,
+    "stars": 113833,
     "at": "2026-11-14"
   },
   "wangzan101/mika": {
@@ -24,7 +24,7 @@
     "at": "2026-11-14"
   },
   "kirodotdev/kirocrew": {
-    "stars": 4940,
+    "stars": 4941,
     "at": "2026-11-14"
   },
   "jnmetacode/agency-agents-zh": {
@@ -32,7 +32,7 @@
     "at": "2026-11-14"
   },
   "agentes-chat/agentes-chat": {
-    "stars": 1372,
+    "stars": 1373,
     "at": "2026-11-14"
   },
   "n8n-io/nod": {
@@ -40,7 +40,7 @@
     "at": "2026-11-14"
   },
   "nousresearch/hermes-agent": {
-    "stars": 263299,
+    "stars": 263300,
     "at": "2026-11-14"
   },
   "unslothai/unsloth": {
@@ -284,7 +284,7 @@
     "at": "2026-11-14"
   },
   "huggingface/diffusers": {
-    "stars": 34919,
+    "stars": 34918,
     "at": "2026-11-14"
   },
   "bghira/simpletuner": {
@@ -348,7 +348,7 @@
     "at": "2026-11-14"
   },
   "debpalash/voicestudio": {
-    "stars": 110387,
+    "stars": 110386,
     "at": "2026-11-14"
   },
   "leon-ai/leon": {
@@ -440,7 +440,7 @@
     "at": "2026-11-14"
   },
   "harry0703/moneyprinterturbo": {
-    "stars": 143481,
+    "stars": 143480,
     "at": "2026-11-14"
   },
   "collabora/whisperlive": {
@@ -592,7 +592,7 @@
     "at": "2026-11-14"
   },
   "heygen-com/hyperframes": {
-    "stars": 84180,
+    "stars": 84179,
     "at": "2026-11-14"
   },
   "expo/exact": {
@@ -740,7 +740,7 @@
     "at": "2026-11-14"
   },
   "juneyaooo/rea-video": {
-    "stars": 8313,
+    "stars": 8317,
     "at": "2026-11-14"
   },
   "aqm857886159/nomi": {
@@ -977,6 +977,22 @@
   },
   "doobidoo/mcp-memory-service": {
     "stars": 2126,
+    "at": "2026-11-14"
+  },
+  "mnfst/awesome-free-llm-apis": {
+    "stars": 13156,
+    "at": "2026-11-14"
+  },
+  "omnigent-ai/omnigent": {
+    "stars": 11379,
+    "at": "2026-11-14"
+  },
+  "open-less/openless": {
+    "stars": 4098,
+    "at": "2026-11-14"
+  },
+  "foreactlabs/openexecutive": {
+    "stars": 5812,
     "at": "2026-11-14"
   }
 }
