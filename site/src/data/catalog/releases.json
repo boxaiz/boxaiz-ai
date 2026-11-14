@@ -1,5 +1,15 @@
 [
   {
+    "id": "llama-cpp@b12381",
+    "repoId": "llama-cpp",
+    "fullName": "ggml-org/llama.cpp",
+    "tag": "b12381",
+    "name": "b12381",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12381",
+    "publishedAt": "2026-11-14T14:24:28Z",
+    "prerelease": true
+  },
+  {
     "id": "llama-cpp@b12380",
     "repoId": "llama-cpp",
     "fullName": "ggml-org/llama.cpp",
