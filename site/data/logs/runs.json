@@ -1,5 +1,83 @@
 [
   {
+    "job": "fetch-images",
+    "at": "2026-11-16T11:08:54.893Z",
+    "ok": false,
+    "errors": [
+      "google-translate logo: could not decode icon https://www.gstatic.com/translate/favicon.ico",
+      "gemini: fetch failed",
+      "lovable: HTTP 403 https://lovable.dev/",
+      "zapier logo: could not decode icon https://zapier.com/favicon.ico",
+      "ollama/ollama preview card: HTTP 429 https://opengraph.githubassets.com/boxaiz/ollama/ollama (kept previous; retried next week)"
+    ],
+    "info": {
+      "saved": 0,
+      "kept": 31,
+      "toolsWithoutLogo": [
+        "google-translate",
+        "gemini",
+        "lovable",
+        "zapier"
+      ]
+    }
+  },
+  {
+    "job": "discover-tools",
+    "at": "2026-11-16T11:08:41.926Z",
+    "ok": true,
+    "errors": [],
+    "info": {
+      "added": 0,
+      "candidates": 464
+    }
+  },
+  {
+    "job": "watch-pricing",
+    "at": "2026-11-16T11:08:41.654Z",
+    "ok": true,
+    "errors": [
+      "chatgpt: HTTP 403 https://help.openai.com/en/articles/8357869-how-to-change-your-language-setting-in-chatgpt (blocked, check manually)",
+      "deepl: HTTP 403 https://support.deepl.com/hc/en-us/articles/360019925219-DeepL-Translator-languages (blocked, check manually)"
+    ],
+    "info": {
+      "checked": 15,
+      "pending": 0,
+      "changed": 0,
+      "blocked": 2,
+      "noFigures": 11
+    }
+  },
+  {
+    "job": "discover-repos",
+    "at": "2026-11-16T11:06:04.200Z",
+    "ok": true,
+    "errors": [],
+    "info": {
+      "added": 71,
+      "candidates": 200
+    }
+  },
+  {
+    "job": "fetch-releases",
+    "at": "2026-11-16T11:05:35.953Z",
+    "ok": true,
+    "errors": [],
+    "info": {
+      "added": 6,
+      "total": 92
+    }
+  },
+  {
+    "job": "refresh-github",
+    "at": "2026-11-16T11:05:29.610Z",
+    "ok": true,
+    "errors": [],
+    "info": {
+      "updated": 20,
+      "total": 20
+    }
+  },
+  {
     "job": "discover-repos",
     "at": "2026-11-15T10:46:15.950Z",
     "ok": true,

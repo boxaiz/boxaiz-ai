@@ -58,6 +58,7 @@ https://github.com/browser-use/browser-use
 https://github.com/browser-use/browser-use/releases/tag/1.0.3
 https://github.com/browser-use/browser-use/releases/tag/1.0.4
 https://github.com/browser-use/browser-use/releases/tag/1.0.5
+https://github.com/browser-use/browser-use/releases/tag/1.0.6
 https://github.com/chidiwilliams/buzz
 https://github.com/chidiwilliams/buzz/releases/tag/v1.4.1
 https://github.com/chidiwilliams/buzz/releases/tag/v1.4.2
@@ -68,7 +69,6 @@ https://github.com/facebookresearch/audiocraft
 https://github.com/features/copilot
 https://github.com/features/copilot/plans
 https://github.com/ggml-org/llama.cpp
-https://github.com/ggml-org/llama.cpp/releases/tag/v1.0.0
 https://github.com/ggml-org/whisper.cpp
 https://github.com/ggml-org/whisper.cpp/releases/tag/v1.9.4
 https://github.com/ggml-org/whisper.cpp/releases/tag/v1.9.5
