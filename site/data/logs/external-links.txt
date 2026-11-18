@@ -45,6 +45,7 @@ https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.16.2
 https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.17.0
 https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.18.0
 https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.19.0
+https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.20.0
 https://github.com/OHF-Voice/piper1-gpl
 https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.5.0
 https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.6.0
@@ -97,6 +98,7 @@ https://github.com/open-webui/open-webui/releases/tag/v0.13.0
 https://github.com/open-webui/open-webui/releases/tag/v0.13.1
 https://github.com/open-webui/open-webui/releases/tag/v0.13.2
 https://github.com/open-webui/open-webui/releases/tag/v0.13.3
+https://github.com/open-webui/open-webui/releases/tag/v0.13.4
 https://github.com/openai/whisper
 https://github.com/openai/whisper/blob/main/whisper/tokenizer.py
 https://github.com/openai/whisper/releases/tag/v20231106
