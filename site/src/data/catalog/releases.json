@@ -1,5 +1,65 @@
 [
   {
+    "id": "llama-cpp@b12534",
+    "repoId": "llama-cpp",
+    "fullName": "ggml-org/llama.cpp",
+    "tag": "b12534",
+    "name": "b12534",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12534",
+    "publishedAt": "2026-11-19T11:12:05Z",
+    "prerelease": true
+  },
+  {
+    "id": "llama-cpp@b12532",
+    "repoId": "llama-cpp",
+    "fullName": "ggml-org/llama.cpp",
+    "tag": "b12532",
+    "name": "b12532",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12532",
+    "publishedAt": "2026-11-19T04:45:06Z",
+    "prerelease": true
+  },
+  {
+    "id": "llama-cpp@b12531",
+    "repoId": "llama-cpp",
+    "fullName": "ggml-org/llama.cpp",
+    "tag": "b12531",
+    "name": "b12531",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12531",
+    "publishedAt": "2026-11-19T02:20:33Z",
+    "prerelease": true
+  },
+  {
+    "id": "llama-cpp@b12530",
+    "repoId": "llama-cpp",
+    "fullName": "ggml-org/llama.cpp",
+    "tag": "b12530",
+    "name": "b12530",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12530",
+    "publishedAt": "2026-11-19T01:10:01Z",
+    "prerelease": true
+  },
+  {
+    "id": "llama-cpp@b12529",
+    "repoId": "llama-cpp",
+    "fullName": "ggml-org/llama.cpp",
+    "tag": "b12529",
+    "name": "b12529",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12529",
+    "publishedAt": "2026-11-19T00:11:40Z",
+    "prerelease": true
+  },
+  {
+    "id": "comfyui@v0.46.0",
+    "repoId": "comfyui",
+    "fullName": "Comfy-Org/ComfyUI",
+    "tag": "v0.46.0",
+    "name": "v0.46.0",
+    "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.0",
+    "publishedAt": "2026-11-18T22:55:32Z",
+    "prerelease": false
+  },
+  {
     "id": "llama-cpp@b12503",
     "repoId": "llama-cpp",
     "fullName": "ggml-org/llama.cpp",
@@ -120,36 +180,6 @@
     "prerelease": true
   },
   {
-    "id": "llama-cpp@b12432",
-    "repoId": "llama-cpp",
-    "fullName": "ggml-org/llama.cpp",
-    "tag": "b12432",
-    "name": "b12432",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12432",
-    "publishedAt": "2026-11-16T10:42:01Z",
-    "prerelease": true
-  },
-  {
-    "id": "llama-cpp@b12431",
-    "repoId": "llama-cpp",
-    "fullName": "ggml-org/llama.cpp",
-    "tag": "b12431",
-    "name": "b12431",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12431",
-    "publishedAt": "2026-11-16T09:20:47Z",
-    "prerelease": true
-  },
-  {
-    "id": "llama-cpp@b12430",
-    "repoId": "llama-cpp",
-    "fullName": "ggml-org/llama.cpp",
-    "tag": "b12430",
-    "name": "b12430",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12430",
-    "publishedAt": "2026-11-16T06:35:34Z",
-    "prerelease": true
-  },
-  {
     "id": "browser-use@1.0.6",
     "repoId": "browser-use",
     "fullName": "browser-use/browser-use",
@@ -158,26 +188,6 @@
     "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.6",
     "publishedAt": "2026-11-16T00:51:24Z",
     "prerelease": false
-  },
-  {
-    "id": "llama-cpp@b12428",
-    "repoId": "llama-cpp",
-    "fullName": "ggml-org/llama.cpp",
-    "tag": "b12428",
-    "name": "b12428",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12428",
-    "publishedAt": "2026-11-16T00:12:45Z",
-    "prerelease": true
-  },
-  {
-    "id": "llama-cpp@b12427",
-    "repoId": "llama-cpp",
-    "fullName": "ggml-org/llama.cpp",
-    "tag": "b12427",
-    "name": "b12427",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12427",
-    "publishedAt": "2026-11-15T23:23:36Z",
-    "prerelease": true
   },
   {
     "id": "browser-use@1.0.5",

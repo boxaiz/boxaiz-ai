@@ -1,6 +1,6 @@
 # قائمة المراجعة — BOXAIZ AI
 
-آخر تحديث: 2026-11-18 11:34 UTC
+آخر تحديث: 2026-11-19 11:32 UTC
 
 لا يُنشر أي عنصر من هذه القائمة آلياً. للنشر: أضفه إلى `site/src/data/catalog/` بعد التحقق من مصدره الرسمي. للرفض: أضفه إلى `site/data/review/rejected.json`.
 
@@ -15,31 +15,31 @@
 
 ## مشاريع مرشحة (200) — أعلى 25
 
-- [stablyai/orca](https://github.com/stablyai/orca) ★128386 (+1086) · MIT · TypeScript — Orca lets you run a fleet of coding agents (e.g. Claude Code, Codex) with your own subscription. Available on desktop, mobile and remote runtime.
-- [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) ★10522 (+1068) · Apache-2.0 · Python — Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。
+- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) ★27770 (+4479) · AGPL-3.0 · Dart — dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
+- [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) ★8122 (+2405) · MIT · Python — Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
+- [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) ★25601 (+1734) · Apache-2.0 · TypeScript — Open-source Grok Bot alternative with a virtual machine that bots can use
+- [stablyai/orca](https://github.com/stablyai/orca) ★129345 (+959) · MIT · TypeScript — Orca lets you run a fleet of coding agents (e.g. Claude Code, Codex) with your own subscription. Available on desktop, mobile and remote runtime.
 - [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) ★88239 (+914) · MIT · TypeScript — Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 900+ contributors
-- [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) ★23867 (+887) · Apache-2.0 · TypeScript — Open-source Grok Bot alternative with a virtual machine that bots can use
-- [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) ★113192 (+856) · AGPL-3.0 · Python — VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
-- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) ★23291 (+852) · AGPL-3.0 · Dart — dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
 - [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) ★86244 (+656) · Apache-2.0 · TypeScript — Write HTML. Render video. Built for agents.
-- [paperclipai/paperclip](https://github.com/paperclipai/paperclip) ★114462 (+628) · MIT · TypeScript — The open-source app everyone uses to manage agents at work
-- [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) ★20895 (+553) · Apache-2.0 · TypeScript — AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.
+- [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) ★21545 (+650) · Apache-2.0 · TypeScript — AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.
+- [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) ★113787 (+595) · AGPL-3.0 · Python — VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
+- [wangzan101/Mika](https://github.com/wangzan101/Mika) ★9137 (+557) · Apache-2.0 · Kotlin — An on-device AI agent for Android that operates apps and the web to get things done for you.
 - [yetone/magpie](https://github.com/yetone/magpie) ★37946 (+538) · MIT · Go — Every agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar.
 - [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) ★12670 (+473) · MIT · TypeScript — Open-source AI coworkers that each get a computer of their own: a browser, files and tools, with every action decided before it happens and recorded after. Bring any AG-UI agent.
+- [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) ★10875 (+353) · Apache-2.0 · Python — Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。
 - [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) ★81179 (+338) · AGPL-3.0 · Python — World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) ★264366 (+300) · MIT · Python — The agent that grows with you
-- [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) ★118115 (+282) · Apache-2.0 · TypeScript — Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More
 - [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) ★38478 (+273) · MIT · Python — "Vibe-Trading: Your Personal Trading Agent"
+- [ashhart/TensorFold](https://github.com/ashhart/TensorFold) ★2339 (+247) · Apache-2.0 · Zig — LLM Inference Engine for Metal, CUDA and Vulkan.
 - [n8n-io/nod](https://github.com/n8n-io/nod) ★2423 (+224) · Apache-2.0 · TypeScript — Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.
-- [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) ★144341 (+218) · MIT · Python — 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
+- [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) ★118322 (+207) · Apache-2.0 · TypeScript — Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More
 - [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app) ★22171 (+200) · MIT · TypeScript — 短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible, with a canvas-based approach similar to LibTV and TapNow.
-- [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) ★5717 (+187) · MIT · Python — Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
-- [anomalyco/hex](https://github.com/anomalyco/hex) ★7375 (+168) · MIT · Rust — Local voice dictation for mac, windows and linux
 - [sgl-project/sglang](https://github.com/sgl-project/sglang) ★39020 (+163) · Apache-2.0 · Python — SGLang is a high-performance serving framework for large language models and multimodal models.
+- [Nimbleway/webrouter](https://github.com/Nimbleway/webrouter) ★789 (+149) · Apache-2.0 · Python — WebRouter is an open source standard that connects your agent to the web
+- [anomalyco/hex](https://github.com/anomalyco/hex) ★7519 (+144) · MIT · Rust — Local voice dictation for mac, windows and linux
 - [lexmount/moli](https://github.com/lexmount/moli) ★23988 (+135) · Apache-2.0 · Rust — Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust
 - [vllm-project/vllm](https://github.com/vllm-project/vllm) ★97153 (+133) · Apache-2.0 · Python — A high-throughput and memory-efficient inference and serving engine for LLMs
-- [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) ★30710 (+130) · Apache-2.0 · TypeScript — An open-source AI coding agent that lives in your terminal.
 - [neuregex/freefield](https://github.com/neuregex/freefield) ★1526 (+127) · MIT · Python — Open-source Higgsfield on ComfyUI: 120 image, video, VFX and audio apps, every model open weights; runs on Modal or your own GPU
+- [kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director) ★6998 (+124) · MIT · JavaScript — Turn any script into viral, multi-style animated stickman videos for Faceless YouTube Channels. Automate visuals, voiceover, captions & SFX. 100% Free & Open-Source.
 
 ## أدوات مرشحة بحاجة للتحقق (464) — أحدث 25
 
@@ -71,6 +71,9 @@
 
 ## آخر التشغيلات
 
+- 2026-11-19 11:32 · discover-repos · نجح · {"added":79,"candidates":200}
+- 2026-11-19 11:32 · fetch-releases · نجح · {"added":6,"total":96}
+- 2026-11-19 11:31 · refresh-github · نجح · {"updated":20,"total":20}
 - 2026-11-18 11:34 · discover-repos · نجح · {"added":81,"candidates":200}
 - 2026-11-18 11:33 · fetch-releases · نجح · {"added":7,"total":95}
 - 2026-11-18 11:33 · refresh-github · نجح · {"updated":20,"total":20}
@@ -87,6 +90,3 @@
 - 2026-11-16 11:08 · watch-pricing · نجح · {"checked":15,"pending":0,"changed":0,"blocked":2,"noFigures":11}
   - chatgpt: HTTP 403 https://help.openai.com/en/articles/8357869-how-to-change-your-language-setting-in-chatgpt (blocked, check manually)
   - deepl: HTTP 403 https://support.deepl.com/hc/en-us/articles/360019925219-DeepL-Translator-languages (blocked, check manually)
-- 2026-11-16 11:06 · discover-repos · نجح · {"added":71,"candidates":200}
-- 2026-11-16 11:05 · fetch-releases · نجح · {"added":6,"total":92}
-- 2026-11-16 11:05 · refresh-github · نجح · {"updated":20,"total":20}
