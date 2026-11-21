@@ -61,6 +61,7 @@ https://github.com/browser-use/browser-use/releases/tag/1.0.3
 https://github.com/browser-use/browser-use/releases/tag/1.0.4
 https://github.com/browser-use/browser-use/releases/tag/1.0.5
 https://github.com/browser-use/browser-use/releases/tag/1.0.6
+https://github.com/browser-use/browser-use/releases/tag/1.0.7
 https://github.com/chidiwilliams/buzz
 https://github.com/chidiwilliams/buzz/releases/tag/v1.4.1
 https://github.com/chidiwilliams/buzz/releases/tag/v1.4.2
@@ -92,6 +93,7 @@ https://github.com/ollama/ollama/releases/tag/v0.40.13
 https://github.com/ollama/ollama/releases/tag/v0.40.14
 https://github.com/ollama/ollama/releases/tag/v0.40.15
 https://github.com/ollama/ollama/releases/tag/v0.40.16
+https://github.com/ollama/ollama/releases/tag/v0.40.17
 https://github.com/open-webui/open-webui
 https://github.com/open-webui/open-webui/blob/main/LICENSE
 https://github.com/open-webui/open-webui/releases/tag/v0.12.5
