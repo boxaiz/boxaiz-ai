@@ -4638,5 +4638,25 @@
     "firstSeen": "2026-11-14",
     "status": "needs-verification",
     "pricing": "unknown"
+  },
+  {
+    "name": "VoiceStudio",
+    "url": "https://voicestudio.sh/",
+    "domain": "voicestudio.sh",
+    "description": "A local AI voice studio for speech generation, voice cloning, voice design, dubbing, and transcription. #opensource",
+    "foundIn": "steven2358/awesome-generative-ai/main",
+    "firstSeen": "2026-11-23",
+    "status": "needs-verification",
+    "pricing": "unknown"
+  },
+  {
+    "name": "Handy",
+    "url": "https://handy.computer/",
+    "domain": "handy.computer",
+    "description": "A desktop application for offline speech transcription into text fields on Windows, macOS, and Linux. #opensource",
+    "foundIn": "steven2358/awesome-generative-ai/main",
+    "firstSeen": "2026-11-23",
+    "status": "needs-verification",
+    "pricing": "unknown"
   }
 ]

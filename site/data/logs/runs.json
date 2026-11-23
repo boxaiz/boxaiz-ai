@@ -1,5 +1,88 @@
 [
   {
+    "job": "fetch-images",
+    "at": "2026-11-23T12:27:27.305Z",
+    "ok": false,
+    "errors": [
+      "google-translate logo: could not decode icon https://www.gstatic.com/translate/favicon.ico",
+      "gemini: fetch failed",
+      "lovable: HTTP 403 https://lovable.dev/",
+      "zapier logo: could not decode icon https://zapier.com/favicon.ico",
+      "ollama/ollama preview card: HTTP 429 https://opengraph.githubassets.com/boxaiz/ollama/ollama (kept previous; retried next week)"
+    ],
+    "info": {
+      "saved": 0,
+      "kept": 31,
+      "toolsWithoutLogo": [
+        "google-translate",
+        "gemini",
+        "lovable",
+        "zapier"
+      ]
+    }
+  },
+  {
+    "job": "discover-tools",
+    "at": "2026-11-23T12:27:14.214Z",
+    "ok": true,
+    "errors": [],
+    "info": {
+      "added": 2,
+      "candidates": 466
+    }
+  },
+  {
+    "job": "watch-pricing",
+    "at": "2026-11-23T12:27:13.878Z",
+    "ok": true,
+    "errors": [
+      "gemini: possible pricing change on https://gemini.google/subscriptions/, will confirm next run",
+      "deepl: HTTP 403 https://support.deepl.com/hc/en-us/articles/360019925219-DeepL-Translator-languages (blocked, check manually)",
+      "suno: possible pricing change on https://suno.com/pricing, will confirm next run",
+      "elevenlabs: possible pricing change on https://elevenlabs.io/pricing, will confirm next run",
+      "elevenlabs: possible pricing change on https://elevenlabs.io/languages, will confirm next run",
+      "krea: possible pricing change on https://www.krea.ai/pricing, will confirm next run",
+      "lovable: possible pricing change on https://lovable.dev/pricing, will confirm next run"
+    ],
+    "info": {
+      "checked": 15,
+      "pending": 6,
+      "changed": 0,
+      "blocked": 1,
+      "noFigures": 12
+    }
+  },
+  {
+    "job": "discover-repos",
+    "at": "2026-11-23T12:24:34.877Z",
+    "ok": true,
+    "errors": [],
+    "info": {
+      "added": 77,
+      "candidates": 200
+    }
+  },
+  {
+    "job": "fetch-releases",
+    "at": "2026-11-23T12:24:05.932Z",
+    "ok": true,
+    "errors": [],
+    "info": {
+      "added": 5,
+      "total": 102
+    }
+  },
+  {
+    "job": "refresh-github",
+    "at": "2026-11-23T12:23:59.659Z",
+    "ok": true,
+    "errors": [],
+    "info": {
+      "updated": 20,
+      "total": 20
+    }
+  },
+  {
     "job": "discover-repos",
     "at": "2026-11-22T11:14:00.924Z",
     "ok": true,

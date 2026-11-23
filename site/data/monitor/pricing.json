@@ -7,7 +7,7 @@
     "known": [
       "7ba8b5b1c5dc986b"
     ],
-    "at": "2026-11-16T11:06:04.239Z"
+    "at": "2026-11-23T12:24:34.921Z"
   },
   "https://cline.bot/pricing": {
     "hash": "587fda89b60b52d8",
@@ -17,7 +17,7 @@
     "known": [
       "587fda89b60b52d8"
     ],
-    "at": "2026-11-16T11:06:04.239Z"
+    "at": "2026-11-23T12:24:34.921Z"
   },
   "https://n8n.io/pricing/": {
     "hash": "11fd8bf3b2ba97cb",
@@ -49,7 +49,7 @@
     "known": [
       "11fd8bf3b2ba97cb"
     ],
-    "at": "2026-11-16T11:06:04.239Z"
+    "at": "2026-11-23T12:24:34.921Z"
   },
   "https://chatgpt.com/pricing": {
     "hash": "d50ece8ffe97f155",
@@ -112,7 +112,7 @@
     "known": [
       "d50ece8ffe97f155"
     ],
-    "at": "2026-11-16T11:06:04.239Z"
+    "at": "2026-11-23T12:24:34.921Z"
   },
   "https://claude.com/pricing": {
     "hash": "674f3ead5ea9c9f3",
@@ -146,7 +146,7 @@
     "known": [
       "674f3ead5ea9c9f3"
     ],
-    "at": "2026-11-16T11:06:04.239Z"
+    "at": "2026-11-23T12:24:34.921Z"
   },
   "https://www.deepl.com/en/pro": {
     "hash": "d9492b18970aec63",
@@ -165,7 +165,7 @@
       "d9492b18970aec63",
       "8dab1c99a797848a"
     ],
-    "at": "2026-11-16T11:06:04.239Z"
+    "at": "2026-11-23T12:24:34.921Z"
   },
   "https://suno.com/pricing": {
     "hash": "dd2ec1147f2ff6b4",
@@ -180,7 +180,11 @@
     "known": [
       "dd2ec1147f2ff6b4"
     ],
-    "at": "2026-11-16T11:06:04.239Z"
+    "at": "2026-11-16T11:06:04.239Z",
+    "pending": [
+      "0d6e2f9d34ca7841"
+    ],
+    "pendingAt": "2026-11-23T12:24:34.921Z"
   },
   "https://elevenlabs.io/pricing": {
     "hash": "ad0fb1a76f76eba7",
@@ -204,7 +208,11 @@
     "known": [
       "ad0fb1a76f76eba7"
     ],
-    "at": "2026-11-16T11:06:04.239Z"
+    "at": "2026-11-16T11:06:04.239Z",
+    "pending": [
+      "44f3fe7e1d5bd176"
+    ],
+    "pendingAt": "2026-11-23T12:24:34.921Z"
   },
   "https://www.krea.ai/pricing": {
     "hash": "6f131e644996d1bf",
@@ -220,7 +228,12 @@
       "a9dd7b917bb87538",
       "d7092522b1e8847f"
     ],
-    "at": "2026-11-16T11:06:04.239Z"
+    "at": "2026-11-16T11:06:04.239Z",
+    "pending": [
+      "6ef28f7fe8069166",
+      "c50ee5bcfd27b4ff"
+    ],
+    "pendingAt": "2026-11-23T12:24:34.921Z"
   },
   "https://clipchamp.com/en/pricing/": {
     "hash": "811f2bb3c25fe8ea",
@@ -234,7 +247,7 @@
     "known": [
       "811f2bb3c25fe8ea"
     ],
-    "at": "2026-11-16T11:06:04.239Z"
+    "at": "2026-11-23T12:24:34.921Z"
   },
   "https://bolt.new/pricing": {
     "hash": "001c177f8c817a19",
@@ -249,7 +262,7 @@
     "known": [
       "001c177f8c817a19"
     ],
-    "at": "2026-11-16T11:06:04.239Z"
+    "at": "2026-11-23T12:24:34.921Z"
   },
   "https://lovable.dev/pricing": {
     "hash": "a48cdfc124f9455f",
@@ -265,7 +278,11 @@
     "known": [
       "a48cdfc124f9455f"
     ],
-    "at": "2026-11-16T11:06:04.239Z"
+    "at": "2026-11-16T11:06:04.239Z",
+    "pending": [
+      "65d7b87bbe3ad567"
+    ],
+    "pendingAt": "2026-11-23T12:24:34.921Z"
   },
   "https://zapier.com/pricing": {
     "hash": "265c8b581bdb9ffa",
@@ -307,7 +324,7 @@
     "known": [
       "265c8b581bdb9ffa"
     ],
-    "at": "2026-11-16T11:06:04.239Z"
+    "at": "2026-11-23T12:24:34.921Z"
   },
   "https://gemini.google/subscriptions/": {
     "hash": "7ba0b922bc174587",
@@ -331,7 +348,12 @@
     "known": [
       "7ba0b922bc174587"
     ],
-    "at": "2026-11-16T11:06:04.239Z"
+    "at": "2026-11-16T11:06:04.239Z",
+    "pending": [
+      "a205ba7f81210628",
+      "076fea77f50b5e11"
+    ],
+    "pendingAt": "2026-11-23T12:24:34.921Z"
   },
   "https://elevenlabs.io/languages": {
     "hash": "54f6bb76a9c1b818",
@@ -359,6 +381,10 @@
     "known": [
       "54f6bb76a9c1b818"
     ],
-    "at": "2026-11-16T11:06:04.239Z"
+    "at": "2026-11-16T11:06:04.239Z",
+    "pending": [
+      "de6d65cbafb41bc1"
+    ],
+    "pendingAt": "2026-11-23T12:24:34.921Z"
   }
 }
