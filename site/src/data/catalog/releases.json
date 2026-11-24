@@ -1,5 +1,75 @@
 [
   {
+    "id": "llama-cpp@b12676",
+    "repoId": "llama-cpp",
+    "fullName": "ggml-org/llama.cpp",
+    "tag": "b12676",
+    "name": "b12676",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12676",
+    "publishedAt": "2026-11-24T13:24:35Z",
+    "prerelease": true
+  },
+  {
+    "id": "llama-cpp@b12675",
+    "repoId": "llama-cpp",
+    "fullName": "ggml-org/llama.cpp",
+    "tag": "b12675",
+    "name": "b12675",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12675",
+    "publishedAt": "2026-11-24T09:55:33Z",
+    "prerelease": true
+  },
+  {
+    "id": "llama-cpp@b12674",
+    "repoId": "llama-cpp",
+    "fullName": "ggml-org/llama.cpp",
+    "tag": "b12674",
+    "name": "b12674",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12674",
+    "publishedAt": "2026-11-24T08:25:32Z",
+    "prerelease": true
+  },
+  {
+    "id": "llama-cpp@b12671",
+    "repoId": "llama-cpp",
+    "fullName": "ggml-org/llama.cpp",
+    "tag": "b12671",
+    "name": "b12671",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12671",
+    "publishedAt": "2026-11-24T07:02:04Z",
+    "prerelease": true
+  },
+  {
+    "id": "llama-cpp@b12670",
+    "repoId": "llama-cpp",
+    "fullName": "ggml-org/llama.cpp",
+    "tag": "b12670",
+    "name": "b12670",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12670",
+    "publishedAt": "2026-11-24T06:13:13Z",
+    "prerelease": true
+  },
+  {
+    "id": "ollama@v0.40.18",
+    "repoId": "ollama",
+    "fullName": "ollama/ollama",
+    "tag": "v0.40.18",
+    "name": "v0.40.18",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.18",
+    "publishedAt": "2026-11-24T04:18:13Z",
+    "prerelease": false
+  },
+  {
+    "id": "whisper-cpp@v1.9.6",
+    "repoId": "whisper-cpp",
+    "fullName": "ggml-org/whisper.cpp",
+    "tag": "v1.9.6",
+    "name": "v1.9.6",
+    "url": "https://github.com/ggml-org/whisper.cpp/releases/tag/v1.9.6",
+    "publishedAt": "2026-11-23T17:51:11Z",
+    "prerelease": false
+  },
+  {
     "id": "llama-cpp@b12651",
     "repoId": "llama-cpp",
     "fullName": "ggml-org/llama.cpp",
@@ -107,56 +177,6 @@
     "name": "b12626",
     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12626",
     "publishedAt": "2026-11-22T02:20:06Z",
-    "prerelease": true
-  },
-  {
-    "id": "llama-cpp@b12606",
-    "repoId": "llama-cpp",
-    "fullName": "ggml-org/llama.cpp",
-    "tag": "b12606",
-    "name": "b12606",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12606",
-    "publishedAt": "2026-11-21T10:28:59Z",
-    "prerelease": true
-  },
-  {
-    "id": "llama-cpp@b12604",
-    "repoId": "llama-cpp",
-    "fullName": "ggml-org/llama.cpp",
-    "tag": "b12604",
-    "name": "b12604",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12604",
-    "publishedAt": "2026-11-21T10:05:49Z",
-    "prerelease": true
-  },
-  {
-    "id": "llama-cpp@b12603",
-    "repoId": "llama-cpp",
-    "fullName": "ggml-org/llama.cpp",
-    "tag": "b12603",
-    "name": "b12603",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12603",
-    "publishedAt": "2026-11-21T09:29:12Z",
-    "prerelease": true
-  },
-  {
-    "id": "llama-cpp@b12602",
-    "repoId": "llama-cpp",
-    "fullName": "ggml-org/llama.cpp",
-    "tag": "b12602",
-    "name": "b12602",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12602",
-    "publishedAt": "2026-11-21T04:28:53Z",
-    "prerelease": true
-  },
-  {
-    "id": "llama-cpp@b12600",
-    "repoId": "llama-cpp",
-    "fullName": "ggml-org/llama.cpp",
-    "tag": "b12600",
-    "name": "b12600",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12600",
-    "publishedAt": "2026-11-20T23:30:28Z",
     "prerelease": true
   },
   {

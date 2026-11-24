@@ -76,6 +76,7 @@ https://github.com/ggml-org/llama.cpp
 https://github.com/ggml-org/whisper.cpp
 https://github.com/ggml-org/whisper.cpp/releases/tag/v1.9.4
 https://github.com/ggml-org/whisper.cpp/releases/tag/v1.9.5
+https://github.com/ggml-org/whisper.cpp/releases/tag/v1.9.6
 https://github.com/intel/openvino-plugins-ai-audacity
 https://github.com/janhq/jan
 https://github.com/janhq/jan/blob/main/LICENSE
@@ -95,6 +96,7 @@ https://github.com/ollama/ollama/releases/tag/v0.40.14
 https://github.com/ollama/ollama/releases/tag/v0.40.15
 https://github.com/ollama/ollama/releases/tag/v0.40.16
 https://github.com/ollama/ollama/releases/tag/v0.40.17
+https://github.com/ollama/ollama/releases/tag/v0.40.18
 https://github.com/open-webui/open-webui
 https://github.com/open-webui/open-webui/blob/main/LICENSE
 https://github.com/open-webui/open-webui/releases/tag/v0.12.5
