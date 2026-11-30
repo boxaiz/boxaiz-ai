@@ -1,5 +1,83 @@
 [
   {
+    "job": "fetch-images",
+    "at": "2026-11-30T13:30:45.988Z",
+    "ok": false,
+    "errors": [
+      "gemini: fetch failed",
+      "lovable: HTTP 403 https://lovable.dev/",
+      "zapier logo: could not decode icon https://zapier.com/favicon.ico"
+    ],
+    "info": {
+      "saved": 2,
+      "kept": 31,
+      "toolsWithoutLogo": [
+        "gemini",
+        "lovable",
+        "zapier"
+      ]
+    }
+  },
+  {
+    "job": "discover-tools",
+    "at": "2026-11-30T13:30:32.355Z",
+    "ok": true,
+    "errors": [],
+    "info": {
+      "added": 0,
+      "candidates": 466
+    }
+  },
+  {
+    "job": "watch-pricing",
+    "at": "2026-11-30T13:30:32.154Z",
+    "ok": true,
+    "errors": [
+      "deepl: HTTP 403 https://support.deepl.com/hc/en-us/articles/360019925219-DeepL-Translator-languages (blocked, check manually)",
+      "elevenlabs: possible pricing change on https://elevenlabs.io/pricing, will confirm next run",
+      "elevenlabs: possible pricing change on https://elevenlabs.io/languages, will confirm next run",
+      "lovable: possible pricing change on https://lovable.dev/pricing, will confirm next run",
+      "zapier: possible pricing change on https://zapier.com/pricing, will confirm next run"
+    ],
+    "info": {
+      "checked": 15,
+      "pending": 4,
+      "changed": 3,
+      "blocked": 1,
+      "noFigures": 12
+    }
+  },
+  {
+    "job": "discover-repos",
+    "at": "2026-11-30T13:27:59.442Z",
+    "ok": true,
+    "errors": [],
+    "info": {
+      "added": 104,
+      "candidates": 200
+    }
+  },
+  {
+    "job": "fetch-releases",
+    "at": "2026-11-30T13:27:30.981Z",
+    "ok": true,
+    "errors": [],
+    "info": {
+      "added": 6,
+      "total": 110
+    }
+  },
+  {
+    "job": "refresh-github",
+    "at": "2026-11-30T13:27:24.108Z",
+    "ok": true,
+    "errors": [],
+    "info": {
+      "updated": 20,
+      "total": 20
+    }
+  },
+  {
     "job": "discover-repos",
     "at": "2026-11-29T11:50:33.953Z",
     "ok": true,

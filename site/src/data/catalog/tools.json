@@ -210,7 +210,7 @@
       "iOS"
     ],
     "arabic": "confirmed",
-    "logo": null,
+    "logo": "/media/tools/google-translate-logo.png?v=c19d3cec",
     "sources": [
       {
         "url": "https://translate.google.com/about/",
@@ -451,8 +451,11 @@
     ],
     "verifiedAt": "2026-11-14",
     "addedAt": "2026-11-14",
-    "status": "verified",
-    "review": null,
+    "status": "needs-verification",
+    "review": {
+      "reason": "تغيّر نص صفحة الأسعار الرسمية في 2026-11-30.",
+      "since": "2026-11-30"
+    },
     "imageSite": "https://gemini.google.com/",
     "arabicNote": "صفحة Gemini الرسمية واشتراكاته متاحة بالعربية."
   },
@@ -539,8 +542,11 @@
     ],
     "verifiedAt": "2026-11-14",
     "addedAt": "2026-11-14",
-    "status": "verified",
-    "review": null,
+    "status": "needs-verification",
+    "review": {
+      "reason": "تغيّر نص صفحة الأسعار الرسمية في 2026-11-30.",
+      "since": "2026-11-30"
+    },
     "cover": "/media/tools/suno-cover.webp?v=62ec2518",
     "arabicNote": null
   },
@@ -663,8 +669,11 @@
     ],
     "verifiedAt": "2026-11-14",
     "addedAt": "2026-11-14",
-    "status": "verified",
-    "review": null,
+    "status": "needs-verification",
+    "review": {
+      "reason": "تغيّر نص صفحة الأسعار الرسمية في 2026-11-30.",
+      "since": "2026-11-30"
+    },
     "cover": "/media/tools/krea-cover.webp?v=b47af484",
     "arabicNote": null
   },
