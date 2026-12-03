@@ -40,6 +40,7 @@ https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.43.0
 https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.44.0
 https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.45.0
 https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.0
+https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0
 https://github.com/Mintplex-Labs/anything-llm
 https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.16.1
 https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.16.2
@@ -58,6 +59,7 @@ https://github.com/Thysrael/Horizon/blob/main/src/models.py
 https://github.com/Wan-Video/Wan2.2
 https://github.com/browser-use/browser-use
 https://github.com/browser-use/browser-use/releases/tag/1.0.10
+https://github.com/browser-use/browser-use/releases/tag/1.0.11
 https://github.com/browser-use/browser-use/releases/tag/1.0.3
 https://github.com/browser-use/browser-use/releases/tag/1.0.4
 https://github.com/browser-use/browser-use/releases/tag/1.0.5
