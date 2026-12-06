@@ -11,7 +11,8 @@
       "YouTube Premium individual plan is available in over 40 countries — see"
     ],
     "urgent": false,
-    "status": "open"
+    "status": "resolved",
+    "resolution": "2026-12-06: owner review — change does not affect the free plan"
   },
   {
     "tool": "suno",
@@ -31,7 +32,8 @@
       "50 credits per day"
     ],
     "urgent": false,
-    "status": "open"
+    "status": "resolved",
+    "resolution": "2026-12-06: owner review — change does not affect the free plan"
   },
   {
     "tool": "krea",
@@ -43,6 +45,7 @@
       "Purchase one-time compute packs for additional credits. Applied instantly and valid for 90"
     ],
     "urgent": false,
-    "status": "open"
+    "status": "resolved",
+    "resolution": "2026-12-06: owner review — change does not affect the free plan"
   }
 ]

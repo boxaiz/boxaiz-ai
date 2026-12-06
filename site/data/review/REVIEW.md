@@ -1,26 +1,14 @@
 # قائمة المراجعة — BOXAIZ AI
 
-آخر تحديث: 2026-12-03 02:04 UTC
+آخر تحديث: 2026-12-06 18:36 UTC
 
 لا يُنشر أي عنصر من هذه القائمة آلياً. للنشر: أضفه إلى `site/src/data/catalog/` بعد التحقق من مصدره الرسمي. للرفض: أضفه إلى `site/data/review/rejected.json`.
 
-## أدوات بحاجة لإعادة التحقق (3)
+## أدوات بحاجة لإعادة التحقق (0)
 
-- **Gemini** — تغيّر نص صفحة الأسعار الرسمية في 2026-11-30.
-- **Suno** — تغيّر نص صفحة الأسعار الرسمية في 2026-11-30.
-- **Krea** — تغيّر نص صفحة الأسعار الرسمية في 2026-11-30.
 
-## تغيّرات في صفحات الأسعار (3)
+## تغيّرات في صفحات الأسعار (0)
 
-- **gemini** https://gemini.google/subscriptions/ (2026-11-30)
-  - أُضيف: YouTube Premium Family plan is included in Google AI Ultra in over 100 countries — see | YouTube ad-free, offline, and in the background for you and up to 5 household members.
-  - حُذف: YouTube Premium individual plan is available in over 40 countries — see
-- **suno** https://suno.com/pricing (2026-11-30)
-  - أُضيف: 10,000 song credits per month | 120 song downloads per month | 15,000 song credits per month
-  - حُذف: 10,000 credits per month | 2,500 credits per month | 50 credits per day
-- **krea** https://www.krea.ai/pricing (2026-11-30)
-  - أُضيف: —
-  - حُذف: New to Krea? Save up to 50% on your first plan | Purchase one-time compute packs for additional credits. Applied instantly and valid for 90
 
 ## تغيّرات في المشاريع المنشورة (0)
 
@@ -83,6 +71,13 @@
 
 ## آخر التشغيلات
 
+- 2026-12-06 18:35 · fetch-images · بأخطاء · {"saved":1,"kept":32,"toolsWithoutLogo":["gemini","lovable","zapier"]}
+  - gemini: fetch failed
+  - lovable: HTTP 403 https://lovable.dev/
+  - zapier logo: could not decode icon https://zapier.com/favicon.ico
+  - packify cover: not an allowed image type (application/octet-stream) https://cdn.packify.ai/seo/6d7ddae3-e737-4956-8af6-2e6409f9cbaa.webp
+- 2026-12-06 18:35 · fetch-releases · نجح · {"added":10,"total":117}
+- 2026-12-06 18:35 · refresh-github · نجح · {"updated":20,"total":20}
 - 2026-12-03 02:04 · discover-repos · نجح · {"added":101,"candidates":200}
 - 2026-12-03 02:03 · fetch-releases · نجح · {"added":8,"total":113}
 - 2026-12-03 02:03 · refresh-github · نجح · {"updated":20,"total":20}
@@ -100,6 +95,3 @@
   - elevenlabs: possible pricing change on https://elevenlabs.io/languages, will confirm next run
   - lovable: possible pricing change on https://lovable.dev/pricing, will confirm next run
   - zapier: possible pricing change on https://zapier.com/pricing, will confirm next run
-- 2026-11-30 13:27 · discover-repos · نجح · {"added":104,"candidates":200}
-- 2026-11-30 13:27 · fetch-releases · نجح · {"added":6,"total":110}
-- 2026-11-30 13:27 · refresh-github · نجح · {"updated":20,"total":20}

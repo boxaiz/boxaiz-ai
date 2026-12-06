@@ -1,5 +1,45 @@
 [
   {
+    "job": "fetch-images",
+    "at": "2026-12-06T18:35:30.955Z",
+    "ok": false,
+    "errors": [
+      "gemini: fetch failed",
+      "lovable: HTTP 403 https://lovable.dev/",
+      "zapier logo: could not decode icon https://zapier.com/favicon.ico",
+      "packify cover: not an allowed image type (application/octet-stream) https://cdn.packify.ai/seo/6d7ddae3-e737-4956-8af6-2e6409f9cbaa.webp"
+    ],
+    "info": {
+      "saved": 1,
+      "kept": 32,
+      "toolsWithoutLogo": [
+        "gemini",
+        "lovable",
+        "zapier"
+      ]
+    }
+  },
+  {
+    "job": "fetch-releases",
+    "at": "2026-12-06T18:35:17.543Z",
+    "ok": true,
+    "errors": [],
+    "info": {
+      "added": 10,
+      "total": 117
+    }
+  },
+  {
+    "job": "refresh-github",
+    "at": "2026-12-06T18:35:09.798Z",
+    "ok": true,
+    "errors": [],
+    "info": {
+      "updated": 20,
+      "total": 20
+    }
+  },
+  {
     "job": "discover-repos",
     "at": "2026-12-03T02:04:29.001Z",
     "ok": true,

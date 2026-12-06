@@ -20,7 +20,7 @@ This repository is the BOXAIZ AI site (https://ai.boxaiz.com): an Arabic, RTL, s
 4. **Free vs freemium are strictly separate.**
    - `pricing: "free"` means usable with no payment and no credits that run out.
    - A permanent free plan with limits means `freemium`.
-   - One-time trial credits or no free plan means the tool is not listed.
+   - One-time trial credits or no free plan means the tool is not listed, unless the owner approves it case by case. It then goes in `freemium` with the one-time credits stated plainly. Approved so far: Packify (2026-12-06).
    - A tool whose status isn't `verified` must not appear in either list.
    - `npm run check` enforces this.
 5. **Automation may only:**
