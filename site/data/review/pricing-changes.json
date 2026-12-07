@@ -47,5 +47,51 @@
     "urgent": false,
     "status": "resolved",
     "resolution": "2026-12-06: owner review — change does not affect the free plan"
+  },
+  {
+    "tool": "elevenlabs",
+    "url": "https://elevenlabs.io/languages",
+    "seenAt": "2026-12-07T13:10:20.576Z",
+    "added": [
+      "ElevenLabs Text to Speech is free to start. The free plan includes 10,000 credits per month (around 10 minutes of audio), access to premade voices, and the API.",
+      "The ElevenLabs free plan includes 10,000 credits per month, which is enough to generate roughly 10 minutes of audio. You also get access to:",
+      "The free plan gives you 10,000 credits per month, enough for daily practice sessions, and ElevenReader lets you import articles and books to listen to on the go.",
+      "lets you create a digital version of any voice from a short audio sample (1–2 minutes recommended). It&#x27;s fast, available from the Starter plan up, and ideal for getting started quickly.",
+      "uses a minimum of 30 minutes of high-quality recorded audio (2–3 hours gives the best result) to build a highly realistic clone that captures the accent, emotional range, and vocal traits of the original speaker. It requires the Creator plan or above.",
+      "• The Text to Speech API for developers (Voice Library voices can&#x27;t be used through the API on the free plan)."
+    ],
+    "removed": [
+      "30,000 credits for $1",
+      "32 languages, ~75 ms model latency, up to 40,000 characters per request, and half the price per character through the API.",
+      "70+ languages and audio tags, with up to 5,000 characters per request.",
+      "Credits refresh each month with your billing cycle. Unused credits roll over, up to two months&#x27; worth, as long as you don&#x27;t cancel or downgrade.",
+      "Each generation uses credits based on the characters in your text. On current plans, about 1,000 credits produce one minute of audio.",
+      "Flash v2.5 uses half the credits per character through the API.",
+      "Multilingual v2: 29 languages and up to 10,000 characters per request.",
+      "Start with 30,000 credits for only $1.",
+      "The most emotive ElevenLabs model, with 90+ languages, audio tags, multi-speaker dialogue, Professional Voice Clone support, and up to 10,000 characters per request. Best for audiobooks, film, games, and ads.",
+      "These figures cover model time only. Network and app latency add to them. Concurrent requests scale by plan and model: Flash models range from 4 on Free to 30 on Business, other models from 2 to 15, and Enterprise limits are higher. For two-way voice agents,",
+      "includes 10,000 credits a month, which is around 10 minutes of audio, with no credit card required. Paid plans begin at $6 a month for 30,000 credits, while"
+    ],
+    "urgent": false,
+    "status": "open"
+  },
+  {
+    "tool": "lovable",
+    "url": "https://lovable.dev/pricing",
+    "seenAt": "2026-12-07T13:10:20.576Z",
+    "added": [
+      "100 monthly credits",
+      "2 months free",
+      "Credits roll over for 1 month on monthly plans, or until one month after the end of your annual plan.",
+      "In addition to your credit balance, Pro and Business subscriptions include grants for building, hosting with Cloud, AI features in your apps, and connectors billed by Lovable. The connector grant is 1 credit a month.",
+      "The free plan includes a daily grant of 5 build credits (up to 30 a month), plus a monthly grant of 20 Cloud credits. It also grants monthly credits for AI features in your apps, so you can try them before you subscribe. It also grants 1 credit a month for connectors billed by Lovable."
+    ],
+    "removed": [
+      "Paid subscribers get their plan&#x27;s credits added to their balance monthly. This balance can be used flexibly to cover building, Cloud, and AI features in user apps. On top, subscriptions include daily grants of 5 build credits (some regional plans cap these at 30 per month) and a monthly grant of 20 Cloud credits.",
+      "The free plan includes a daily grant of 5 build credits (up to 30 a month), plus monthly grants of 20 Cloud credits. The free plan also grants 4 credits usable by AI features built into user apps, to try the feature before subscribing."
+    ],
+    "urgent": false,
+    "status": "open"
   }
 ]

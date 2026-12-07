@@ -7,7 +7,7 @@
     "known": [
       "7ba8b5b1c5dc986b"
     ],
-    "at": "2026-11-30T13:27:59.489Z"
+    "at": "2026-12-07T13:10:20.576Z"
   },
   "https://cline.bot/pricing": {
     "hash": "587fda89b60b52d8",
@@ -17,7 +17,7 @@
     "known": [
       "587fda89b60b52d8"
     ],
-    "at": "2026-11-30T13:27:59.489Z"
+    "at": "2026-12-07T13:10:20.576Z"
   },
   "https://n8n.io/pricing/": {
     "hash": "11fd8bf3b2ba97cb",
@@ -49,7 +49,7 @@
     "known": [
       "11fd8bf3b2ba97cb"
     ],
-    "at": "2026-11-30T13:27:59.489Z"
+    "at": "2026-12-07T13:10:20.576Z"
   },
   "https://chatgpt.com/pricing": {
     "hash": "d50ece8ffe97f155",
@@ -112,7 +112,11 @@
     "known": [
       "d50ece8ffe97f155"
     ],
-    "at": "2026-11-30T13:27:59.489Z"
+    "at": "2026-11-30T13:27:59.489Z",
+    "pending": [
+      "2628249531fc44ff"
+    ],
+    "pendingAt": "2026-12-07T13:10:20.576Z"
   },
   "https://claude.com/pricing": {
     "hash": "674f3ead5ea9c9f3",
@@ -146,7 +150,11 @@
     "known": [
       "674f3ead5ea9c9f3"
     ],
-    "at": "2026-11-30T13:27:59.489Z"
+    "at": "2026-11-30T13:27:59.489Z",
+    "pending": [
+      "84ee77668da478d0"
+    ],
+    "pendingAt": "2026-12-07T13:10:20.576Z"
   },
   "https://www.deepl.com/en/pro": {
     "hash": "d9492b18970aec63",
@@ -165,7 +173,7 @@
       "d9492b18970aec63",
       "8dab1c99a797848a"
     ],
-    "at": "2026-11-30T13:27:59.489Z"
+    "at": "2026-12-07T13:10:20.576Z"
   },
   "https://suno.com/pricing": {
     "hash": "0d6e2f9d34ca7841",
@@ -184,7 +192,7 @@
       "dd2ec1147f2ff6b4",
       "0d6e2f9d34ca7841"
     ],
-    "at": "2026-11-30T13:27:59.489Z"
+    "at": "2026-12-07T13:10:20.576Z"
   },
   "https://elevenlabs.io/pricing": {
     "hash": "ad0fb1a76f76eba7",
@@ -210,9 +218,9 @@
     ],
     "at": "2026-11-16T11:06:04.239Z",
     "pending": [
-      "8abe839d7fbd88e1"
+      "0705f8d026549e49"
     ],
-    "pendingAt": "2026-11-30T13:27:59.489Z"
+    "pendingAt": "2026-12-07T13:10:20.576Z"
   },
   "https://www.krea.ai/pricing": {
     "hash": "c50ee5bcfd27b4ff",
@@ -227,7 +235,11 @@
       "d7092522b1e8847f",
       "c50ee5bcfd27b4ff"
     ],
-    "at": "2026-11-30T13:27:59.489Z"
+    "at": "2026-11-30T13:27:59.489Z",
+    "pending": [
+      "c9efac44f2f2274e"
+    ],
+    "pendingAt": "2026-12-07T13:10:20.576Z"
   },
   "https://clipchamp.com/en/pricing/": {
     "hash": "811f2bb3c25fe8ea",
@@ -241,7 +253,7 @@
     "known": [
       "811f2bb3c25fe8ea"
     ],
-    "at": "2026-11-30T13:27:59.489Z"
+    "at": "2026-12-07T13:10:20.576Z"
   },
   "https://bolt.new/pricing": {
     "hash": "001c177f8c817a19",
@@ -257,27 +269,27 @@
       "001c177f8c817a19",
       "6e76f870e0067225"
     ],
-    "at": "2026-11-30T13:27:59.489Z"
+    "at": "2026-12-07T13:10:20.576Z"
   },
   "https://lovable.dev/pricing": {
-    "hash": "a48cdfc124f9455f",
+    "hash": "ae5fe46848ec64ad",
     "lines": [
       "1 credit per message",
+      "100 monthly credits",
+      "2 months free",
+      "Credits roll over for 1 month on monthly plans, or until one month after the end of your annual plan.",
+      "In addition to your credit balance, Pro and Business subscriptions include grants for building, hosting with Cloud, AI features in your apps, and connectors billed by Lovable. The connector grant is 1 credit a month.",
       "No. Credits aren&#x27;t refundable or redeemable for cash or any other value.",
       "No. Workspaces support unlimited members on all plans, and plans are priced by the credits they include, not by seats. Inviting more people doesn&#x27;t change your subscription cost; what changes is how quickly the group uses the workspace&#x27;s shared credits.",
-      "Paid subscribers get their plan&#x27;s credits added to their balance monthly. This balance can be used flexibly to cover building, Cloud, and AI features in user apps. On top, subscriptions include daily grants of 5 build credits (some regional plans cap these at 30 per month) and a monthly grant of 20 Cloud credits.",
       "Start for free. Upgrade to get the capacity that exactly matches your team&#x27;s needs.",
-      "The free plan includes a daily grant of 5 build credits (up to 30 a month), plus monthly grants of 20 Cloud credits. The free plan also grants 4 credits usable by AI features built into user apps, to try the feature before subscribing.",
+      "The free plan includes a daily grant of 5 build credits (up to 30 a month), plus a monthly grant of 20 Cloud credits. It also grants monthly credits for AI features in your apps, so you can try them before you subscribe. It also grants 1 credit a month for connectors billed by Lovable.",
       "Yes. If unused, monthly plan credits expire two (2) months after they&#x27;re issued, and annual plan credits expire one (1) month after your annual period ends. Top-up credits last twelve (12) months from purchase. Included grants of daily build credits expire at the end of each day and don&#x27;t roll over."
     ],
     "known": [
-      "a48cdfc124f9455f"
-    ],
-    "at": "2026-11-16T11:06:04.239Z",
-    "pending": [
+      "a48cdfc124f9455f",
       "ae5fe46848ec64ad"
     ],
-    "pendingAt": "2026-11-30T13:27:59.489Z"
+    "at": "2026-12-07T13:10:20.576Z"
   },
   "https://zapier.com/pricing": {
     "hash": "265c8b581bdb9ffa",
@@ -321,9 +333,9 @@
     ],
     "at": "2026-11-23T12:24:34.921Z",
     "pending": [
-      "3210b8fc04d49d37"
+      "f3e4d827b357ee30"
     ],
-    "pendingAt": "2026-11-30T13:27:59.489Z"
+    "pendingAt": "2026-12-07T13:10:20.576Z"
   },
   "https://gemini.google/subscriptions/": {
     "hash": "076fea77f50b5e11",
@@ -350,38 +362,61 @@
       "076fea77f50b5e11",
       "a205ba7f81210628"
     ],
-    "at": "2026-11-30T13:27:59.489Z"
+    "at": "2026-11-30T13:27:59.489Z",
+    "pending": [
+      "888dd9b622702d11",
+      "0191e15d377ab9dc"
+    ],
+    "pendingAt": "2026-12-07T13:10:20.576Z"
   },
   "https://elevenlabs.io/languages": {
-    "hash": "54f6bb76a9c1b818",
+    "hash": "e0f56eae86bcf733",
     "lines": [
       "10,000 character limit",
       "10k credits",
       "121k credits",
-      "30,000 credits for $1",
       "30k credits",
-      "32 languages, ~75 ms model latency, up to 40,000 characters per request, and half the price per character through the API.",
       "40,000 character limit",
       "5,000 character limit",
       "600k credits",
-      "70+ languages and audio tags, with up to 5,000 characters per request.",
-      "Credits refresh each month with your billing cycle. Unused credits roll over, up to two months&#x27; worth, as long as you don&#x27;t cancel or downgrade.",
-      "Each generation uses credits based on the characters in your text. On current plans, about 1,000 credits produce one minute of audio.",
-      "Flash v2.5 uses half the credits per character through the API.",
-      "Multilingual v2: 29 languages and up to 10,000 characters per request.",
-      "Start with 30,000 credits for only $1.",
-      "The most emotive ElevenLabs model, with 90+ languages, audio tags, multi-speaker dialogue, Professional Voice Clone support, and up to 10,000 characters per request. Best for audiobooks, film, games, and ads.",
-      "These figures cover model time only. Network and app latency add to them. Concurrent requests scale by plan and model: Flash models range from 4 on Free to 30 on Business, other models from 2 to 15, and Enterprise limits are higher. For two-way voice agents,",
+      "ElevenLabs Text to Speech is free to start. The free plan includes 10,000 credits per month (around 10 minutes of audio), access to premade voices, and the API.",
+      "The ElevenLabs free plan includes 10,000 credits per month, which is enough to generate roughly 10 minutes of audio. You also get access to:",
+      "The free plan gives you 10,000 credits per month, enough for daily practice sessions, and ElevenReader lets you import articles and books to listen to on the go.",
       "Trusted by 1M+ users · Free to start",
-      "includes 10,000 credits a month, which is around 10 minutes of audio, with no credit card required. Paid plans begin at $6 a month for 30,000 credits, while"
+      "lets you create a digital version of any voice from a short audio sample (1–2 minutes recommended). It&#x27;s fast, available from the Starter plan up, and ideal for getting started quickly.",
+      "uses a minimum of 30 minutes of high-quality recorded audio (2–3 hours gives the best result) to build a highly realistic clone that captures the accent, emotional range, and vocal traits of the original speaker. It requires the Creator plan or above.",
+      "• The Text to Speech API for developers (Voice Library voices can&#x27;t be used through the API on the free plan)."
     ],
     "known": [
-      "54f6bb76a9c1b818"
-    ],
-    "at": "2026-11-16T11:06:04.239Z",
-    "pending": [
+      "54f6bb76a9c1b818",
       "e0f56eae86bcf733"
     ],
-    "pendingAt": "2026-11-30T13:27:59.489Z"
+    "at": "2026-12-07T13:10:20.576Z"
+  },
+  "https://www.packify.ai/": {
+    "hash": "69d88e6118bdd9b2",
+    "lines": [
+      "Credits are used for AI-powered creation and certain AI conversations on Packify. AI Design/Edit costs 10 credits, and AI Photoshoot costs 5 credits.",
+      "If you purchase Top-up Credits, they are used only after your subscription credits run out. Top-up Credits are valid for 12 months from the purchase date and do not change your plan features or permissions.",
+      "In the AI Editor, credit usage depends on how many images are generated and how many AI calls a task takes across the whole flow — as a rule of thumb, about 10 credits per generated image."
+    ],
+    "known": [
+      "69d88e6118bdd9b2"
+    ],
+    "at": "2026-12-07T13:10:20.576Z"
+  },
+  "https://www.packify.ai/pricing": {
+    "hash": "8ad5cfdaacd86504",
+    "lines": [
+      "Credits are used for AI-powered creation and certain AI conversations on Packify. AI Design/Edit costs 10 credits, and AI Photoshoot costs 5 credits.",
+      "If you purchase Top-up Credits, they are used only after your subscription credits run out. Top-up Credits are valid for 12 months from the purchase date and do not change your plan features or permissions.",
+      "In the AI Editor, credit usage depends on how many images are generated and how many AI calls a task takes across the whole flow — as a rule of thumb, about 10 credits per generated image.",
+      "New and existing subscribers get 50% off the first billing period of each subscription purchase or paid plan change during the sale. Upgrades, downgrades, and switches between monthly and yearly billing all qualify. You can use the offer more than once. Payment must be completed during the sale. Automatic renewals are excluded.",
+      "Yes! Our Free plan is designed as a comprehensive trial. We provide every new user with 100 one-time credits to explore all our core features, including AI Design and the Mockup Studio. These credits do not refresh."
+    ],
+    "known": [
+      "8ad5cfdaacd86504"
+    ],
+    "at": "2026-12-07T13:10:20.576Z"
   }
 }

@@ -582,8 +582,11 @@
     ],
     "verifiedAt": "2026-11-14",
     "addedAt": "2026-11-14",
-    "status": "verified",
-    "review": null,
+    "status": "needs-verification",
+    "review": {
+      "reason": "تغيّر نص صفحة الأسعار الرسمية في 2026-12-07.",
+      "since": "2026-12-07"
+    },
     "cover": "/media/tools/elevenlabs-cover.webp?v=17f6edd2",
     "arabicNote": "العربية ضمن أكثر من 90 لغة لتوليد الكلام."
   },
@@ -831,8 +834,11 @@
     ],
     "verifiedAt": "2026-11-14",
     "addedAt": "2026-11-14",
-    "status": "verified",
-    "review": null,
+    "status": "needs-verification",
+    "review": {
+      "reason": "تغيّر نص صفحة الأسعار الرسمية في 2026-12-07.",
+      "since": "2026-12-07"
+    },
     "arabicNote": null
   },
   {

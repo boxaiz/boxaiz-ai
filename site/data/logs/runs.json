@@ -1,5 +1,86 @@
 [
   {
+    "job": "fetch-images",
+    "at": "2026-12-07T13:13:13.927Z",
+    "ok": false,
+    "errors": [
+      "gemini: fetch failed",
+      "lovable: HTTP 403 https://lovable.dev/",
+      "zapier logo: could not decode icon https://zapier.com/favicon.ico",
+      "packify cover: not an allowed image type (application/octet-stream) https://cdn.packify.ai/seo/6d7ddae3-e737-4956-8af6-2e6409f9cbaa.webp"
+    ],
+    "info": {
+      "saved": 0,
+      "kept": 32,
+      "toolsWithoutLogo": [
+        "gemini",
+        "lovable",
+        "zapier"
+      ]
+    }
+  },
+  {
+    "job": "discover-tools",
+    "at": "2026-12-07T13:13:04.274Z",
+    "ok": true,
+    "errors": [],
+    "info": {
+      "added": 0,
+      "candidates": 466
+    }
+  },
+  {
+    "job": "watch-pricing",
+    "at": "2026-12-07T13:13:04.121Z",
+    "ok": true,
+    "errors": [
+      "chatgpt: possible pricing change on https://chatgpt.com/pricing, will confirm next run",
+      "claude: possible pricing change on https://claude.com/pricing, will confirm next run",
+      "gemini: possible pricing change on https://gemini.google/subscriptions/, will confirm next run",
+      "deepl: HTTP 403 https://support.deepl.com/hc/en-us/articles/360019925219-DeepL-Translator-languages (blocked, check manually)",
+      "elevenlabs: possible pricing change on https://elevenlabs.io/pricing, will confirm next run",
+      "krea: possible pricing change on https://www.krea.ai/pricing, will confirm next run",
+      "zapier: possible pricing change on https://zapier.com/pricing, will confirm next run"
+    ],
+    "info": {
+      "checked": 17,
+      "pending": 6,
+      "changed": 2,
+      "blocked": 1,
+      "noFigures": 12
+    }
+  },
+  {
+    "job": "discover-repos",
+    "at": "2026-12-07T13:10:20.538Z",
+    "ok": true,
+    "errors": [],
+    "info": {
+      "added": 103,
+      "candidates": 200
+    }
+  },
+  {
+    "job": "fetch-releases",
+    "at": "2026-12-07T13:09:50.518Z",
+    "ok": true,
+    "errors": [],
+    "info": {
+      "added": 6,
+      "total": 118
+    }
+  },
+  {
+    "job": "refresh-github",
+    "at": "2026-12-07T13:09:44.153Z",
+    "ok": true,
+    "errors": [],
+    "info": {
+      "updated": 20,
+      "total": 20
+    }
+  },
+  {
     "job": "discover-repos",
     "at": "2026-12-06T18:54:12.067Z",
     "ok": true,
