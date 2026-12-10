@@ -1,6 +1,6 @@
 # قائمة المراجعة — BOXAIZ AI
 
-آخر تحديث: 2026-12-09 16:30 UTC
+آخر تحديث: 2026-12-10 18:00 UTC
 
 لا يُنشر أي عنصر من هذه القائمة آلياً. للنشر: أضفه إلى `site/src/data/catalog/` بعد التحقق من مصدره الرسمي. للرفض: أضفه إلى `site/data/review/rejected.json`.
 
@@ -23,31 +23,31 @@
 
 ## مشاريع مرشحة (200) — أعلى 25
 
-- [stablyai/orca](https://github.com/stablyai/orca) ★168905 (+3261) · MIT · TypeScript — Orca lets you run a fleet of coding agents (e.g. Claude Code, Codex) with your own subscription. Available on desktop, mobile and remote runtime.
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) ★218915 (+4511) · AGPL-3.0 · TypeScript — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+- [stablyai/orca](https://github.com/stablyai/orca) ★172275 (+3370) · MIT · TypeScript — Orca lets you run a fleet of coding agents (e.g. Claude Code, Codex) with your own subscription. Available on desktop, mobile and remote runtime.
 - [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) ★26069 (+2653) · Apache-2.0 · TypeScript — AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.
 - [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) ★5045 (+2382) · MIT · Rust — Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.
+- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) ★43827 (+2293) · AGPL-3.0 · Dart — dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
 - [nexu-io/opengame](https://github.com/nexu-io/opengame) ★6206 (+2219) · Apache-2.0 · TypeScript — The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).
-- [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) ★31138 (+1893) · Apache-2.0 · TypeScript — Open-source Grok Bot alternative with a virtual machine that bots can use
 - [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) ★14624 (+1763) · Apache-2.0 · Python — The open-source agent for CI/CD reliability.
-- [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) ★86592 (+1694) · AGPL-3.0 · Python — World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.
 - [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) ★80102 (+1338) · MIT · Python — Learn AI Engineering! Learn it. Build it. Ship it for others.
-- [xerj-org/xerj](https://github.com/xerj-org/xerj) ★26684 (+1120) · Apache-2.0 · Rust — AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.
 - [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) ★5822 (+1112) · MIT · JavaScript — 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code
 - [thesysdev/openui](https://github.com/thesysdev/openui) ★20069 (+1016) · MIT · TypeScript — The Open Standard for Generative UI
 - [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) ★10376 (+970) · MIT · JavaScript — Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.
-- [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) ★122095 (+929) · Apache-2.0 · TypeScript — Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More
-- [bex-co/bex](https://github.com/bex-co/bex) ★1891 (+892) · Apache-2.0 · Go — The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.
 - [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) ★75098 (+869) · MIT · Python — LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
 - [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm) ★3611 (+840) · MIT · Python — Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.
-- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) ★41534 (+830) · AGPL-3.0 · Dart — dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
-- [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) ★125070 (+815) · AGPL-3.0 · Python — VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
 - [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) ★48203 (+772) · AGPL-3.0 · Python — AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨
 - [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) ★6015 (+770) · AGPL-3.0 · TypeScript — The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.
 - [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) ★82292 (+724) · MIT · Jupyter Notebook — 18 Lessons to Get Started Building AI Agents
 - [flyl1u/fly-island](https://github.com/flyl1u/fly-island) ★1327 (+660) · GPL-3.0 · TypeScript — A lightweight Dynamic Island for Windows. Track AI agent sessions and quotas, handle approvals, and see WeChat, QQ and email alerts. Includes synced lyrics, a file shelf, clipboard history, quick translation and to-dos. | Windows 轻量灵动岛。查看 AI Agent 会话和额度、处理审批、接收微信、QQ 和邮件提醒。支持同步歌词、文件中转、剪贴板历史、快捷翻译和待办。
+- [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) ★31732 (+594) · Apache-2.0 · TypeScript — Open-source Grok Bot alternative with a virtual machine that bots can use
 - [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) ★93165 (+585) · MIT · TypeScript — Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 900+ contributors
 - [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) ★8227 (+574) · Apache-2.0 · Python — Autonomous Hacking Agent for Red Team
 - [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) ★64469 (+544) · Apache-2.0 · Python — DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.
+- [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) ★125603 (+533) · AGPL-3.0 · Python — VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
+- [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) ★15735 (+504) · Apache-2.0 · TypeScript — Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps.  Supports Claude Code, Codex & 35+ coding agents.
+- [KKKKhazix/AIHOT](https://github.com/KKKKhazix/AIHOT) ★11174 (+504) · MIT · TypeScript — 一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。
+- [vllm-project/vllm](https://github.com/vllm-project/vllm) ★98564 (+499) · Apache-2.0 · Python — A high-throughput and memory-efficient inference and serving engine for LLMs
 
 ## أدوات مرشحة بحاجة للتحقق (466) — أحدث 25
 
@@ -79,6 +79,9 @@
 
 ## آخر التشغيلات
 
+- 2026-12-10 18:00 · discover-repos · نجح · {"added":113,"candidates":200}
+- 2026-12-10 18:00 · fetch-releases · نجح · {"added":6,"total":121}
+- 2026-12-10 18:00 · refresh-github · نجح · {"updated":20,"total":20}
 - 2026-12-09 16:30 · discover-repos · نجح · {"added":106,"candidates":200}
 - 2026-12-09 16:29 · fetch-releases · نجح · {"added":7,"total":120}
 - 2026-12-09 16:29 · refresh-github · نجح · {"updated":20,"total":20}
@@ -97,6 +100,3 @@
   - gemini: possible pricing change on https://gemini.google/subscriptions/, will confirm next run
   - deepl: HTTP 403 https://support.deepl.com/hc/en-us/articles/360019925219-DeepL-Translator-languages (blocked, check manually)
   - elevenlabs: possible pricing change on https://elevenlabs.io/pricing, will confirm next run
-- 2026-12-07 13:10 · discover-repos · نجح · {"added":103,"candidates":200}
-- 2026-12-07 13:09 · fetch-releases · نجح · {"added":6,"total":118}
-- 2026-12-07 13:09 · refresh-github · نجح · {"updated":20,"total":20}

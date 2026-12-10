@@ -41,6 +41,7 @@ https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.44.0
 https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.45.0
 https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.0
 https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0
+https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0
 https://github.com/Mintplex-Labs/anything-llm
 https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.16.1
 https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.16.2
