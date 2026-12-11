@@ -33,6 +33,7 @@ https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v5.3.0
 https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v5.4.0
 https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v5.5.0
 https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v5.6
+https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v6.0.0
 https://github.com/Comfy-Org/ComfyUI
 https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.42.0
 https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.42.1
@@ -49,6 +50,7 @@ https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.17.0
 https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.18.0
 https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.19.0
 https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.20.0
+https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.21.0
 https://github.com/OHF-Voice/piper1-gpl
 https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.5.0
 https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.6.0
@@ -56,6 +58,7 @@ https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.6.1
 https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.7.0
 https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.8.0
 https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.0
+https://github.com/OHF-Voice/piper1-gpl/releases/tag/v1.9.1
 https://github.com/Thysrael/Horizon
 https://github.com/Thysrael/Horizon/blob/main/src/models.py
 https://github.com/Wan-Video/Wan2.2
@@ -99,13 +102,13 @@ https://github.com/microsoft/markitdown/releases/tag/v0.1.8
 https://github.com/microsoft/markitdown/releases/tag/v0.1.9
 https://github.com/n8n-io/n8n/blob/master/LICENSE.md
 https://github.com/ollama/ollama
-https://github.com/ollama/ollama/releases/tag/v0.40.15
 https://github.com/ollama/ollama/releases/tag/v0.40.16
 https://github.com/ollama/ollama/releases/tag/v0.40.17
 https://github.com/ollama/ollama/releases/tag/v0.40.18
 https://github.com/ollama/ollama/releases/tag/v0.40.19
 https://github.com/ollama/ollama/releases/tag/v0.40.20
 https://github.com/ollama/ollama/releases/tag/v0.40.21
+https://github.com/ollama/ollama/releases/tag/v0.40.22
 https://github.com/open-webui/open-webui
 https://github.com/open-webui/open-webui/blob/main/LICENSE
 https://github.com/open-webui/open-webui/releases/tag/v0.12.5
