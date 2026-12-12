@@ -1,5 +1,15 @@
 [
   {
+    "id": "uvr@v6.0.1",
+    "repoId": "uvr",
+    "fullName": "Anjok07/ultimatevocalremovergui",
+    "tag": "v6.0.1",
+    "name": "Ultimate Vocal Remover 6.0.1",
+    "url": "https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v6.0.1",
+    "publishedAt": "2026-12-12T09:15:30Z",
+    "prerelease": false
+  },
+  {
     "id": "piper@v1.9.1",
     "repoId": "piper",
     "fullName": "OHF-Voice/piper1-gpl",
