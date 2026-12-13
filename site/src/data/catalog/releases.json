@@ -1,5 +1,15 @@
 [
   {
+    "id": "krita-ai-diffusion@v2.0.1",
+    "repoId": "krita-ai-diffusion",
+    "fullName": "Acly/krita-ai-diffusion",
+    "tag": "v2.0.1",
+    "name": "Version 2.0.1",
+    "url": "https://github.com/Acly/krita-ai-diffusion/releases/tag/v2.0.1",
+    "publishedAt": "2026-12-13T11:25:09Z",
+    "prerelease": false
+  },
+  {
     "id": "uvr@v6.0.1",
     "repoId": "uvr",
     "fullName": "Anjok07/ultimatevocalremovergui",
