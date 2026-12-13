@@ -4658,5 +4658,15 @@
     "firstSeen": "2026-11-23",
     "status": "needs-verification",
     "pricing": "unknown"
+  },
+  {
+    "name": "Lead Scorer MCP",
+    "url": "https://lead-scorer.com/mcp-server",
+    "domain": "lead-scorer.com",
+    "description": "إدارة التسويق والمبيعات بين الشركات من وكيل ذكاء اصطناعي، مع متابعة السوق، وجدولة محتوى LinkedIn بعد الموافقة، وتأهيل العملاء المحتملين لكل عرض، ومتابعة الفرص حتى إغلاق الصفقة.",
+    "foundIn": "nymphar-ai/lead-scorer-plugin/main",
+    "firstSeen": "2026-12-13",
+    "status": "needs-verification",
+    "pricing": "unknown"
   }
 ]
