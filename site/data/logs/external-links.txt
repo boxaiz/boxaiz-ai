@@ -36,6 +36,7 @@ https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v5.5.0
 https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v5.6
 https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v6.0.0
 https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v6.0.1
+https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v6.0.2
 https://github.com/Comfy-Org/ComfyUI
 https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.42.0
 https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.42.1

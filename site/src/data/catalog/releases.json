@@ -1,5 +1,65 @@
 [
   {
+    "id": "llama-cpp@b13269",
+    "repoId": "llama-cpp",
+    "fullName": "ggml-org/llama.cpp",
+    "tag": "b13269",
+    "name": "b13269",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13269",
+    "publishedAt": "2026-12-14T18:29:05Z",
+    "prerelease": true
+  },
+  {
+    "id": "llama-cpp@b13267",
+    "repoId": "llama-cpp",
+    "fullName": "ggml-org/llama.cpp",
+    "tag": "b13267",
+    "name": "b13267",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13267",
+    "publishedAt": "2026-12-14T15:03:36Z",
+    "prerelease": true
+  },
+  {
+    "id": "llama-cpp@b13265",
+    "repoId": "llama-cpp",
+    "fullName": "ggml-org/llama.cpp",
+    "tag": "b13265",
+    "name": "b13265",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13265",
+    "publishedAt": "2026-12-14T13:08:37Z",
+    "prerelease": true
+  },
+  {
+    "id": "llama-cpp@b13264",
+    "repoId": "llama-cpp",
+    "fullName": "ggml-org/llama.cpp",
+    "tag": "b13264",
+    "name": "b13264",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13264",
+    "publishedAt": "2026-12-14T12:48:10Z",
+    "prerelease": true
+  },
+  {
+    "id": "llama-cpp@b13263",
+    "repoId": "llama-cpp",
+    "fullName": "ggml-org/llama.cpp",
+    "tag": "b13263",
+    "name": "b13263",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13263",
+    "publishedAt": "2026-12-14T11:55:10Z",
+    "prerelease": true
+  },
+  {
+    "id": "uvr@v6.0.2",
+    "repoId": "uvr",
+    "fullName": "Anjok07/ultimatevocalremovergui",
+    "tag": "v6.0.2",
+    "name": "Ultimate Vocal Remover 6.0.2",
+    "url": "https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v6.0.2",
+    "publishedAt": "2026-12-14T09:33:36Z",
+    "prerelease": false
+  },
+  {
     "id": "krita-ai-diffusion@v2.0.1",
     "repoId": "krita-ai-diffusion",
     "fullName": "Acly/krita-ai-diffusion",
@@ -160,36 +220,6 @@
     "prerelease": true
   },
   {
-    "id": "llama-cpp@b13098",
-    "repoId": "llama-cpp",
-    "fullName": "ggml-org/llama.cpp",
-    "tag": "b13098",
-    "name": "b13098",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13098",
-    "publishedAt": "2026-12-09T07:31:50Z",
-    "prerelease": true
-  },
-  {
-    "id": "llama-cpp@b13097",
-    "repoId": "llama-cpp",
-    "fullName": "ggml-org/llama.cpp",
-    "tag": "b13097",
-    "name": "b13097",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13097",
-    "publishedAt": "2026-12-09T05:57:47Z",
-    "prerelease": true
-  },
-  {
-    "id": "llama-cpp@b13095",
-    "repoId": "llama-cpp",
-    "fullName": "ggml-org/llama.cpp",
-    "tag": "b13095",
-    "name": "b13095",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13095",
-    "publishedAt": "2026-12-09T05:16:04Z",
-    "prerelease": true
-  },
-  {
     "id": "browser-use@1.0.12",
     "repoId": "browser-use",
     "fullName": "browser-use/browser-use",
@@ -198,26 +228,6 @@
     "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.12",
     "publishedAt": "2026-12-08T21:30:45Z",
     "prerelease": false
-  },
-  {
-    "id": "llama-cpp@b13075",
-    "repoId": "llama-cpp",
-    "fullName": "ggml-org/llama.cpp",
-    "tag": "b13075",
-    "name": "b13075",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13075",
-    "publishedAt": "2026-12-08T12:50:36Z",
-    "prerelease": true
-  },
-  {
-    "id": "llama-cpp@b13074",
-    "repoId": "llama-cpp",
-    "fullName": "ggml-org/llama.cpp",
-    "tag": "b13074",
-    "name": "b13074",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13074",
-    "publishedAt": "2026-12-08T12:29:40Z",
-    "prerelease": true
   },
   {
     "id": "open-webui@v0.14.0",

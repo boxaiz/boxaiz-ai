@@ -93,5 +93,68 @@
     ],
     "urgent": false,
     "status": "open"
+  },
+  {
+    "tool": "elevenlabs",
+    "url": "https://elevenlabs.io/pricing",
+    "seenAt": "2026-12-14T19:00:20.632Z",
+    "added": [
+      ", Free is $0 with 10,000 credits. Starter is $6 per month with 30,000 credits, Creator $22 with 121,000, Pro $99 with 600,000, Scale $299 with 1,800,000 credits, and Business $990 with 6,000,000 credits.",
+      ", v3, and Multilingual v2 also cost 1 credit, while Turbo, Flash, and v3 Conversational models cost 0.5. In the web app, a single generation can run to 10,000 characters on Eleven v4 and 5,000 on other models.",
+      "2 months free",
+      "Credits are charged per generation and not per download. On the website, you’re able to get 2 free regenerations within 2 hours if the text, voice, and model stay the same. This does not apply to ElevenAPI or Enterprise workspaces.",
+      "Credits reset each billing cycle, starting the day you subscribed. On paid plans, unused credits roll over for up to two months, up to 2x your quota (balance capped at 3x). Rollover ends if you downgrade or cancel and does not apply to Free. Pay-as-you-go top-ups are separate and expire 12 months after purchase. Your balance is on the subscription page.",
+      "Dubbing is billed per source minute for each target language. In the app, automatic dubbing uses 2,000 credits per minute with a watermark or 3,000 without. Dubbing in ElevenCreative uses 5,000 or 10,000, and Dubbing v2 uses 13,500. Enterprise pricing is custom.",
+      "ElevenLabs offers annual billing with two months free. Annual prices are $60 (Starter), $220 (Creator), $990 (Pro), $2,990 (Scale), and $9,900 (Business), which is $5, $18.33, $82.50, $249.17, and $825 per month.",
+      "Image & Video is included from Starter upward and uses shared credits. Free includes images only, up to 3 per day. Cost varies by model, resolution, and length and is shown before you generate. API use needs Pro or above.",
+      "On the website, every model costs 1 credit per character. Through the",
+      "Starter to Pro include 1 Full seat plus 20 Basic seats. Scale ($299 per month, 1,800,000 credits) includes 3 seats, and Business ($990, 6,000,000 credits) includes 10. Add up the credit costs of the products you use and pick the plan that covers it. Enterprise offers custom terms and volume discounts.",
+      "is custom. Credits are shared across all products. Free to Pro include 1 Full seat, Scale 3 seats and Business 10, and every plan adds 20 Basic seats. First-month offers (Starter $1, Creator $11) can be used once.",
+      "uses 1 credit per character."
+    ],
+    "removed": [
+      "30,000 credits for $1",
+      "Each text character you generate consumes credits, with the exact cost depending on the model used. For V2 Multilingual models, 1 text character equals 1 credit. For V2 Flash/Turbo English and V2.5 Flash/Turbo Multilingual models, discounted pricing applies for API usage, costing between 0.5 and 1 credit per character.",
+      "Monthly price and included credits per plan: Free $0 (10,000 credits); Starter $6 (30,000 credits); Creator $22 (121,000 credits, $11 for the first month); Pro $99 (600,000 credits); Scale $299 (1,800,000 credits, 3 seats); Business $990 (6,000,000 credits, 10 seats); Enterprise is custom. Credits are shared across every product — see the per-product credit costs below.",
+      "Start with 30,000 credits for only $1.",
+      "Yes. Annual billing works out to two months free — you pay for 10 months (annual price = monthly price × 10). The equivalent monthly price on an annual plan is $5 for Starter, $18.33 for Creator, $82.50 for Pro, $249.17 for Scale, and $825 for Business."
+    ],
+    "urgent": false,
+    "status": "open"
+  },
+  {
+    "tool": "zapier",
+    "url": "https://zapier.com/pricing",
+    "seenAt": "2026-12-14T19:00:20.632Z",
+    "added": [
+      "* Live chat is included starting at the Professional 2,000 task tier and up.",
+      ". Zapier offers integrations for more than 10,000 apps and helps you easily move data between them to automate repetitive tasks.",
+      "0 tasks",
+      "100 tasks",
+      "2,000 tasks",
+      "2,000+ tasks",
+      "750 tasks",
+      "Authenticated access to 10,000+ apps through one interface, designed for coding agents and builders. Run pre-built actions, make raw API calls to supported apps, and chain logic across services, with Zapier handling auth, token refresh, and retries.",
+      "Connect your AI agent to 10,000+ apps and put it to work. Free through Jan. 5, 2027",
+      "What&#x27;s the difference between Zaps, triggers, actions, and tasks?",
+      "Yes! When you choose to pre-pay for a year of service, you'll receive a discount compared to monthly payments. Please view the pricing above. We also offer non-profits a 15% discount on any paid plan (excluding any pay-per-task charges). Learn more about",
+      "Zapier MCP is available to all accounts. MCP tool calls use tasks from your Zapier plan's quota. MCP tool calls are free through noon Eastern time on Jan. 5, 2027. After that, a successful tool call through Zapier MCP will use 1 task from your plan's allowance. See our"
+    ],
+    "removed": [
+      "** Live Chat is included starting at the Professional 2,000 task tier plan and up.",
+      ". Zapier offers integrations for more than 9,000 apps and helps you easily move data between them to automate repetitive tasks.",
+      "1,500 activities per month",
+      "400 activities per month",
+      "Contact us for a custom plan with more than 20 chatbots",
+      "Pick any task tier, and if you reach your limit, you&#x27;ll be switched to pay-as-you-go unless you turn it off or move up to a higher tier.",
+      "Run automated behaviors up to 1,500 times per month.",
+      "Run automated behaviors up to 400 times per month.",
+      "Start automating with AI. Zaps, Tables, and Forms included (100 tasks per month).",
+      "The higher the task tier, the lower the cost per task. No matter which plan you choose, you&#x27;ll get more value the more you use Zapier.",
+      "What&#x27;s the difference between Zap workflows, triggers, actions, and tasks?",
+      "Yes! When you choose to pre-pay for a year of service, you'll receive a discount compared to monthly payments, please view the pricing above. We also offer non-profits a 15% discount on any paid plan (excluding any pay-per-task charges). Learn more about"
+    ],
+    "urgent": false,
+    "status": "open"
   }
 ]

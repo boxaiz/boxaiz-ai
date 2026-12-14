@@ -878,8 +878,11 @@
     ],
     "verifiedAt": "2026-11-14",
     "addedAt": "2026-11-14",
-    "status": "verified",
-    "review": null,
+    "status": "needs-verification",
+    "review": {
+      "reason": "تغيّر نص صفحة الأسعار الرسمية في 2026-12-14.",
+      "since": "2026-12-14"
+    },
     "cover": "/media/tools/zapier-cover.webp?v=91389ea6",
     "arabicNote": null
   },

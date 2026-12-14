@@ -7,7 +7,7 @@
     "known": [
       "7ba8b5b1c5dc986b"
     ],
-    "at": "2026-12-07T13:10:20.576Z"
+    "at": "2026-12-14T19:00:20.632Z"
   },
   "https://cline.bot/pricing": {
     "hash": "587fda89b60b52d8",
@@ -17,7 +17,7 @@
     "known": [
       "587fda89b60b52d8"
     ],
-    "at": "2026-12-07T13:10:20.576Z"
+    "at": "2026-12-14T19:00:20.632Z"
   },
   "https://n8n.io/pricing/": {
     "hash": "11fd8bf3b2ba97cb",
@@ -49,7 +49,7 @@
     "known": [
       "11fd8bf3b2ba97cb"
     ],
-    "at": "2026-12-07T13:10:20.576Z"
+    "at": "2026-12-14T19:00:20.632Z"
   },
   "https://chatgpt.com/pricing": {
     "hash": "d50ece8ffe97f155",
@@ -114,9 +114,9 @@
     ],
     "at": "2026-11-30T13:27:59.489Z",
     "pending": [
-      "2628249531fc44ff"
+      "8da56a30a2743ce4"
     ],
-    "pendingAt": "2026-12-07T13:10:20.576Z"
+    "pendingAt": "2026-12-14T19:00:20.632Z"
   },
   "https://claude.com/pricing": {
     "hash": "674f3ead5ea9c9f3",
@@ -152,9 +152,9 @@
     ],
     "at": "2026-11-30T13:27:59.489Z",
     "pending": [
-      "84ee77668da478d0"
+      "4b5b71f9f77bc3c0"
     ],
-    "pendingAt": "2026-12-07T13:10:20.576Z"
+    "pendingAt": "2026-12-14T19:00:20.632Z"
   },
   "https://www.deepl.com/en/pro": {
     "hash": "d9492b18970aec63",
@@ -173,7 +173,7 @@
       "d9492b18970aec63",
       "8dab1c99a797848a"
     ],
-    "at": "2026-12-07T13:10:20.576Z"
+    "at": "2026-12-14T19:00:20.632Z"
   },
   "https://suno.com/pricing": {
     "hash": "0d6e2f9d34ca7841",
@@ -192,35 +192,40 @@
       "dd2ec1147f2ff6b4",
       "0d6e2f9d34ca7841"
     ],
-    "at": "2026-12-07T13:10:20.576Z"
+    "at": "2026-12-14T19:00:20.632Z"
   },
   "https://elevenlabs.io/pricing": {
-    "hash": "ad0fb1a76f76eba7",
+    "hash": "0705f8d026549e49",
     "lines": [
+      ", Free is $0 with 10,000 credits. Starter is $6 per month with 30,000 credits, Creator $22 with 121,000, Pro $99 with 600,000, Scale $299 with 1,800,000 credits, and Business $990 with 6,000,000 credits.",
+      ", v3, and Multilingual v2 also cost 1 credit, while Turbo, Flash, and v3 Conversational models cost 0.5. In the web app, a single generation can run to 10,000 characters on Eleven v4 and 5,000 on other models.",
       "1.8M credits",
       "10k credits",
       "12 Months free",
       "121k credits",
-      "30,000 credits for $1",
+      "2 months free",
       "30k credits",
       "33M Characters",
       "600k credits",
       "6M credits",
-      "Each text character you generate consumes credits, with the exact cost depending on the model used. For V2 Multilingual models, 1 text character equals 1 credit. For V2 Flash/Turbo English and V2.5 Flash/Turbo Multilingual models, discounted pricing applies for API usage, costing between 0.5 and 1 credit per character.",
-      "Monthly price and included credits per plan: Free $0 (10,000 credits); Starter $6 (30,000 credits); Creator $22 (121,000 credits, $11 for the first month); Pro $99 (600,000 credits); Scale $299 (1,800,000 credits, 3 seats); Business $990 (6,000,000 credits, 10 seats); Enterprise is custom. Credits are shared across every product — see the per-product credit costs below.",
-      "Start with 30,000 credits for only $1.",
+      "Credits are charged per generation and not per download. On the website, you’re able to get 2 free regenerations within 2 hours if the text, voice, and model stay the same. This does not apply to ElevenAPI or Enterprise workspaces.",
+      "Credits reset each billing cycle, starting the day you subscribed. On paid plans, unused credits roll over for up to two months, up to 2x your quota (balance capped at 3x). Rollover ends if you downgrade or cancel and does not apply to Free. Pay-as-you-go top-ups are separate and expire 12 months after purchase. Your balance is on the subscription page.",
+      "Dubbing is billed per source minute for each target language. In the app, automatic dubbing uses 2,000 credits per minute with a watermark or 3,000 without. Dubbing in ElevenCreative uses 5,000 or 10,000, and Dubbing v2 uses 13,500. Enterprise pricing is custom.",
+      "ElevenLabs offers annual billing with two months free. Annual prices are $60 (Starter), $220 (Creator), $990 (Pro), $2,990 (Scale), and $9,900 (Business), which is $5, $18.33, $82.50, $249.17, and $825 per month.",
+      "Image & Video is included from Starter upward and uses shared credits. Free includes images only, up to 3 per day. Cost varies by model, resolution, and length and is shown before you generate. API use needs Pro or above.",
+      "On the website, every model costs 1 credit per character. Through the",
+      "Starter to Pro include 1 Full seat plus 20 Basic seats. Scale ($299 per month, 1,800,000 credits) includes 3 seats, and Business ($990, 6,000,000 credits) includes 10. Add up the credit costs of the products you use and pick the plan that covers it. Enterprise offers custom terms and volume discounts.",
       "Then $22 per month",
       "Then $6 per month",
-      "Yes. Annual billing works out to two months free — you pay for 10 months (annual price = monthly price × 10). The equivalent monthly price on an annual plan is $5 for Starter, $18.33 for Creator, $82.50 for Pro, $249.17 for Scale, and $825 for Business."
+      "is custom. Credits are shared across all products. Free to Pro include 1 Full seat, Scale 3 seats and Business 10, and every plan adds 20 Basic seats. First-month offers (Starter $1, Creator $11) can be used once.",
+      "uses 1 credit per character.",
+      "uses about 900 per minute, and the exact cost varies by plan and is shown before you generate."
     ],
     "known": [
-      "ad0fb1a76f76eba7"
-    ],
-    "at": "2026-11-16T11:06:04.239Z",
-    "pending": [
+      "ad0fb1a76f76eba7",
       "0705f8d026549e49"
     ],
-    "pendingAt": "2026-12-07T13:10:20.576Z"
+    "at": "2026-12-14T19:00:20.632Z"
   },
   "https://www.krea.ai/pricing": {
     "hash": "c50ee5bcfd27b4ff",
@@ -237,9 +242,9 @@
     ],
     "at": "2026-11-30T13:27:59.489Z",
     "pending": [
-      "c9efac44f2f2274e"
+      "52c919abac7945bb"
     ],
-    "pendingAt": "2026-12-07T13:10:20.576Z"
+    "pendingAt": "2026-12-14T19:00:20.632Z"
   },
   "https://clipchamp.com/en/pricing/": {
     "hash": "811f2bb3c25fe8ea",
@@ -253,7 +258,7 @@
     "known": [
       "811f2bb3c25fe8ea"
     ],
-    "at": "2026-12-07T13:10:20.576Z"
+    "at": "2026-12-14T19:00:20.632Z"
   },
   "https://bolt.new/pricing": {
     "hash": "001c177f8c817a19",
@@ -269,7 +274,7 @@
       "001c177f8c817a19",
       "6e76f870e0067225"
     ],
-    "at": "2026-12-07T13:10:20.576Z"
+    "at": "2026-12-14T19:00:20.632Z"
   },
   "https://lovable.dev/pricing": {
     "hash": "ae5fe46848ec64ad",
@@ -289,53 +294,50 @@
       "a48cdfc124f9455f",
       "ae5fe46848ec64ad"
     ],
-    "at": "2026-12-07T13:10:20.576Z"
+    "at": "2026-12-14T19:00:20.632Z"
   },
   "https://zapier.com/pricing": {
-    "hash": "265c8b581bdb9ffa",
+    "hash": "f3e4d827b357ee30",
     "lines": [
-      "** Live Chat is included starting at the Professional 2,000 task tier plan and up.",
-      ". Zapier offers integrations for more than 9,000 apps and helps you easily move data between them to automate repetitive tasks.",
-      "1,500 activities per month",
+      "* Live chat is included starting at the Professional 2,000 task tier and up.",
+      ". Zapier offers integrations for more than 10,000 apps and helps you easily move data between them to automate repetitive tasks.",
+      "0 tasks",
       "1.5K tasks /mo",
       "1.5M tasks /mo",
       "1.75M tasks /mo",
+      "100 tasks",
       "100 tasks /mo",
       "100K tasks /mo",
       "10K tasks /mo",
       "1M tasks /mo",
+      "2,000 tasks",
+      "2,000+ tasks",
       "200K tasks /mo",
       "20K tasks /mo",
       "2K tasks /mo",
       "2M tasks /mo",
       "300K tasks /mo",
-      "400 activities per month",
       "400K tasks /mo",
       "500K tasks /mo",
       "50K tasks /mo",
       "5K tasks /mo",
+      "750 tasks",
       "750 tasks /mo",
       "750K tasks /mo",
-      "Contact us for a custom plan with more than 20 chatbots",
-      "Pick any task tier, and if you reach your limit, you&#x27;ll be switched to pay-as-you-go unless you turn it off or move up to a higher tier.",
-      "Run automated behaviors up to 1,500 times per month.",
-      "Run automated behaviors up to 400 times per month.",
-      "Start automating with AI. Zaps, Tables, and Forms included (100 tasks per month).",
+      "Authenticated access to 10,000+ apps through one interface, designed for coding agents and builders. Run pre-built actions, make raw API calls to supported apps, and chain logic across services, with Zapier handling auth, token refresh, and retries.",
+      "Connect your AI agent to 10,000+ apps and put it to work. Free through Jan. 5, 2027",
       "Team and Enterprise. Team includes up to 25 users, and Enterprise includes unlimited users. Both let your organization build, share and manage automations in one account. Free and Professional plans are for one user.",
-      "The higher the task tier, the lower the cost per task. No matter which plan you choose, you&#x27;ll get more value the more you use Zapier.",
-      "What&#x27;s the difference between Zap workflows, triggers, actions, and tasks?",
+      "What&#x27;s the difference between Zaps, triggers, actions, and tasks?",
       "Will I be charged a task for any of Zapier&#x27;s built-in data tools?",
-      "Yes! When you choose to pre-pay for a year of service, you'll receive a discount compared to monthly payments, please view the pricing above. We also offer non-profits a 15% discount on any paid plan (excluding any pay-per-task charges). Learn more about",
+      "Yes! When you choose to pre-pay for a year of service, you'll receive a discount compared to monthly payments. Please view the pricing above. We also offer non-profits a 15% discount on any paid plan (excluding any pay-per-task charges). Learn more about",
+      "Zapier MCP is available to all accounts. MCP tool calls use tasks from your Zapier plan's quota. MCP tool calls are free through noon Eastern time on Jan. 5, 2027. After that, a successful tool call through Zapier MCP will use 1 task from your plan's allowance. See our",
       "free 14-day trial"
     ],
     "known": [
-      "265c8b581bdb9ffa"
-    ],
-    "at": "2026-11-23T12:24:34.921Z",
-    "pending": [
+      "265c8b581bdb9ffa",
       "f3e4d827b357ee30"
     ],
-    "pendingAt": "2026-12-07T13:10:20.576Z"
+    "at": "2026-12-14T19:00:20.632Z"
   },
   "https://gemini.google/subscriptions/": {
     "hash": "076fea77f50b5e11",
@@ -364,10 +366,10 @@
     ],
     "at": "2026-11-30T13:27:59.489Z",
     "pending": [
-      "888dd9b622702d11",
-      "0191e15d377ab9dc"
+      "e7a248bd4f23531e",
+      "68c391a44b89a1f3"
     ],
-    "pendingAt": "2026-12-07T13:10:20.576Z"
+    "pendingAt": "2026-12-14T19:00:20.632Z"
   },
   "https://elevenlabs.io/languages": {
     "hash": "e0f56eae86bcf733",
@@ -391,7 +393,7 @@
       "54f6bb76a9c1b818",
       "e0f56eae86bcf733"
     ],
-    "at": "2026-12-07T13:10:20.576Z"
+    "at": "2026-12-14T19:00:20.632Z"
   },
   "https://www.packify.ai/": {
     "hash": "69d88e6118bdd9b2",
@@ -403,7 +405,7 @@
     "known": [
       "69d88e6118bdd9b2"
     ],
-    "at": "2026-12-07T13:10:20.576Z"
+    "at": "2026-12-14T19:00:20.632Z"
   },
   "https://www.packify.ai/pricing": {
     "hash": "8ad5cfdaacd86504",
@@ -417,6 +419,10 @@
     "known": [
       "8ad5cfdaacd86504"
     ],
-    "at": "2026-12-07T13:10:20.576Z"
+    "at": "2026-12-07T13:10:20.576Z",
+    "pending": [
+      "748004cd316c7219"
+    ],
+    "pendingAt": "2026-12-14T19:00:20.632Z"
   }
 }
