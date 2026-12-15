@@ -1,6 +1,6 @@
 # قائمة المراجعة — BOXAIZ AI
 
-آخر تحديث: 2026-12-14 19:03 UTC
+آخر تحديث: 2026-12-15 22:57 UTC
 
 لا يُنشر أي عنصر من هذه القائمة آلياً. للنشر: أضفه إلى `site/src/data/catalog/` بعد التحقق من مصدره الرسمي. للرفض: أضفه إلى `site/data/review/rejected.json`.
 
@@ -30,7 +30,7 @@
 
 ## مشاريع مرشحة (200) — أعلى 25
 
-- [stablyai/orca](https://github.com/stablyai/orca) ★182583 (+3310) · MIT · TypeScript — Orca lets you run a fleet of coding agents (e.g. Claude Code, Codex) with your own subscription. Available on desktop, mobile and remote runtime.
+- [stablyai/orca](https://github.com/stablyai/orca) ★185887 (+3304) · MIT · TypeScript — Orca lets you run a fleet of coding agents (e.g. Claude Code, Codex) with your own subscription. Available on desktop, mobile and remote runtime.
 - [thesysdev/openui](https://github.com/thesysdev/openui) ★23345 (+3276) · MIT · TypeScript — The Open Standard for Generative UI
 - [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) ★83168 (+3066) · MIT · Python — Learn AI Engineering! Learn it. Build it. Ship it for others.
 - [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) ★11240 (+3013) · Apache-2.0 · Python — Autonomous Hacking Agent for Red Team
@@ -40,6 +40,7 @@
 - [nexu-io/opengame](https://github.com/nexu-io/opengame) ★6206 (+2219) · Apache-2.0 · TypeScript — The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).
 - [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) ★14624 (+1763) · Apache-2.0 · Python — The open-source agent for CI/CD reliability.
 - [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) ★39984 (+1399) · MIT · Python — "Vibe-Trading: Your Personal Trading Agent"
+- [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) ★19378 (+1227) · Apache-2.0 · Python — Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。
 - [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) ★5822 (+1112) · MIT · JavaScript — 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code
 - [heardlabs/heard](https://github.com/heardlabs/heard) ★2279 (+1028) · Apache-2.0 · Python — Open-source (Apache 2.0) voice tool for Claude Code and Codex on macOS that reads your coding agent's progress aloud as spoken notifications. The voice runs locally with Kokoro, no account needed, or bring your own ElevenLabs or Speechify key. Hear a short spoken summary when your agent finishes, fails or needs approval.
 - [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) ★10376 (+970) · MIT · JavaScript — Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.
@@ -50,11 +51,10 @@
 - [flyl1u/fly-island](https://github.com/flyl1u/fly-island) ★1327 (+660) · GPL-3.0 · TypeScript — A lightweight Dynamic Island for Windows. Track AI agent sessions and quotas, handle approvals, and see WeChat, QQ and email alerts. Includes synced lyrics, a file shelf, clipboard history, quick translation and to-dos. | Windows 轻量灵动岛。查看 AI Agent 会话和额度、处理审批、接收微信、QQ 和邮件提醒。支持同步歌词、文件中转、剪贴板历史、快捷翻译和待办。
 - [lexmount/moli](https://github.com/lexmount/moli) ★25108 (+638) · Apache-2.0 · Rust — Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust
 - [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) ★31732 (+594) · Apache-2.0 · TypeScript — Open-source Grok Bot alternative with a virtual machine that bots can use
+- [future-agi/omega](https://github.com/future-agi/omega) ★871 (+548) · Apache-2.0 · TypeScript — Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)
 - [KKKKhazix/AIHOT](https://github.com/KKKKhazix/AIHOT) ★11174 (+504) · MIT · TypeScript — 一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。
 - [jazzenchen/agent-hud-open](https://github.com/jazzenchen/agent-hud-open) ★1461 (+503) · Apache-2.0 · Rust — A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.
-- [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) ★18151 (+480) · Apache-2.0 · Python — Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。
-- [iamajmeena/neonclipping](https://github.com/iamajmeena/neonclipping) ★2394 (+466) · AGPL-3.0 · Python — Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).
-- [wangzan101/Mika](https://github.com/wangzan101/Mika) ★9556 (+419) · Apache-2.0 · Kotlin — An on-device AI agent for Android that operates apps and the web to get things done for you.
+- [expo/exact](https://github.com/expo/exact) ★6227 (+469) · MIT · Rust — Write an app once. It runs natively on the web, macOS, iOS, and Linux, and an AI agent can build it, run it, see it, and test it on every one of them.
 
 ## أدوات مرشحة بحاجة للتحقق (466) — أحدث 25
 
@@ -86,6 +86,9 @@
 
 ## آخر التشغيلات
 
+- 2026-12-15 22:57 · discover-repos · نجح · {"added":125,"candidates":200}
+- 2026-12-15 22:57 · fetch-releases · نجح · {"added":8,"total":129}
+- 2026-12-15 22:56 · refresh-github · نجح · {"updated":20,"total":20}
 - 2026-12-14 19:03 · fetch-images · بأخطاء · {"saved":0,"kept":32,"toolsWithoutLogo":["gemini","lovable","zapier"]}
   - gemini: fetch failed
   - lovable: HTTP 403 https://lovable.dev/
@@ -104,6 +107,3 @@
 - 2026-12-13 17:30 · discover-repos · نجح · {"added":120,"candidates":200}
 - 2026-12-13 17:30 · fetch-releases · نجح · {"added":1,"total":126}
 - 2026-12-13 17:29 · refresh-github · نجح · {"updated":20,"total":20}
-- 2026-12-12 18:00 · discover-repos · نجح · {"added":109,"candidates":200}
-- 2026-12-12 18:00 · fetch-releases · نجح · {"added":1,"total":125}
-- 2026-12-12 18:00 · refresh-github · نجح · {"updated":20,"total":20}
