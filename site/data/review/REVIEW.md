@@ -1,6 +1,6 @@
 # قائمة المراجعة — BOXAIZ AI
 
-آخر تحديث: 2026-12-17 09:42 UTC
+آخر تحديث: 2026-12-18 09:29 UTC
 
 لا يُنشر أي عنصر من هذه القائمة آلياً. للنشر: أضفه إلى `site/src/data/catalog/` بعد التحقق من مصدره الرسمي. للرفض: أضفه إلى `site/data/review/rejected.json`.
 
@@ -31,30 +31,30 @@
 ## مشاريع مرشحة (200) — أعلى 25
 
 - [microsoft/FreeHand](https://github.com/microsoft/FreeHand) ★12495 (+9277) · MIT · Python — The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.
+- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) ★62459 (+8495) · AGPL-3.0 · Dart — dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
 - [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) ★83168 (+3066) · MIT · Python — Learn AI Engineering! Learn it. Build it. Ship it for others.
-- [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) ★67213 (+2744) · Apache-2.0 · Python — DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.
-- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) ★53964 (+2473) · AGPL-3.0 · Dart — dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
-- [stablyai/orca](https://github.com/stablyai/orca) ★190480 (+2459) · MIT · TypeScript — Orca lets you run a fleet of coding agents (e.g. Claude Code, Codex) with your own subscription. Available on desktop, mobile and remote runtime.
+- [stablyai/orca](https://github.com/stablyai/orca) ★193272 (+2792) · MIT · TypeScript — Orca lets you run a fleet of coding agents (e.g. Claude Code, Codex) with your own subscription. Available on desktop, mobile and remote runtime.
 - [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) ★5045 (+2382) · MIT · Rust — Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.
 - [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) ★77411 (+2313) · MIT · Python — LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
-- [nexu-io/opengame](https://github.com/nexu-io/opengame) ★6206 (+2219) · Apache-2.0 · TypeScript — The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).
 - [jundot/omlx](https://github.com/jundot/omlx) ★25893 (+2066) · Apache-2.0 · Python — LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
 - [wangzan101/Mika](https://github.com/wangzan101/Mika) ★11596 (+2040) · Apache-2.0 · Kotlin — An on-device AI agent for Android that operates apps and the web to get things done for you.
 - [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) ★14624 (+1763) · Apache-2.0 · Python — The open-source agent for CI/CD reliability.
 - [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) ★39984 (+1399) · MIT · Python — "Vibe-Trading: Your Personal Trading Agent"
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) ★324096 (+1263) · MIT · JavaScript — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 - [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) ★18458 (+1138) · Apache-2.0 · Python — Autonomous Hacking Agent for Red Team
 - [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) ★5822 (+1112) · MIT · JavaScript — 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code
 - [heardlabs/heard](https://github.com/heardlabs/heard) ★2279 (+1028) · Apache-2.0 · Python — Open-source (Apache 2.0) voice tool for Claude Code and Codex on macOS that reads your coding agent's progress aloud as spoken notifications. The voice runs locally with Kokoro, no account needed, or bring your own ElevenLabs or Speechify key. Hear a short spoken summary when your agent finishes, fails or needs approval.
+- [nexu-io/opengame](https://github.com/nexu-io/opengame) ★7178 (+972) · Apache-2.0 · TypeScript — The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).
 - [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) ★10376 (+970) · MIT · JavaScript — Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.
-- [thesysdev/openui](https://github.com/thesysdev/openui) ★24258 (+913) · MIT · TypeScript — The Open Standard for Generative UI
+- [KettuAI/Kettu](https://github.com/KettuAI/Kettu) ★1451 (+951) · AGPL-3.0 · TypeScript — Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.
+- [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) ★68094 (+881) · Apache-2.0 · Python — DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.
 - [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm) ★3611 (+840) · MIT · Python — Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.
 - [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) ★32557 (+825) · Apache-2.0 · TypeScript — Open-source Grok Bot alternative with a virtual machine that bots can use
-- [garrytan/gstack](https://github.com/garrytan/gstack) ★144506 (+778) · MIT · TypeScript — Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
 - [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) ★82292 (+724) · MIT · Jupyter Notebook — 18 Lessons to Get Started Building AI Agents
 - [infinitary-labs/infinitary-apps](https://github.com/infinitary-labs/infinitary-apps) ★1533 (+666) · MIT · TypeScript — Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.
 - [flyl1u/fly-island](https://github.com/flyl1u/fly-island) ★1327 (+660) · GPL-3.0 · TypeScript — A lightweight Dynamic Island for Windows. Track AI agent sessions and quotas, handle approvals, and see WeChat, QQ and email alerts. Includes synced lyrics, a file shelf, clipboard history, quick translation and to-dos. | Windows 轻量灵动岛。查看 AI Agent 会话和额度、处理审批、接收微信、QQ 和邮件提醒。支持同步歌词、文件中转、剪贴板历史、快捷翻译和待办。
-- [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) ★2932 (+550) · MIT · HTML — Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.
+- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) ★109829 (+562) · Apache-2.0 · TypeScript — Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
+- [SYSTRAN/faster-whisper](https://github.com/SYSTRAN/faster-whisper) ★27596 (+514) · MIT · Python — Faster Whisper transcription with CTranslate2
+- [KKKKhazix/AIHOT](https://github.com/KKKKhazix/AIHOT) ★11174 (+504) · MIT · TypeScript — 一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。
 
 ## أدوات مرشحة بحاجة للتحقق (466) — أحدث 25
 
@@ -86,6 +86,9 @@
 
 ## آخر التشغيلات
 
+- 2026-12-18 09:29 · discover-repos · نجح · {"added":123,"candidates":200}
+- 2026-12-18 09:28 · fetch-releases · نجح · {"added":7,"total":131}
+- 2026-12-18 09:28 · refresh-github · نجح · {"updated":20,"total":20}
 - 2026-12-17 09:42 · discover-repos · نجح · {"added":120,"candidates":200}
 - 2026-12-17 09:41 · fetch-releases · نجح · {"added":7,"total":130}
 - 2026-12-17 09:41 · refresh-github · نجح · {"updated":20,"total":20}
@@ -95,15 +98,3 @@
 - 2026-12-15 22:57 · discover-repos · نجح · {"added":125,"candidates":200}
 - 2026-12-15 22:57 · fetch-releases · نجح · {"added":8,"total":129}
 - 2026-12-15 22:56 · refresh-github · نجح · {"updated":20,"total":20}
-- 2026-12-14 19:03 · fetch-images · بأخطاء · {"saved":0,"kept":32,"toolsWithoutLogo":["gemini","lovable","zapier"]}
-  - gemini: fetch failed
-  - lovable: HTTP 403 https://lovable.dev/
-  - zapier logo: could not decode icon https://zapier.com/favicon.ico
-  - packify cover: not an allowed image type (application/octet-stream) https://cdn.packify.ai/seo/6d7ddae3-e737-4956-8af6-2e6409f9cbaa.webp
-- 2026-12-14 19:03 · discover-tools · نجح · {"added":0,"candidates":466}
-- 2026-12-14 19:03 · watch-pricing · نجح · {"checked":17,"pending":5,"changed":2,"blocked":1,"noFigures":12}
-  - chatgpt: possible pricing change on https://chatgpt.com/pricing, will confirm next run
-  - claude: possible pricing change on https://claude.com/pricing, will confirm next run
-  - gemini: possible pricing change on https://gemini.google/subscriptions/, will confirm next run
-  - deepl: HTTP 403 https://support.deepl.com/hc/en-us/articles/360019925219-DeepL-Translator-languages (blocked, check manually)
-  - krea: possible pricing change on https://www.krea.ai/pricing, will confirm next run
