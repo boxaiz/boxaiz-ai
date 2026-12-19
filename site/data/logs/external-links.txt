@@ -37,6 +37,7 @@ https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v5.6
 https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v6.0.0
 https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v6.0.1
 https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v6.0.2
+https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v6.0.3
 https://github.com/Comfy-Org/ComfyUI
 https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.42.0
 https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.42.1
@@ -88,7 +89,6 @@ https://github.com/facebookresearch/audiocraft
 https://github.com/features/copilot
 https://github.com/features/copilot/plans
 https://github.com/ggml-org/llama.cpp
-https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0
 https://github.com/ggml-org/whisper.cpp
 https://github.com/ggml-org/whisper.cpp/releases/tag/v1.9.4
 https://github.com/ggml-org/whisper.cpp/releases/tag/v1.9.5
@@ -127,6 +127,7 @@ https://github.com/open-webui/open-webui/releases/tag/v0.13.5
 https://github.com/open-webui/open-webui/releases/tag/v0.14.0
 https://github.com/open-webui/open-webui/releases/tag/v0.14.1
 https://github.com/open-webui/open-webui/releases/tag/v0.14.2
+https://github.com/open-webui/open-webui/releases/tag/v0.14.3
 https://github.com/openai/whisper
 https://github.com/openai/whisper/blob/main/whisper/tokenizer.py
 https://github.com/openai/whisper/releases/tag/v20231106
