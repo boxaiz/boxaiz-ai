@@ -4658,5 +4658,15 @@
     "firstSeen": "2026-11-23",
     "status": "needs-verification",
     "pricing": "unknown"
+  },
+  {
+    "name": "Orca",
+    "url": "https://orca.dev/",
+    "domain": "orca.dev",
+    "description": "Open-source desktop and mobile environment for running multiple AI coding agents in parallel, each in its own isolated git worktree. #opensource",
+    "foundIn": "steven2358/awesome-generative-ai/main",
+    "firstSeen": "2026-12-21",
+    "status": "needs-verification",
+    "pricing": "unknown"
   }
 ]

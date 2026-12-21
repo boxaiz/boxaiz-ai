@@ -406,8 +406,11 @@
     ],
     "verifiedAt": "2026-11-14",
     "addedAt": "2026-11-14",
-    "status": "verified",
-    "review": null,
+    "status": "needs-verification",
+    "review": {
+      "reason": "تغيّر نص صفحة الأسعار الرسمية في 2026-12-21.",
+      "since": "2026-12-21"
+    },
     "imageSite": "https://claude.com/",
     "cover": "/media/tools/claude-cover.webp?v=e814976b",
     "arabicNote": "أداء Claude بالعربية يقارب الإنجليزية (96.6% إلى 99.6% حسب النموذج) في اختبارات Anthropic."
@@ -931,7 +934,10 @@
     ],
     "verifiedAt": "2026-12-06",
     "addedAt": "2026-12-06",
-    "status": "verified",
-    "review": null
+    "status": "needs-verification",
+    "review": {
+      "reason": "تغيّر نص صفحة الأسعار الرسمية في 2026-12-21.",
+      "since": "2026-12-21"
+    }
   }
 ]

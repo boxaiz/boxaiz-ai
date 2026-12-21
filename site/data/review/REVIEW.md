@@ -1,16 +1,18 @@
 # قائمة المراجعة — BOXAIZ AI
 
-آخر تحديث: 2026-12-20 09:16 UTC
+آخر تحديث: 2026-12-21 10:29 UTC
 
 لا يُنشر أي عنصر من هذه القائمة آلياً. للنشر: أضفه إلى `site/src/data/catalog/` بعد التحقق من مصدره الرسمي. للرفض: أضفه إلى `site/data/review/rejected.json`.
 
-## أدوات بحاجة لإعادة التحقق (3)
+## أدوات بحاجة لإعادة التحقق (5)
 
+- **Claude** — تغيّر نص صفحة الأسعار الرسمية في 2026-12-21.
 - **ElevenLabs** — تغيّر نص صفحة الأسعار الرسمية في 2026-12-07.
 - **Lovable** — تغيّر نص صفحة الأسعار الرسمية في 2026-12-07.
 - **Zapier** — تغيّر نص صفحة الأسعار الرسمية في 2026-12-14.
+- **Packify** — تغيّر نص صفحة الأسعار الرسمية في 2026-12-21.
 
-## تغيّرات في صفحات الأسعار (4)
+## تغيّرات في صفحات الأسعار (6)
 
 - **elevenlabs** https://elevenlabs.io/languages (2026-12-07)
   - أُضيف: ElevenLabs Text to Speech is free to start. The free plan includes 10,000 credits per month (around 10 minutes of audio), access to premade voices, and the API. | The ElevenLabs free plan includes 10,000 credits per month, which is enough to generate roughly 10 minutes of audio. You also get access to: | The free plan gives you 10,000 credits per month, enough for daily practice sessions, and ElevenReader lets you import articles and books to listen to on the go.
@@ -24,6 +26,12 @@
 - **zapier** https://zapier.com/pricing (2026-12-14)
   - أُضيف: * Live chat is included starting at the Professional 2,000 task tier and up. | . Zapier offers integrations for more than 10,000 apps and helps you easily move data between them to automate repetitive tasks. | 0 tasks
   - حُذف: ** Live Chat is included starting at the Professional 2,000 task tier plan and up. | . Zapier offers integrations for more than 9,000 apps and helps you easily move data between them to automate repetitive tasks. | 1,500 activities per month
+- **claude** https://claude.com/pricing (2026-12-21)
+  - أُضيف: Claude Duet is included with Pro, Max, Ultra and Team plans. It shares your plan&#x27;s usage limits with the rest of Claude. Enterprises can request the private beta through our sales team. | US$20/seat/month + tax, billed annually, 20 seat minimum. Usage cost scales with model and task. | is built for large businesses operating at scale. Pricing is $20 per seat per month + tax, plus usage billed at API rates, so cost scales with the models and tasks your team runs. Enterprise is billed annually and includes everything in Team plus advanced security and admin controls, including SCIM, audit logs, custom data retention, and role-based access. You can get started self-serve or
+  - حُذف: US$20/seat/month, billed annually, 20 seat minimum. Usage cost scales with model and task. | is built for large businesses operating at scale. Pricing is $20 per seat per month plus usage billed at API rates, so cost scales with the models and tasks your team runs. Enterprise is billed annually and includes everything in Team plus advanced security and admin controls, including SCIM, audit logs, custom data retention, and role-based access. You can get started self-serve or
+- **packify** https://www.packify.ai/pricing (2026-12-21)
+  - أُضيف: —
+  - حُذف: New and existing subscribers get 50% off the first billing period of each subscription purchase or paid plan change during the sale. Upgrades, downgrades, and switches between monthly and yearly billing all qualify. You can use the offer more than once. Payment must be completed during the sale. Automatic renewals are excluded.
 
 ## تغيّرات في المشاريع المنشورة (0)
 
@@ -32,16 +40,17 @@
 
 - [microsoft/FreeHand](https://github.com/microsoft/FreeHand) ★12495 (+9277) · MIT · Python — The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.
 - [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) ★66268 (+3809) · AGPL-3.0 · Dart — dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
+- [stablyai/orca](https://github.com/stablyai/orca) ★200794 (+3238) · MIT · TypeScript — Orca lets you run a fleet of coding agents (e.g. Claude Code, Codex) with your own subscription. Available on desktop, mobile and remote runtime.
 - [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) ★83168 (+3066) · MIT · Python — Learn AI Engineering! Learn it. Build it. Ship it for others.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) ★53115 (+2645) · MIT · Python — 3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) ★5045 (+2382) · MIT · Rust — Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.
-- [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) ★41591 (+2336) · MIT · Rust — Hundreds of models & providers. One command to find what runs on your hardware.
 - [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) ★77411 (+2313) · MIT · Python — LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
-- [stablyai/orca](https://github.com/stablyai/orca) ★197556 (+2262) · MIT · TypeScript — Orca lets you run a fleet of coding agents (e.g. Claude Code, Codex) with your own subscription. Available on desktop, mobile and remote runtime.
-- [jundot/omlx](https://github.com/jundot/omlx) ★25893 (+2066) · Apache-2.0 · Python — LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
 - [wangzan101/Mika](https://github.com/wangzan101/Mika) ★11596 (+2040) · Apache-2.0 · Kotlin — An on-device AI agent for Android that operates apps and the web to get things done for you.
 - [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) ★14624 (+1763) · Apache-2.0 · Python — The open-source agent for CI/CD reliability.
+- [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) ★131864 (+1721) · MIT · JavaScript — Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
+- [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) ★132258 (+1594) · AGPL-3.0 · Python — VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
 - [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) ★39984 (+1399) · MIT · Python — "Vibe-Trading: Your Personal Trading Agent"
-- [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) ★28019 (+1183) · Apache-2.0 · TypeScript — AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.
+- [upstash/context7](https://github.com/upstash/context7) ★66765 (+1231) · MIT · TypeScript — Context7 Platform -- Up-to-date docs for AI agents
 - [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) ★18458 (+1138) · Apache-2.0 · Python — Autonomous Hacking Agent for Red Team
 - [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) ★5822 (+1112) · MIT · JavaScript — 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code
 - [heardlabs/heard](https://github.com/heardlabs/heard) ★2279 (+1028) · Apache-2.0 · Python — Open-source (Apache 2.0) voice tool for Claude Code and Codex on macOS that reads your coding agent's progress aloud as spoken notifications. The voice runs locally with Kokoro, no account needed, or bring your own ElevenLabs or Speechify key. Hear a short spoken summary when your agent finishes, fails or needs approval.
@@ -53,11 +62,11 @@
 - [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) ★82292 (+724) · MIT · Jupyter Notebook — 18 Lessons to Get Started Building AI Agents
 - [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) ★62072 (+718) · MIT · Python — Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.
 - [flyl1u/fly-island](https://github.com/flyl1u/fly-island) ★1327 (+660) · GPL-3.0 · TypeScript — A lightweight Dynamic Island for Windows. Track AI agent sessions and quotas, handle approvals, and see WeChat, QQ and email alerts. Includes synced lyrics, a file shelf, clipboard history, quick translation and to-dos. | Windows 轻量灵动岛。查看 AI Agent 会话和额度、处理审批、接收微信、QQ 和邮件提醒。支持同步歌词、文件中转、剪贴板历史、快捷翻译和待办。
-- [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) ★130664 (+656) · AGPL-3.0 · Python — VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
-- [doorlessai/stickman-video-director](https://github.com/doorlessai/stickman-video-director) ★12777 (+544) · MIT · Python — AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).
+- [langbot-app/LangBot](https://github.com/langbot-app/LangBot) ★26478 (+551) · Apache-2.0 · Python — AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
 
-## أدوات مرشحة بحاجة للتحقق (466) — أحدث 25
+## أدوات مرشحة بحاجة للتحقق (467) — أحدث 25
 
+- [Orca](https://orca.dev/) — Open-source desktop and mobile environment for running multiple AI coding agents in parallel, each in its own isolated git worktree. #opensource (من steven2358/awesome-generative-ai/main)
 - [Handy](https://handy.computer/) — A desktop application for offline speech transcription into text fields on Windows, macOS, and Linux. #opensource (من steven2358/awesome-generative-ai/main)
 - [VoiceStudio](https://voicestudio.sh/) — A local AI voice studio for speech generation, voice cloning, voice design, dubbing, and transcription. #opensource (من steven2358/awesome-generative-ai/main)
 - [AI for Productivity](https://productivity.directory/category/ai) — Curated List of AI Apps for productivity (من mahseema/awesome-ai-tools/main)
@@ -82,19 +91,27 @@
 - [Exam Samurai](https://www.examsamur.ai/) — AI Exam Generator (من mahseema/awesome-ai-tools/main)
 - [Socialsonic](https://socialsonic.com) — AI LinkedIn Coach: Personalized content, trends & scheduling. (من mahseema/awesome-ai-tools/main)
 - [Interview Solver](https://interviewsolver.com) — Ace your live coding interviews with our AI Copilot (من mahseema/awesome-ai-tools/main)
-- [Persuva](https://persuva.ai) — Persuva is the AI-driven platform to create persuasive, high-converting ad copy at scale. (من mahseema/awesome-ai-tools/main)
 
 ## آخر التشغيلات
 
+- 2026-12-21 10:29 · fetch-images · بأخطاء · {"saved":0,"kept":32,"toolsWithoutLogo":["gemini","lovable","zapier"]}
+  - gemini: fetch failed
+  - lovable: HTTP 403 https://lovable.dev/
+  - zapier logo: could not decode icon https://zapier.com/favicon.ico
+  - packify cover: not an allowed image type (application/octet-stream) https://cdn.packify.ai/seo/6d7ddae3-e737-4956-8af6-2e6409f9cbaa.webp
+- 2026-12-21 10:29 · discover-tools · نجح · {"added":1,"candidates":467}
+- 2026-12-21 10:29 · watch-pricing · نجح · {"checked":19,"pending":6,"changed":2,"blocked":1,"noFigures":10}
+  - cline: possible pricing change on https://cline.bot/pricing, will confirm next run
+  - chatgpt: possible pricing change on https://chatgpt.com/pricing, will confirm next run
+  - gemini: possible pricing change on https://gemini.google/subscriptions/, will confirm next run
+  - deepl: HTTP 403 https://support.deepl.com/hc/en-us/articles/360019925219-DeepL-Translator-languages (blocked, check manually)
+  - elevenlabs: possible pricing change on https://elevenlabs.io/pricing, will confirm next run
+- 2026-12-21 10:26 · discover-repos · نجح · {"added":128,"candidates":200}
+- 2026-12-21 10:26 · fetch-releases · نجح · {"added":5,"total":133}
+- 2026-12-21 10:25 · refresh-github · نجح · {"updated":20,"total":20}
 - 2026-12-20 09:16 · discover-repos · نجح · {"added":127,"candidates":200}
 - 2026-12-20 09:15 · fetch-releases · نجح · {"added":6,"total":133}
 - 2026-12-20 09:15 · refresh-github · نجح · {"updated":20,"total":20}
 - 2026-12-19 09:05 · discover-repos · نجح · {"added":127,"candidates":200}
 - 2026-12-19 09:04 · fetch-releases · نجح · {"added":7,"total":133}
 - 2026-12-19 09:04 · refresh-github · نجح · {"updated":20,"total":20}
-- 2026-12-18 09:29 · discover-repos · نجح · {"added":123,"candidates":200}
-- 2026-12-18 09:28 · fetch-releases · نجح · {"added":7,"total":131}
-- 2026-12-18 09:28 · refresh-github · نجح · {"updated":20,"total":20}
-- 2026-12-17 09:42 · discover-repos · نجح · {"added":120,"candidates":200}
-- 2026-12-17 09:41 · fetch-releases · نجح · {"added":7,"total":130}
-- 2026-12-17 09:41 · refresh-github · نجح · {"updated":20,"total":20}

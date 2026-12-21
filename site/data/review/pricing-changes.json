@@ -156,5 +156,32 @@
     ],
     "urgent": false,
     "status": "open"
+  },
+  {
+    "tool": "claude",
+    "url": "https://claude.com/pricing",
+    "seenAt": "2026-12-21T10:26:30.802Z",
+    "added": [
+      "Claude Duet is included with Pro, Max, Ultra and Team plans. It shares your plan&#x27;s usage limits with the rest of Claude. Enterprises can request the private beta through our sales team.",
+      "US$20/seat/month + tax, billed annually, 20 seat minimum. Usage cost scales with model and task.",
+      "is built for large businesses operating at scale. Pricing is $20 per seat per month + tax, plus usage billed at API rates, so cost scales with the models and tasks your team runs. Enterprise is billed annually and includes everything in Team plus advanced security and admin controls, including SCIM, audit logs, custom data retention, and role-based access. You can get started self-serve or"
+    ],
+    "removed": [
+      "US$20/seat/month, billed annually, 20 seat minimum. Usage cost scales with model and task.",
+      "is built for large businesses operating at scale. Pricing is $20 per seat per month plus usage billed at API rates, so cost scales with the models and tasks your team runs. Enterprise is billed annually and includes everything in Team plus advanced security and admin controls, including SCIM, audit logs, custom data retention, and role-based access. You can get started self-serve or"
+    ],
+    "urgent": false,
+    "status": "open"
+  },
+  {
+    "tool": "packify",
+    "url": "https://www.packify.ai/pricing",
+    "seenAt": "2026-12-21T10:26:30.802Z",
+    "added": [],
+    "removed": [
+      "New and existing subscribers get 50% off the first billing period of each subscription purchase or paid plan change during the sale. Upgrades, downgrades, and switches between monthly and yearly billing all qualify. You can use the offer more than once. Payment must be completed during the sale. Automatic renewals are excluded."
+    ],
+    "urgent": false,
+    "status": "open"
   }
 ]
