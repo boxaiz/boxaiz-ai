@@ -1,5 +1,85 @@
 [
   {
+    "id": "horizon@v2.0.0",
+    "repoId": "horizon",
+    "fullName": "Thysrael/Horizon",
+    "tag": "v2.0.0",
+    "name": "Horizon v2.0.0 — Custom Processing Profiles",
+    "url": "https://github.com/Thysrael/Horizon/releases/tag/v2.0.0",
+    "publishedAt": "2026-12-24T07:45:41Z",
+    "prerelease": false
+  },
+  {
+    "id": "llama-cpp@b13683",
+    "repoId": "llama-cpp",
+    "fullName": "ggml-org/llama.cpp",
+    "tag": "b13683",
+    "name": "b13683",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13683",
+    "publishedAt": "2026-12-24T05:27:49Z",
+    "prerelease": true
+  },
+  {
+    "id": "llama-cpp@b13682",
+    "repoId": "llama-cpp",
+    "fullName": "ggml-org/llama.cpp",
+    "tag": "b13682",
+    "name": "b13682",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13682",
+    "publishedAt": "2026-12-24T05:12:11Z",
+    "prerelease": true
+  },
+  {
+    "id": "ollama@v0.40.26-rc1",
+    "repoId": "ollama",
+    "fullName": "ollama/ollama",
+    "tag": "v0.40.26-rc1",
+    "name": "v0.40.26",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1",
+    "publishedAt": "2026-12-24T04:43:37Z",
+    "prerelease": true
+  },
+  {
+    "id": "llama-cpp@b13681",
+    "repoId": "llama-cpp",
+    "fullName": "ggml-org/llama.cpp",
+    "tag": "b13681",
+    "name": "b13681",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13681",
+    "publishedAt": "2026-12-24T02:35:47Z",
+    "prerelease": true
+  },
+  {
+    "id": "llama-cpp@b13680",
+    "repoId": "llama-cpp",
+    "fullName": "ggml-org/llama.cpp",
+    "tag": "b13680",
+    "name": "b13680",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13680",
+    "publishedAt": "2026-12-24T02:15:04Z",
+    "prerelease": true
+  },
+  {
+    "id": "llama-cpp@b13679",
+    "repoId": "llama-cpp",
+    "fullName": "ggml-org/llama.cpp",
+    "tag": "b13679",
+    "name": "b13679",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13679",
+    "publishedAt": "2026-12-24T01:57:36Z",
+    "prerelease": true
+  },
+  {
+    "id": "comfyui@v0.50.0",
+    "repoId": "comfyui",
+    "fullName": "Comfy-Org/ComfyUI",
+    "tag": "v0.50.0",
+    "name": "v0.50.0",
+    "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0",
+    "publishedAt": "2026-12-23T23:44:35Z",
+    "prerelease": false
+  },
+  {
     "id": "llama-cpp@b13649",
     "repoId": "llama-cpp",
     "fullName": "ggml-org/llama.cpp",
@@ -97,56 +177,6 @@
     "name": "b13594",
     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13594",
     "publishedAt": "2026-12-22T02:25:24Z",
-    "prerelease": true
-  },
-  {
-    "id": "llama-cpp@b13565",
-    "repoId": "llama-cpp",
-    "fullName": "ggml-org/llama.cpp",
-    "tag": "b13565",
-    "name": "b13565",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13565",
-    "publishedAt": "2026-12-21T09:43:39Z",
-    "prerelease": true
-  },
-  {
-    "id": "llama-cpp@b13563",
-    "repoId": "llama-cpp",
-    "fullName": "ggml-org/llama.cpp",
-    "tag": "b13563",
-    "name": "b13563",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13563",
-    "publishedAt": "2026-12-21T08:15:59Z",
-    "prerelease": true
-  },
-  {
-    "id": "llama-cpp@b13562",
-    "repoId": "llama-cpp",
-    "fullName": "ggml-org/llama.cpp",
-    "tag": "b13562",
-    "name": "b13562",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13562",
-    "publishedAt": "2026-12-21T06:56:56Z",
-    "prerelease": true
-  },
-  {
-    "id": "llama-cpp@b13561",
-    "repoId": "llama-cpp",
-    "fullName": "ggml-org/llama.cpp",
-    "tag": "b13561",
-    "name": "b13561",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13561",
-    "publishedAt": "2026-12-21T06:40:53Z",
-    "prerelease": true
-  },
-  {
-    "id": "llama-cpp@b13560",
-    "repoId": "llama-cpp",
-    "fullName": "ggml-org/llama.cpp",
-    "tag": "b13560",
-    "name": "b13560",
-    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13560",
-    "publishedAt": "2026-12-21T06:18:50Z",
     "prerelease": true
   },
   {
@@ -517,16 +547,6 @@
     "name": "v0.13.5",
     "url": "https://github.com/open-webui/open-webui/releases/tag/v0.13.5",
     "publishedAt": "2026-11-25T09:37:55Z",
-    "prerelease": false
-  },
-  {
-    "id": "ollama@v0.40.18",
-    "repoId": "ollama",
-    "fullName": "ollama/ollama",
-    "tag": "v0.40.18",
-    "name": "v0.40.18",
-    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.18",
-    "publishedAt": "2026-11-24T04:18:13Z",
     "prerelease": false
   },
   {
