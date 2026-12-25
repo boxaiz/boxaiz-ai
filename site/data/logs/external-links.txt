@@ -110,13 +110,13 @@ https://github.com/microsoft/markitdown/releases/tag/v0.1.8
 https://github.com/microsoft/markitdown/releases/tag/v0.1.9
 https://github.com/n8n-io/n8n/blob/master/LICENSE.md
 https://github.com/ollama/ollama
-https://github.com/ollama/ollama/releases/tag/v0.40.19
 https://github.com/ollama/ollama/releases/tag/v0.40.20
 https://github.com/ollama/ollama/releases/tag/v0.40.21
 https://github.com/ollama/ollama/releases/tag/v0.40.22
 https://github.com/ollama/ollama/releases/tag/v0.40.23
 https://github.com/ollama/ollama/releases/tag/v0.40.24
 https://github.com/ollama/ollama/releases/tag/v0.40.25
+https://github.com/ollama/ollama/releases/tag/v0.40.26
 https://github.com/open-webui/open-webui
 https://github.com/open-webui/open-webui/blob/main/LICENSE
 https://github.com/open-webui/open-webui/releases/tag/v0.12.5
