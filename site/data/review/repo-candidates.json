@@ -15,18 +15,18 @@
     "status": "needs-review"
   },
   {
-    "fullName": "BitterSecurity/Decepticon",
-    "url": "https://github.com/BitterSecurity/Decepticon",
-    "description": "Autonomous Hacking Agent for Red Team",
-    "topic": "llm",
-    "license": "Apache-2.0",
+    "fullName": "kajisho5/ffmpeg-skill",
+    "url": "https://github.com/kajisho5/ffmpeg-skill",
+    "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+    "topic": "ai-agents",
+    "license": "MIT",
     "language": "Python",
-    "stars": 23731,
-    "createdAt": "2025-06-06T12:55:02Z",
-    "pushedAt": "2026-12-07T13:03:32Z",
-    "gainedSinceLastRun": 5273,
-    "firstSeen": "2026-12-07",
-    "lastSeen": "2026-12-25",
+    "stars": 18767,
+    "createdAt": "2026-09-03T14:33:38Z",
+    "pushedAt": "2026-11-14T13:54:30Z",
+    "gainedSinceLastRun": 6656,
+    "firstSeen": "2026-11-14",
+    "lastSeen": "2026-12-26",
     "status": "needs-review"
   },
   {
@@ -57,36 +57,6 @@
     "gainedSinceLastRun": 3066,
     "firstSeen": "2026-11-25",
     "lastSeen": "2026-12-13",
-    "status": "needs-review"
-  },
-  {
-    "fullName": "stablyai/orca",
-    "url": "https://github.com/stablyai/orca",
-    "description": "Orca lets you run a fleet of coding agents (e.g. Claude Code, Codex) with your own subscription. Available on desktop, mobile and remote runtime.",
-    "topic": "ai-agents",
-    "license": "MIT",
-    "language": "TypeScript",
-    "stars": 212412,
-    "createdAt": "2026-03-17T03:28:57Z",
-    "pushedAt": "2026-11-14T13:07:25Z",
-    "gainedSinceLastRun": 2931,
-    "firstSeen": "2026-11-14",
-    "lastSeen": "2026-12-25",
-    "status": "needs-review"
-  },
-  {
-    "fullName": "doorlessai/explainer-video",
-    "url": "https://github.com/doorlessai/explainer-video",
-    "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
-    "topic": "video-generation",
-    "license": "MIT",
-    "language": "HTML",
-    "stars": 6289,
-    "createdAt": "2026-12-06T11:32:02Z",
-    "pushedAt": "2026-12-17T09:20:45Z",
-    "gainedSinceLastRun": 2908,
-    "firstSeen": "2026-12-17",
-    "lastSeen": "2026-12-25",
     "status": "needs-review"
   },
   {
@@ -150,18 +120,18 @@
     "status": "needs-review"
   },
   {
-    "fullName": "future-agi/omega",
-    "url": "https://github.com/future-agi/omega",
-    "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+    "fullName": "Leonxlnx/taste-skill",
+    "url": "https://github.com/Leonxlnx/taste-skill",
+    "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
     "topic": "ai-agents",
-    "license": "Apache-2.0",
-    "language": "TypeScript",
-    "stars": 5095,
-    "createdAt": "2026-12-10T07:24:56Z",
-    "pushedAt": "2026-12-15T22:55:37Z",
-    "gainedSinceLastRun": 1865,
+    "license": "MIT",
+    "language": "JavaScript",
+    "stars": 133704,
+    "createdAt": "2026-02-19T21:44:05Z",
+    "pushedAt": "2026-12-15T22:39:39Z",
+    "gainedSinceLastRun": 1840,
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-25",
+    "lastSeen": "2026-12-26",
     "status": "needs-review"
   },
   {
@@ -180,6 +150,21 @@
     "status": "needs-review"
   },
   {
+    "fullName": "stablyai/orca",
+    "url": "https://github.com/stablyai/orca",
+    "description": "Orca lets you run a fleet of coding agents (e.g. Claude Code, Codex) with your own subscription. Available on desktop, mobile and remote runtime.",
+    "topic": "ai-agents",
+    "license": "MIT",
+    "language": "TypeScript",
+    "stars": 214201,
+    "createdAt": "2026-03-17T03:28:57Z",
+    "pushedAt": "2026-11-14T13:07:25Z",
+    "gainedSinceLastRun": 1789,
+    "firstSeen": "2026-11-14",
+    "lastSeen": "2026-12-26",
+    "status": "needs-review"
+  },
+  {
     "fullName": "Tracer-Cloud/opensre",
     "url": "https://github.com/Tracer-Cloud/opensre",
     "description": "The open-source agent for CI/CD reliability.",
@@ -192,21 +177,6 @@
     "gainedSinceLastRun": 1763,
     "firstSeen": "2026-11-23",
     "lastSeen": "2026-11-23",
-    "status": "needs-review"
-  },
-  {
-    "fullName": "Leonxlnx/taste-skill",
-    "url": "https://github.com/Leonxlnx/taste-skill",
-    "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-    "topic": "ai-agents",
-    "license": "MIT",
-    "language": "JavaScript",
-    "stars": 131864,
-    "createdAt": "2026-02-19T21:44:05Z",
-    "pushedAt": "2026-12-15T22:39:39Z",
-    "gainedSinceLastRun": 1721,
-    "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-21",
     "status": "needs-review"
   },
   {
@@ -255,6 +225,21 @@
     "status": "needs-review"
   },
   {
+    "fullName": "doorlessai/stickman-video-director",
+    "url": "https://github.com/doorlessai/stickman-video-director",
+    "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
+    "topic": "video-generation",
+    "license": "MIT",
+    "language": "Python",
+    "stars": 14155,
+    "createdAt": "2026-08-03T07:44:33Z",
+    "pushedAt": "2026-12-20T08:56:18Z",
+    "gainedSinceLastRun": 1212,
+    "firstSeen": "2026-12-20",
+    "lastSeen": "2026-12-26",
+    "status": "needs-review"
+  },
+  {
     "fullName": "DeadInternetStudios/100x-engineer-skill",
     "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
     "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
@@ -267,21 +252,6 @@
     "gainedSinceLastRun": 1112,
     "firstSeen": "2026-12-09",
     "lastSeen": "2026-12-09",
-    "status": "needs-review"
-  },
-  {
-    "fullName": "future-agi/future-agi",
-    "url": "https://github.com/future-agi/future-agi",
-    "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
-    "topic": "ai-agents",
-    "license": "Apache-2.0",
-    "language": "Python",
-    "stars": 5166,
-    "createdAt": "2026-04-23T14:11:31Z",
-    "pushedAt": "2026-12-12T18:00:43Z",
-    "gainedSinceLastRun": 1058,
-    "firstSeen": "2026-12-12",
-    "lastSeen": "2026-12-25",
     "status": "needs-review"
   },
   {
@@ -315,6 +285,21 @@
     "status": "needs-review"
   },
   {
+    "fullName": "future-agi/omega",
+    "url": "https://github.com/future-agi/omega",
+    "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+    "topic": "ai-agents",
+    "license": "Apache-2.0",
+    "language": "TypeScript",
+    "stars": 6084,
+    "createdAt": "2026-12-10T07:24:56Z",
+    "pushedAt": "2026-12-15T22:55:37Z",
+    "gainedSinceLastRun": 989,
+    "firstSeen": "2026-12-15",
+    "lastSeen": "2026-12-26",
+    "status": "needs-review"
+  },
+  {
     "fullName": "miqdadbadjuber/anti-slop",
     "url": "https://github.com/miqdadbadjuber/anti-slop",
     "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
@@ -330,6 +315,21 @@
     "status": "needs-review"
   },
   {
+    "fullName": "future-agi/future-agi",
+    "url": "https://github.com/future-agi/future-agi",
+    "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+    "topic": "ai-agents",
+    "license": "Apache-2.0",
+    "language": "Python",
+    "stars": 6072,
+    "createdAt": "2026-04-23T14:11:31Z",
+    "pushedAt": "2026-12-12T18:00:43Z",
+    "gainedSinceLastRun": 906,
+    "firstSeen": "2026-12-12",
+    "lastSeen": "2026-12-26",
+    "status": "needs-review"
+  },
+  {
     "fullName": "opensetlabs/openset-llm",
     "url": "https://github.com/opensetlabs/openset-llm",
     "description": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
@@ -342,21 +342,6 @@
     "gainedSinceLastRun": 840,
     "firstSeen": "2026-12-09",
     "lastSeen": "2026-12-09",
-    "status": "needs-review"
-  },
-  {
-    "fullName": "scenario-labs/skills",
-    "url": "https://github.com/scenario-labs/skills",
-    "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
-    "topic": "video-generation",
-    "license": "MIT",
-    "language": "Python",
-    "stars": 5985,
-    "createdAt": "2026-08-12T10:08:49Z",
-    "pushedAt": "2026-12-23T07:38:16Z",
-    "gainedSinceLastRun": 825,
-    "firstSeen": "2026-12-23",
-    "lastSeen": "2026-12-23",
     "status": "needs-review"
   },
   {
@@ -465,21 +450,6 @@
     "status": "needs-review"
   },
   {
-    "fullName": "HKUDS/DeepTutor",
-    "url": "https://github.com/HKUDS/DeepTutor",
-    "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
-    "topic": "rag",
-    "license": "Apache-2.0",
-    "language": "Python",
-    "stars": 69160,
-    "createdAt": "2025-12-28T15:35:54Z",
-    "pushedAt": "2026-11-28T11:12:25Z",
-    "gainedSinceLastRun": 643,
-    "firstSeen": "2026-11-28",
-    "lastSeen": "2026-12-25",
-    "status": "needs-review"
-  },
-  {
     "fullName": "paperclipai/paperclip",
     "url": "https://github.com/paperclipai/paperclip",
     "description": "The open-source app everyone uses to manage agents at work",
@@ -540,6 +510,21 @@
     "status": "needs-review"
   },
   {
+    "fullName": "runkids/skillshare",
+    "url": "https://github.com/runkids/skillshare",
+    "description": "📚 Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.",
+    "topic": "ai-agents",
+    "license": "MIT",
+    "language": "Go",
+    "stars": 3850,
+    "createdAt": "2026-01-14T10:07:46Z",
+    "pushedAt": "2026-12-26T09:42:32Z",
+    "gainedSinceLastRun": 524,
+    "firstSeen": "2026-12-26",
+    "lastSeen": "2026-12-26",
+    "status": "needs-review"
+  },
+  {
     "fullName": "homeassistant-ai/ha-mcp",
     "url": "https://github.com/homeassistant-ai/ha-mcp",
     "description": "Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.",
@@ -582,21 +567,6 @@
     "gainedSinceLastRun": 500,
     "firstSeen": "2026-12-22",
     "lastSeen": "2026-12-22",
-    "status": "needs-review"
-  },
-  {
-    "fullName": "debpalash/VoiceStudio",
-    "url": "https://github.com/debpalash/VoiceStudio",
-    "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-    "topic": "text-to-speech",
-    "license": "AGPL-3.0",
-    "language": "Python",
-    "stars": 135426,
-    "createdAt": "2026-04-09T21:40:26Z",
-    "pushedAt": "2026-11-14T14:17:03Z",
-    "gainedSinceLastRun": 495,
-    "firstSeen": "2026-11-14",
-    "lastSeen": "2026-12-25",
     "status": "needs-review"
   },
   {
@@ -660,21 +630,6 @@
     "status": "needs-review"
   },
   {
-    "fullName": "xerj-org/xerj",
-    "url": "https://github.com/xerj-org/xerj",
-    "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
-    "topic": "rag",
-    "license": "Apache-2.0",
-    "language": "Rust",
-    "stars": 27774,
-    "createdAt": "2026-06-30T04:32:45Z",
-    "pushedAt": "2026-12-14T18:32:48Z",
-    "gainedSinceLastRun": 417,
-    "firstSeen": "2026-12-14",
-    "lastSeen": "2026-12-20",
-    "status": "needs-review"
-  },
-  {
     "fullName": "thesysdev/openui",
     "url": "https://github.com/thesysdev/openui",
     "description": "The Open Standard for Generative UI",
@@ -705,33 +660,18 @@
     "status": "needs-review"
   },
   {
-    "fullName": "garrytan/gstack",
-    "url": "https://github.com/garrytan/gstack",
-    "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-    "topic": "ai-agents",
-    "license": "MIT",
-    "language": "TypeScript",
-    "stars": 145731,
-    "createdAt": "2026-03-11T21:22:45Z",
-    "pushedAt": "2026-12-09T16:29:46Z",
-    "gainedSinceLastRun": 386,
-    "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-25",
-    "status": "needs-review"
-  },
-  {
-    "fullName": "kajisho5/ffmpeg-skill",
-    "url": "https://github.com/kajisho5/ffmpeg-skill",
-    "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-    "topic": "ai-agents",
-    "license": "MIT",
+    "fullName": "debpalash/VoiceStudio",
+    "url": "https://github.com/debpalash/VoiceStudio",
+    "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+    "topic": "text-to-speech",
+    "license": "AGPL-3.0",
     "language": "Python",
-    "stars": 12111,
-    "createdAt": "2026-09-03T14:33:38Z",
-    "pushedAt": "2026-11-14T13:54:30Z",
+    "stars": 135808,
+    "createdAt": "2026-04-09T21:40:26Z",
+    "pushedAt": "2026-11-14T14:17:03Z",
     "gainedSinceLastRun": 382,
     "firstSeen": "2026-11-14",
-    "lastSeen": "2026-11-28",
+    "lastSeen": "2026-12-26",
     "status": "needs-review"
   },
   {
@@ -780,6 +720,21 @@
     "status": "needs-review"
   },
   {
+    "fullName": "BitterSecurity/Decepticon",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "topic": "llm",
+    "license": "Apache-2.0",
+    "language": "Python",
+    "stars": 24088,
+    "createdAt": "2025-06-06T12:55:02Z",
+    "pushedAt": "2026-12-07T13:03:32Z",
+    "gainedSinceLastRun": 357,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-26",
+    "status": "needs-review"
+  },
+  {
     "fullName": "jazzenchen/agent-hud-open",
     "url": "https://github.com/jazzenchen/agent-hud-open",
     "description": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
@@ -792,21 +747,6 @@
     "gainedSinceLastRun": 357,
     "firstSeen": "2026-11-20",
     "lastSeen": "2026-12-24",
-    "status": "needs-review"
-  },
-  {
-    "fullName": "harry0703/MoneyPrinterTurbo",
-    "url": "https://github.com/harry0703/MoneyPrinterTurbo",
-    "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-    "topic": "text-to-speech",
-    "license": "MIT",
-    "language": "Python",
-    "stars": 150781,
-    "createdAt": "2024-03-11T02:57:34Z",
-    "pushedAt": "2026-12-07T12:28:53Z",
-    "gainedSinceLastRun": 348,
-    "firstSeen": "2026-12-07",
-    "lastSeen": "2026-12-25",
     "status": "needs-review"
   },
   {
@@ -900,6 +840,21 @@
     "status": "needs-review"
   },
   {
+    "fullName": "doorlessai/explainer-video",
+    "url": "https://github.com/doorlessai/explainer-video",
+    "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+    "topic": "video-generation",
+    "license": "MIT",
+    "language": "HTML",
+    "stars": 6565,
+    "createdAt": "2026-12-06T11:32:02Z",
+    "pushedAt": "2026-12-17T09:20:45Z",
+    "gainedSinceLastRun": 276,
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-26",
+    "status": "needs-review"
+  },
+  {
     "fullName": "EthanYoQ/Pagekin",
     "url": "https://github.com/EthanYoQ/Pagekin",
     "description": "Pagekin，免费 AI 小说写作软件，从设定、蓝图到正文、审稿、定稿；支持拆解仿写、续写、改写，可导入写作 Skill（如去 AI 味）。模型需自行配置，作品在本地。Pagekin (formerly AI Novel Writer): free, open-source AI novel writing app for long novels and web fiction. Imitate, continue, rewrite; import writing skills. Local-first, no model bundled. Windows & macOS.",
@@ -915,6 +870,21 @@
     "status": "needs-review"
   },
   {
+    "fullName": "yetone/magpie",
+    "url": "https://github.com/yetone/magpie",
+    "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+    "topic": "llm",
+    "license": "MIT",
+    "language": "Go",
+    "stars": 52424,
+    "createdAt": "2026-09-23T16:22:35Z",
+    "pushedAt": "2026-12-26T09:48:38Z",
+    "gainedSinceLastRun": 275,
+    "firstSeen": "2026-12-26",
+    "lastSeen": "2026-12-26",
+    "status": "needs-review"
+  },
+  {
     "fullName": "wquguru/cicada",
     "url": "https://github.com/wquguru/cicada",
     "description": "知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live subtitles, interpreting and meeting notes for any call or stream, on Mac, Windows, Linux and Android.",
@@ -926,21 +896,6 @@
     "pushedAt": "2026-11-14T12:55:45Z",
     "gainedSinceLastRun": 268,
     "firstSeen": "2026-11-14",
-    "lastSeen": "2026-12-22",
-    "status": "needs-review"
-  },
-  {
-    "fullName": "mirabase/mirabase",
-    "url": "https://github.com/mirabase/mirabase",
-    "description": "An open-source context system for AI agents and teams. Agentic Dropbox with memory and more: people and agents share versioned files and knowledge, and each agent gets cited context for its task.",
-    "topic": "rag",
-    "license": "Apache-2.0",
-    "language": "TypeScript",
-    "stars": 1171,
-    "createdAt": "2026-12-07T09:34:39Z",
-    "pushedAt": "2026-12-20T09:15:41Z",
-    "gainedSinceLastRun": 253,
-    "firstSeen": "2026-12-20",
     "lastSeen": "2026-12-22",
     "status": "needs-review"
   },
@@ -1002,6 +957,51 @@
     "gainedSinceLastRun": 240,
     "firstSeen": "2026-11-16",
     "lastSeen": "2026-12-18",
+    "status": "needs-review"
+  },
+  {
+    "fullName": "xerj-org/xerj",
+    "url": "https://github.com/xerj-org/xerj",
+    "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
+    "topic": "rag",
+    "license": "Apache-2.0",
+    "language": "Rust",
+    "stars": 28002,
+    "createdAt": "2026-06-30T04:32:45Z",
+    "pushedAt": "2026-12-14T18:32:48Z",
+    "gainedSinceLastRun": 228,
+    "firstSeen": "2026-12-14",
+    "lastSeen": "2026-12-26",
+    "status": "needs-review"
+  },
+  {
+    "fullName": "jesdga95/basalt",
+    "url": "https://github.com/jesdga95/basalt",
+    "description": "Local inference engine optimized for NVIDIA Blackwell",
+    "topic": "local-llm",
+    "license": "MIT",
+    "language": "C++",
+    "stars": 10100,
+    "createdAt": "2026-10-06T22:17:02Z",
+    "pushedAt": "2026-12-20T07:56:28Z",
+    "gainedSinceLastRun": 226,
+    "firstSeen": "2026-12-20",
+    "lastSeen": "2026-12-26",
+    "status": "needs-review"
+  },
+  {
+    "fullName": "Aaryan1524/Visualize",
+    "url": "https://github.com/Aaryan1524/Visualize",
+    "description": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
+    "topic": "text-to-speech",
+    "license": "MIT",
+    "language": "HTML",
+    "stars": 3079,
+    "createdAt": "2026-11-11T00:46:03Z",
+    "pushedAt": "2026-12-12T16:52:29Z",
+    "gainedSinceLastRun": 222,
+    "firstSeen": "2026-12-12",
+    "lastSeen": "2026-12-26",
     "status": "needs-review"
   },
   {
@@ -1125,21 +1125,6 @@
     "status": "needs-review"
   },
   {
-    "fullName": "daugf2527/maiyulao-cad",
-    "url": "https://github.com/daugf2527/maiyulao-cad",
-    "description": "Maiyulao CAD（卖鱼佬看图王）: AI画CAD图·DeepSeek画CAD·不装AutoCAD/天正看DWG·焊点图·一句话生成户型图·DWG批量转PDF·自动算量·AI审图查假尺寸 | Let any AI read, draw & measure DWG/DXF, text to CAD, DWG MCP, quantity takeoff. Free, local, Mac/Win/Linux/Android | QQ群450053762",
-    "topic": "ai-agents",
-    "license": "AGPL-3.0",
-    "language": "Rust",
-    "stars": 743,
-    "createdAt": "2026-12-09T00:13:59Z",
-    "pushedAt": "2026-12-23T09:51:44Z",
-    "gainedSinceLastRun": 182,
-    "firstSeen": "2026-12-23",
-    "lastSeen": "2026-12-23",
-    "status": "needs-review"
-  },
-  {
     "fullName": "jundot/omlx",
     "url": "https://github.com/jundot/omlx",
     "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
@@ -1152,6 +1137,21 @@
     "gainedSinceLastRun": 179,
     "firstSeen": "2026-12-17",
     "lastSeen": "2026-12-21",
+    "status": "needs-review"
+  },
+  {
+    "fullName": "langbot-app/LangBot",
+    "url": "https://github.com/langbot-app/LangBot",
+    "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+    "topic": "rag",
+    "license": "Apache-2.0",
+    "language": "Python",
+    "stars": 27196,
+    "createdAt": "2022-12-07T08:48:02Z",
+    "pushedAt": "2026-12-26T08:00:38Z",
+    "gainedSinceLastRun": 178,
+    "firstSeen": "2026-12-26",
+    "lastSeen": "2026-12-26",
     "status": "needs-review"
   },
   {
@@ -1200,21 +1200,6 @@
     "status": "needs-review"
   },
   {
-    "fullName": "doorlessai/stickman-video-director",
-    "url": "https://github.com/doorlessai/stickman-video-director",
-    "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
-    "topic": "video-generation",
-    "license": "MIT",
-    "language": "Python",
-    "stars": 12943,
-    "createdAt": "2026-08-03T07:44:33Z",
-    "pushedAt": "2026-12-20T08:56:18Z",
-    "gainedSinceLastRun": 166,
-    "firstSeen": "2026-12-20",
-    "lastSeen": "2026-12-21",
-    "status": "needs-review"
-  },
-  {
     "fullName": "AlexsJones/llmfit",
     "url": "https://github.com/AlexsJones/llmfit",
     "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
@@ -1227,21 +1212,6 @@
     "gainedSinceLastRun": 165,
     "firstSeen": "2026-12-19",
     "lastSeen": "2026-12-21",
-    "status": "needs-review"
-  },
-  {
-    "fullName": "Skyvern-AI/skyvern",
-    "url": "https://github.com/Skyvern-AI/skyvern",
-    "description": "Automate browser based workflows with AI",
-    "topic": "llm",
-    "license": "AGPL-3.0",
-    "language": "Python",
-    "stars": 23667,
-    "createdAt": "2024-02-28T15:45:19Z",
-    "pushedAt": "2026-12-13T17:15:56Z",
-    "gainedSinceLastRun": 163,
-    "firstSeen": "2026-12-13",
-    "lastSeen": "2026-12-13",
     "status": "needs-review"
   },
   {
@@ -1275,21 +1245,6 @@
     "status": "needs-review"
   },
   {
-    "fullName": "jesdga95/basalt",
-    "url": "https://github.com/jesdga95/basalt",
-    "description": "Local inference engine optimized for NVIDIA Blackwell",
-    "topic": "local-llm",
-    "license": "MIT",
-    "language": "C++",
-    "stars": 9874,
-    "createdAt": "2026-10-06T22:17:02Z",
-    "pushedAt": "2026-12-20T07:56:28Z",
-    "gainedSinceLastRun": 160,
-    "firstSeen": "2026-12-20",
-    "lastSeen": "2026-12-25",
-    "status": "needs-review"
-  },
-  {
     "fullName": "galleonlabs/hypergrok-trading-desk",
     "url": "https://github.com/galleonlabs/hypergrok-trading-desk",
     "description": "HyperGrok gives an AI agent seven desk roles and 17 skills for Hyperliquid. Research needs no key. Execution requires a wallet and approval by default.",
@@ -1302,6 +1257,21 @@
     "gainedSinceLastRun": 158,
     "firstSeen": "2026-12-20",
     "lastSeen": "2026-12-20",
+    "status": "needs-review"
+  },
+  {
+    "fullName": "mutonby/openshorts",
+    "url": "https://github.com/mutonby/openshorts",
+    "description": "Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI agents.",
+    "topic": "video-generation",
+    "license": "MIT",
+    "language": "Python",
+    "stars": 10853,
+    "createdAt": "2025-12-19T12:45:10Z",
+    "pushedAt": "2026-11-27T08:30:45Z",
+    "gainedSinceLastRun": 152,
+    "firstSeen": "2026-11-27",
+    "lastSeen": "2026-12-26",
     "status": "needs-review"
   },
   {
@@ -1335,18 +1305,18 @@
     "status": "needs-review"
   },
   {
-    "fullName": "FlashML-org/FreeVideo",
-    "url": "https://github.com/FlashML-org/FreeVideo",
-    "description": "Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM, and adapts its acceleration path to your hardware.",
-    "topic": "video-generation",
+    "fullName": "eduwxyz/tucano",
+    "url": "https://github.com/eduwxyz/tucano",
+    "description": "Your team of AI agents, on your Mac, Windows or Linux. Agents that talk in channels, write code, review each other and use your tools, on the Claude Code, Codex, OpenCode or Pi you already have. Anything that touches the real world waits for your yes.",
+    "topic": "ai-agents",
     "license": "Apache-2.0",
-    "language": "Python",
-    "stars": 6637,
-    "createdAt": "2026-09-13T21:25:08Z",
-    "pushedAt": "2026-11-14T20:56:53Z",
-    "gainedSinceLastRun": 148,
-    "firstSeen": "2026-11-15",
-    "lastSeen": "2026-12-25",
+    "language": "TypeScript",
+    "stars": 607,
+    "createdAt": "2026-10-28T04:27:38Z",
+    "pushedAt": "2026-12-26T09:42:15Z",
+    "gainedSinceLastRun": 145,
+    "firstSeen": "2026-12-26",
+    "lastSeen": "2026-12-26",
     "status": "needs-review"
   },
   {
@@ -1410,6 +1380,21 @@
     "status": "needs-review"
   },
   {
+    "fullName": "scenario-labs/skills",
+    "url": "https://github.com/scenario-labs/skills",
+    "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+    "topic": "video-generation",
+    "license": "MIT",
+    "language": "Python",
+    "stars": 6111,
+    "createdAt": "2026-08-12T10:08:49Z",
+    "pushedAt": "2026-12-23T07:38:16Z",
+    "gainedSinceLastRun": 126,
+    "firstSeen": "2026-12-23",
+    "lastSeen": "2026-12-26",
+    "status": "needs-review"
+  },
+  {
     "fullName": "Helldez/BigMoeOnEdge",
     "url": "https://github.com/Helldez/BigMoeOnEdge",
     "description": "Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.",
@@ -1422,21 +1407,6 @@
     "gainedSinceLastRun": 125,
     "firstSeen": "2026-11-16",
     "lastSeen": "2026-11-21",
-    "status": "needs-review"
-  },
-  {
-    "fullName": "Aaryan1524/Visualize",
-    "url": "https://github.com/Aaryan1524/Visualize",
-    "description": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
-    "topic": "text-to-speech",
-    "license": "MIT",
-    "language": "HTML",
-    "stars": 2857,
-    "createdAt": "2026-11-11T00:46:03Z",
-    "pushedAt": "2026-12-12T16:52:29Z",
-    "gainedSinceLastRun": 124,
-    "firstSeen": "2026-12-12",
-    "lastSeen": "2026-12-25",
     "status": "needs-review"
   },
   {
@@ -1500,21 +1470,6 @@
     "status": "needs-review"
   },
   {
-    "fullName": "loopx-project/loopx",
-    "url": "https://github.com/loopx-project/loopx",
-    "description": "The control plane for 24/7 always-on agents. Turn long-horizon goals into verifiable results across Codex, Claude Code, and custom runtimes—from local SQLite to team scale.",
-    "topic": "ai-agents",
-    "license": "Apache-2.0",
-    "language": "Python",
-    "stars": 6889,
-    "createdAt": "2026-05-31T14:58:56Z",
-    "pushedAt": "2026-11-21T10:54:23Z",
-    "gainedSinceLastRun": 121,
-    "firstSeen": "2026-11-21",
-    "lastSeen": "2026-12-22",
-    "status": "needs-review"
-  },
-  {
     "fullName": "Gradiated/grad",
     "url": "https://github.com/Gradiated/grad",
     "description": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
@@ -1527,6 +1482,21 @@
     "gainedSinceLastRun": 121,
     "firstSeen": "2026-12-16",
     "lastSeen": "2026-12-17",
+    "status": "needs-review"
+  },
+  {
+    "fullName": "daugf2527/maiyulao-cad",
+    "url": "https://github.com/daugf2527/maiyulao-cad",
+    "description": "Maiyulao CAD（卖鱼佬看图王）: AI画CAD图·DeepSeek画CAD·不装AutoCAD/天正看DWG·焊点图·一句话生成户型图·DWG批量转PDF·自动算量·AI审图查假尺寸 | Let any AI read, draw & measure DWG/DXF, text to CAD, DWG MCP, quantity takeoff. Free, local, Mac/Win/Linux/Android | QQ群450053762",
+    "topic": "ai-agents",
+    "license": "AGPL-3.0",
+    "language": "Rust",
+    "stars": 864,
+    "createdAt": "2026-12-09T00:13:59Z",
+    "pushedAt": "2026-12-23T09:51:44Z",
+    "gainedSinceLastRun": 121,
+    "firstSeen": "2026-12-23",
+    "lastSeen": "2026-12-26",
     "status": "needs-review"
   },
   {
@@ -1545,6 +1515,21 @@
     "status": "needs-review"
   },
   {
+    "fullName": "sgl-project/sglang",
+    "url": "https://github.com/sgl-project/sglang",
+    "description": "SGLang is a high-performance serving framework for large language models and multimodal models.",
+    "topic": "llm",
+    "license": "Apache-2.0",
+    "language": "Python",
+    "stars": 40218,
+    "createdAt": "2024-01-08T04:15:52Z",
+    "pushedAt": "2026-11-26T12:09:47Z",
+    "gainedSinceLastRun": 112,
+    "firstSeen": "2026-11-26",
+    "lastSeen": "2026-12-26",
+    "status": "needs-review"
+  },
+  {
     "fullName": "Prism-Shadow/penguin-harness",
     "url": "https://github.com/Prism-Shadow/penguin-harness",
     "description": "🐧 Self-Evolving Harness OS for RSI",
@@ -1557,6 +1542,51 @@
     "gainedSinceLastRun": 111,
     "firstSeen": "2026-12-11",
     "lastSeen": "2026-12-14",
+    "status": "needs-review"
+  },
+  {
+    "fullName": "garrytan/gstack",
+    "url": "https://github.com/garrytan/gstack",
+    "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+    "topic": "ai-agents",
+    "license": "MIT",
+    "language": "TypeScript",
+    "stars": 145838,
+    "createdAt": "2026-03-11T21:22:45Z",
+    "pushedAt": "2026-12-09T16:29:46Z",
+    "gainedSinceLastRun": 107,
+    "firstSeen": "2026-12-09",
+    "lastSeen": "2026-12-26",
+    "status": "needs-review"
+  },
+  {
+    "fullName": "HKUDS/DeepTutor",
+    "url": "https://github.com/HKUDS/DeepTutor",
+    "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
+    "topic": "rag",
+    "license": "Apache-2.0",
+    "language": "Python",
+    "stars": 69265,
+    "createdAt": "2025-12-28T15:35:54Z",
+    "pushedAt": "2026-11-28T11:12:25Z",
+    "gainedSinceLastRun": 105,
+    "firstSeen": "2026-11-28",
+    "lastSeen": "2026-12-26",
+    "status": "needs-review"
+  },
+  {
+    "fullName": "harry0703/MoneyPrinterTurbo",
+    "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+    "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
+    "topic": "text-to-speech",
+    "license": "MIT",
+    "language": "Python",
+    "stars": 150885,
+    "createdAt": "2024-03-11T02:57:34Z",
+    "pushedAt": "2026-12-07T12:28:53Z",
+    "gainedSinceLastRun": 104,
+    "firstSeen": "2026-12-07",
+    "lastSeen": "2026-12-26",
     "status": "needs-review"
   },
   {
@@ -1590,78 +1620,48 @@
     "status": "needs-review"
   },
   {
+    "fullName": "remsky/Kokoro-FastAPI",
+    "url": "https://github.com/remsky/Kokoro-FastAPI",
+    "description": "Dockerized OpenAI-compatible wrapper for Kokoro-82M text-to-speech w/multiplatform CPU, AMD, NVIDIA GPU PyTorch; multi-speaker, clone-tuning, caption timestamps, SSML, websockets, optional readalong web UI",
+    "topic": "text-to-speech",
+    "license": "Apache-2.0",
+    "language": "Python",
+    "stars": 5838,
+    "createdAt": "2024-12-30T11:53:42Z",
+    "pushedAt": "2026-11-18T20:17:05Z",
+    "gainedSinceLastRun": 96,
+    "firstSeen": "2026-11-19",
+    "lastSeen": "2026-12-26",
+    "status": "needs-review"
+  },
+  {
+    "fullName": "Skyvern-AI/skyvern",
+    "url": "https://github.com/Skyvern-AI/skyvern",
+    "description": "Automate browser based workflows with AI",
+    "topic": "llm",
+    "license": "AGPL-3.0",
+    "language": "Python",
+    "stars": 23759,
+    "createdAt": "2024-02-28T15:45:19Z",
+    "pushedAt": "2026-12-13T17:15:56Z",
+    "gainedSinceLastRun": 92,
+    "firstSeen": "2026-12-13",
+    "lastSeen": "2026-12-26",
+    "status": "needs-review"
+  },
+  {
     "fullName": "nexu-io/opentv",
     "url": "https://github.com/nexu-io/opentv",
     "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
     "topic": "video-generation",
     "license": "Apache-2.0",
     "language": "TypeScript",
-    "stars": 2506,
+    "stars": 2597,
     "createdAt": "2026-12-14T16:35:31Z",
     "pushedAt": "2026-12-24T09:45:45Z",
-    "gainedSinceLastRun": 97,
+    "gainedSinceLastRun": 91,
     "firstSeen": "2026-12-24",
-    "lastSeen": "2026-12-25",
-    "status": "needs-review"
-  },
-  {
-    "fullName": "sgl-project/sglang",
-    "url": "https://github.com/sgl-project/sglang",
-    "description": "SGLang is a high-performance serving framework for large language models and multimodal models.",
-    "topic": "llm",
-    "license": "Apache-2.0",
-    "language": "Python",
-    "stars": 40106,
-    "createdAt": "2024-01-08T04:15:52Z",
-    "pushedAt": "2026-11-26T12:09:47Z",
-    "gainedSinceLastRun": 95,
-    "firstSeen": "2026-11-26",
-    "lastSeen": "2026-12-22",
-    "status": "needs-review"
-  },
-  {
-    "fullName": "Ampixa/sanoTTS",
-    "url": "https://github.com/Ampixa/sanoTTS",
-    "description": "sanoTTS (सानो = 'small' in Nepali): 294k–2.27M-parameter neural TTS that runs on a $3 chip, in the browser, or in Python with low-latency streaming.",
-    "topic": "text-to-speech",
-    "license": "GPL-3.0",
-    "language": "C",
-    "stars": 1180,
-    "createdAt": "2026-07-11T15:13:22Z",
-    "pushedAt": "2026-12-22T03:47:41Z",
-    "gainedSinceLastRun": 93,
-    "firstSeen": "2026-12-22",
-    "lastSeen": "2026-12-25",
-    "status": "needs-review"
-  },
-  {
-    "fullName": "anomalyco/hex",
-    "url": "https://github.com/anomalyco/hex",
-    "description": "Local voice dictation for mac, windows and linux",
-    "topic": "speech-recognition",
-    "license": "MIT",
-    "language": "Rust",
-    "stars": 11829,
-    "createdAt": "2026-07-17T23:48:56Z",
-    "pushedAt": "2026-11-14T12:54:28Z",
-    "gainedSinceLastRun": 92,
-    "firstSeen": "2026-11-14",
-    "lastSeen": "2026-12-25",
-    "status": "needs-review"
-  },
-  {
-    "fullName": "IPADS-SAI/Mobiinfer-Android",
-    "url": "https://github.com/IPADS-SAI/Mobiinfer-Android",
-    "description": "An on-device AI inference engine for Android, supporting large-scale MoE and multimodal models across NPU, GPU, and CPU backends, optimized for Qualcomm Hexagon NPUs.",
-    "topic": "local-llm",
-    "license": "Apache-2.0",
-    "language": "C++",
-    "stars": 1128,
-    "createdAt": "2026-10-15T04:30:02Z",
-    "pushedAt": "2026-12-24T09:41:30Z",
-    "gainedSinceLastRun": 90,
-    "firstSeen": "2026-12-24",
-    "lastSeen": "2026-12-25",
+    "lastSeen": "2026-12-26",
     "status": "needs-review"
   },
   {
@@ -1692,6 +1692,21 @@
     "gainedSinceLastRun": 86,
     "firstSeen": "2026-12-13",
     "lastSeen": "2026-12-13",
+    "status": "needs-review"
+  },
+  {
+    "fullName": "anomalyco/hex",
+    "url": "https://github.com/anomalyco/hex",
+    "description": "Local voice dictation for mac, windows and linux",
+    "topic": "speech-recognition",
+    "license": "MIT",
+    "language": "Rust",
+    "stars": 11914,
+    "createdAt": "2026-07-17T23:48:56Z",
+    "pushedAt": "2026-11-14T12:54:28Z",
+    "gainedSinceLastRun": 85,
+    "firstSeen": "2026-11-14",
+    "lastSeen": "2026-12-26",
     "status": "needs-review"
   },
   {
@@ -1770,21 +1785,6 @@
     "status": "needs-review"
   },
   {
-    "fullName": "huggingface/transformers",
-    "url": "https://github.com/huggingface/transformers",
-    "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-    "topic": "speech-recognition",
-    "license": "Apache-2.0",
-    "language": "Python",
-    "stars": 170271,
-    "createdAt": "2018-10-29T13:56:00Z",
-    "pushedAt": "2026-12-25T00:53:58Z",
-    "gainedSinceLastRun": 82,
-    "firstSeen": "2026-12-25",
-    "lastSeen": "2026-12-25",
-    "status": "needs-review"
-  },
-  {
     "fullName": "thedotmack/claude-mem",
     "url": "https://github.com/thedotmack/claude-mem",
     "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
@@ -1797,6 +1797,21 @@
     "gainedSinceLastRun": 82,
     "firstSeen": "2026-12-25",
     "lastSeen": "2026-12-25",
+    "status": "needs-review"
+  },
+  {
+    "fullName": "hashgraph-online/hol-guard",
+    "url": "https://github.com/hashgraph-online/hol-guard",
+    "description": "Save up to 70% on your token spend and secure your AI Agent with an open-source antivirus and firewall for AI agents: block risky tools, secret access, prompt injection, malicious packages, MCP servers, plugins, and skills at runtime. Works with Claude, ChatGPT, Pi, Grok, Muse and most major harnesses.",
+    "topic": "ai-agents",
+    "license": "Apache-2.0",
+    "language": "Rust",
+    "stars": 1187,
+    "createdAt": "2026-03-28T19:02:15Z",
+    "pushedAt": "2026-12-26T09:45:33Z",
+    "gainedSinceLastRun": 82,
+    "firstSeen": "2026-12-26",
+    "lastSeen": "2026-12-26",
     "status": "needs-review"
   },
   {
@@ -2010,6 +2025,21 @@
     "status": "needs-review"
   },
   {
+    "fullName": "ronak-create/FableCut",
+    "url": "https://github.com/ronak-create/FableCut",
+    "description": "Zero-dependency browser video editor that AI agents can drive — JSON timeline, MCP + REST, live-reloading UI",
+    "topic": "llm",
+    "license": "MIT",
+    "language": "JavaScript",
+    "stars": 872,
+    "createdAt": "2026-07-06T16:18:57Z",
+    "pushedAt": "2026-12-26T09:49:25Z",
+    "gainedSinceLastRun": 67,
+    "firstSeen": "2026-12-26",
+    "lastSeen": "2026-12-26",
+    "status": "needs-review"
+  },
+  {
     "fullName": "comet-ml/opik",
     "url": "https://github.com/comet-ml/opik",
     "description": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.",
@@ -2040,6 +2070,21 @@
     "status": "needs-review"
   },
   {
+    "fullName": "pnnbao97/VieNeu-TTS",
+    "url": "https://github.com/pnnbao97/VieNeu-TTS",
+    "description": "Vietnamese TTS with instant voice cloning • On-device • Real-time CPU inference • 48kHz audio quality • Chuyển văn bản thành giọng nói tiếng Việt • Text to speech tiếng Việt • TTS tiếng Việt ",
+    "topic": "text-to-speech",
+    "license": "Apache-2.0",
+    "language": "Python",
+    "stars": 4022,
+    "createdAt": "2025-10-28T14:07:23Z",
+    "pushedAt": "2026-11-20T11:07:46Z",
+    "gainedSinceLastRun": 66,
+    "firstSeen": "2026-11-20",
+    "lastSeen": "2026-12-26",
+    "status": "needs-review"
+  },
+  {
     "fullName": "deusyu/translate-book",
     "url": "https://github.com/deusyu/translate-book",
     "description": "An Agent Skill for Claude Code, Codex, Cursor, OpenClaw and other Agent Skills–compatible agents that translates entire books (PDF/DOCX/EPUB) into any language using parallel subagents.",
@@ -2055,6 +2100,21 @@
     "status": "needs-review"
   },
   {
+    "fullName": "Mars-CRM-Agent/OpenSkydive",
+    "url": "https://github.com/Mars-CRM-Agent/OpenSkydive",
+    "description": "Background MCP computer use for any AI agent on macOS (available) and Windows (available). Independent, not affiliated with OpenAI.",
+    "topic": "ai-agents",
+    "license": "MIT",
+    "language": "JavaScript",
+    "stars": 366,
+    "createdAt": "2026-12-15T12:05:46Z",
+    "pushedAt": "2026-12-26T09:46:55Z",
+    "gainedSinceLastRun": 66,
+    "firstSeen": "2026-12-26",
+    "lastSeen": "2026-12-26",
+    "status": "needs-review"
+  },
+  {
     "fullName": "NikoDemon80/ComfyUI-H3-Motion-Context",
     "url": "https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context",
     "description": "Clip chaining for MiniMax H3 in ComfyUI - motion and audio genuinely continue across joins",
@@ -2067,6 +2127,21 @@
     "gainedSinceLastRun": 64,
     "firstSeen": "2026-12-06",
     "lastSeen": "2026-12-25",
+    "status": "needs-review"
+  },
+  {
+    "fullName": "flyhero/antumi",
+    "url": "https://github.com/flyhero/antumi",
+    "description": "多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.",
+    "topic": "ai-agents",
+    "license": "AGPL-3.0",
+    "language": "TypeScript",
+    "stars": 1435,
+    "createdAt": "2026-09-25T08:18:28Z",
+    "pushedAt": "2026-12-19T08:52:07Z",
+    "gainedSinceLastRun": 64,
+    "firstSeen": "2026-12-19",
+    "lastSeen": "2026-12-26",
     "status": "needs-review"
   },
   {
@@ -2145,21 +2220,6 @@
     "status": "needs-review"
   },
   {
-    "fullName": "infinitary-labs/infinitary-apps",
-    "url": "https://github.com/infinitary-labs/infinitary-apps",
-    "description": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
-    "topic": "ai-agents",
-    "license": "MIT",
-    "language": "TypeScript",
-    "stars": 1890,
-    "createdAt": "2026-11-19T16:28:22Z",
-    "pushedAt": "2026-12-17T09:38:30Z",
-    "gainedSinceLastRun": 60,
-    "firstSeen": "2026-12-17",
-    "lastSeen": "2026-12-25",
-    "status": "needs-review"
-  },
-  {
     "fullName": "strelov1/freehire",
     "url": "https://github.com/strelov1/freehire",
     "description": "freehire — the open-source search engine for job seekers",
@@ -2187,6 +2247,21 @@
     "gainedSinceLastRun": 58,
     "firstSeen": "2026-11-26",
     "lastSeen": "2026-12-22",
+    "status": "needs-review"
+  },
+  {
+    "fullName": "LykosAI/StabilityMatrix",
+    "url": "https://github.com/LykosAI/StabilityMatrix",
+    "description": "Multi-Platform Package Manager for Stable Diffusion",
+    "topic": "stable-diffusion",
+    "license": "AGPL-3.0",
+    "language": "C#",
+    "stars": 9185,
+    "createdAt": "2023-06-13T05:20:38Z",
+    "pushedAt": "2026-12-12T02:58:29Z",
+    "gainedSinceLastRun": 58,
+    "firstSeen": "2026-12-12",
+    "lastSeen": "2026-12-26",
     "status": "needs-review"
   },
   {
@@ -2265,21 +2340,6 @@
     "status": "needs-review"
   },
   {
-    "fullName": "ExplosiveCoderflome/AI-Novel-Writing-Assistant",
-    "url": "https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant",
-    "description": "面向长篇小说创作的 AI Native 开源系统，用 Agent、世界观、写法引擎、RAG 和整本生产工作流，帮助新手从一句灵感走到完整小说。免费开源 · Windows 桌面版 · 自带 API Key。AI-native engine for end-to-end novel creation — from idea to full chapters, with structured planning, worldbuilding, and agent-driven workflows.",
-    "topic": "rag",
-    "license": "AGPL-3.0",
-    "language": "TypeScript",
-    "stars": 3872,
-    "createdAt": "2025-02-18T01:35:12Z",
-    "pushedAt": "2026-12-25T10:00:19Z",
-    "gainedSinceLastRun": 55,
-    "firstSeen": "2026-12-25",
-    "lastSeen": "2026-12-25",
-    "status": "needs-review"
-  },
-  {
     "fullName": "k2-fsa/sherpa-onnx",
     "url": "https://github.com/k2-fsa/sherpa-onnx",
     "description": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages",
@@ -2291,21 +2351,6 @@
     "pushedAt": "2026-12-22T08:50:57Z",
     "gainedSinceLastRun": 54,
     "firstSeen": "2026-12-22",
-    "lastSeen": "2026-12-25",
-    "status": "needs-review"
-  },
-  {
-    "fullName": "ThinkFlowLab/OpenDirector",
-    "url": "https://github.com/ThinkFlowLab/OpenDirector",
-    "description": "Build an easy-to-use workflow for the next generation of video creation with agent",
-    "topic": "video-generation",
-    "license": "Apache-2.0",
-    "language": "Python",
-    "stars": 1226,
-    "createdAt": "2026-10-26T12:41:27Z",
-    "pushedAt": "2026-12-19T08:46:27Z",
-    "gainedSinceLastRun": 54,
-    "firstSeen": "2026-12-19",
     "lastSeen": "2026-12-25",
     "status": "needs-review"
   },
@@ -2340,6 +2385,21 @@
     "status": "needs-review"
   },
   {
+    "fullName": "LibreChat-AI/LibreChat",
+    "url": "https://github.com/LibreChat-AI/LibreChat",
+    "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
+    "topic": "rag",
+    "license": "MIT",
+    "language": "TypeScript",
+    "stars": 48609,
+    "createdAt": "2023-02-12T01:06:52Z",
+    "pushedAt": "2026-12-26T09:35:39Z",
+    "gainedSinceLastRun": 50,
+    "firstSeen": "2026-12-26",
+    "lastSeen": "2026-12-26",
+    "status": "needs-review"
+  },
+  {
     "fullName": "trymirai/uzu",
     "url": "https://github.com/trymirai/uzu",
     "description": "A high-performance inference engine for AI models",
@@ -2352,21 +2412,6 @@
     "gainedSinceLastRun": 50,
     "firstSeen": "2026-12-03",
     "lastSeen": "2026-12-03",
-    "status": "needs-review"
-  },
-  {
-    "fullName": "LykosAI/StabilityMatrix",
-    "url": "https://github.com/LykosAI/StabilityMatrix",
-    "description": "Multi-Platform Package Manager for Stable Diffusion",
-    "topic": "stable-diffusion",
-    "license": "AGPL-3.0",
-    "language": "C#",
-    "stars": 9127,
-    "createdAt": "2023-06-13T05:20:38Z",
-    "pushedAt": "2026-12-12T02:58:29Z",
-    "gainedSinceLastRun": 48,
-    "firstSeen": "2026-12-12",
-    "lastSeen": "2026-12-12",
     "status": "needs-review"
   },
   {
@@ -2385,18 +2430,33 @@
     "status": "needs-review"
   },
   {
-    "fullName": "pnnbao97/VieNeu-TTS",
-    "url": "https://github.com/pnnbao97/VieNeu-TTS",
-    "description": "Vietnamese TTS with instant voice cloning • On-device • Real-time CPU inference • 48kHz audio quality • Chuyển văn bản thành giọng nói tiếng Việt • Text to speech tiếng Việt • TTS tiếng Việt ",
-    "topic": "text-to-speech",
+    "fullName": "IPADS-SAI/Mobiinfer-Android",
+    "url": "https://github.com/IPADS-SAI/Mobiinfer-Android",
+    "description": "An on-device AI inference engine for Android, supporting large-scale MoE and multimodal models across NPU, GPU, and CPU backends, optimized for Qualcomm Hexagon NPUs.",
+    "topic": "local-llm",
     "license": "Apache-2.0",
-    "language": "Python",
-    "stars": 3956,
-    "createdAt": "2025-10-28T14:07:23Z",
-    "pushedAt": "2026-11-20T11:07:46Z",
+    "language": "C++",
+    "stars": 1174,
+    "createdAt": "2026-10-15T04:30:02Z",
+    "pushedAt": "2026-12-24T09:41:30Z",
+    "gainedSinceLastRun": 46,
+    "firstSeen": "2026-12-24",
+    "lastSeen": "2026-12-26",
+    "status": "needs-review"
+  },
+  {
+    "fullName": "dagucloud/dagu",
+    "url": "https://github.com/dagucloud/dagu",
+    "description": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.",
+    "topic": "llm",
+    "license": "GPL-3.0",
+    "language": "Go",
+    "stars": 4929,
+    "createdAt": "2022-04-22T13:00:42Z",
+    "pushedAt": "2026-12-26T09:48:39Z",
     "gainedSinceLastRun": 45,
-    "firstSeen": "2026-11-20",
-    "lastSeen": "2026-12-22",
+    "firstSeen": "2026-12-26",
+    "lastSeen": "2026-12-26",
     "status": "needs-review"
   },
   {
@@ -2430,18 +2490,18 @@
     "status": "needs-review"
   },
   {
-    "fullName": "mutonby/openshorts",
-    "url": "https://github.com/mutonby/openshorts",
-    "description": "Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI agents.",
-    "topic": "video-generation",
-    "license": "MIT",
+    "fullName": "huggingface/transformers",
+    "url": "https://github.com/huggingface/transformers",
+    "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
+    "topic": "speech-recognition",
+    "license": "Apache-2.0",
     "language": "Python",
-    "stars": 10701,
-    "createdAt": "2025-12-19T12:45:10Z",
-    "pushedAt": "2026-11-27T08:30:45Z",
+    "stars": 170315,
+    "createdAt": "2018-10-29T13:56:00Z",
+    "pushedAt": "2026-12-25T00:53:58Z",
     "gainedSinceLastRun": 44,
-    "firstSeen": "2026-11-27",
-    "lastSeen": "2026-12-20",
+    "firstSeen": "2026-12-25",
+    "lastSeen": "2026-12-26",
     "status": "needs-review"
   },
   {
@@ -2505,6 +2565,21 @@
     "status": "needs-review"
   },
   {
+    "fullName": "helixnow/deep-student",
+    "url": "https://github.com/helixnow/deep-student",
+    "description": "An open-source, local-first AI learning workbench",
+    "topic": "rag",
+    "license": "AGPL-3.0",
+    "language": "TypeScript",
+    "stars": 533,
+    "createdAt": "2025-03-10T10:44:10Z",
+    "pushedAt": "2026-12-26T09:39:57Z",
+    "gainedSinceLastRun": 42,
+    "firstSeen": "2026-12-26",
+    "lastSeen": "2026-12-26",
+    "status": "needs-review"
+  },
+  {
     "fullName": "langchain-ai/langchain",
     "url": "https://github.com/langchain-ai/langchain",
     "description": "The agent engineering platform.",
@@ -2550,18 +2625,18 @@
     "status": "needs-review"
   },
   {
-    "fullName": "simplexai-labs/PolyStrata",
-    "url": "https://github.com/simplexai-labs/PolyStrata",
-    "description": "Run large AI models on your own PC: Qwen3.8-Flash-Next on Strata's engine, and GLM 5.3 Flash, DeepSeek V4 Flash, LFM2.5, Qwen3.6, Ornith 1.5, Gemma 4, Tiel Coder and MiniCPM-V on a second engine written for PolyStrata. One-click install for Windows and Linux, OpenAI/Anthropic API on localhost.",
-    "topic": "local-llm",
-    "license": "MIT",
-    "language": "C++",
-    "stars": 3147,
-    "createdAt": "2026-10-06T21:09:40Z",
-    "pushedAt": "2026-11-30T13:17:54Z",
-    "gainedSinceLastRun": 39,
-    "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-25",
+    "fullName": "FlashML-org/FreeVideo",
+    "url": "https://github.com/FlashML-org/FreeVideo",
+    "description": "Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM, and adapts its acceleration path to your hardware.",
+    "topic": "video-generation",
+    "license": "Apache-2.0",
+    "language": "Python",
+    "stars": 6677,
+    "createdAt": "2026-09-13T21:25:08Z",
+    "pushedAt": "2026-11-14T20:56:53Z",
+    "gainedSinceLastRun": 40,
+    "firstSeen": "2026-11-15",
+    "lastSeen": "2026-12-26",
     "status": "needs-review"
   },
   {
@@ -2607,21 +2682,6 @@
     "gainedSinceLastRun": 38,
     "firstSeen": "2026-12-16",
     "lastSeen": "2026-12-16",
-    "status": "needs-review"
-  },
-  {
-    "fullName": "flyhero/antumi",
-    "url": "https://github.com/flyhero/antumi",
-    "description": "多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.",
-    "topic": "ai-agents",
-    "license": "AGPL-3.0",
-    "language": "TypeScript",
-    "stars": 1371,
-    "createdAt": "2026-09-25T08:18:28Z",
-    "pushedAt": "2026-12-19T08:52:07Z",
-    "gainedSinceLastRun": 36,
-    "firstSeen": "2026-12-19",
-    "lastSeen": "2026-12-22",
     "status": "needs-review"
   },
   {
@@ -2760,21 +2820,6 @@
     "status": "needs-review"
   },
   {
-    "fullName": "remsky/Kokoro-FastAPI",
-    "url": "https://github.com/remsky/Kokoro-FastAPI",
-    "description": "Dockerized OpenAI-compatible wrapper for Kokoro-82M text-to-speech w/multiplatform CPU, AMD, NVIDIA GPU PyTorch; multi-speaker, clone-tuning, caption timestamps, SSML, websockets, optional readalong web UI",
-    "topic": "text-to-speech",
-    "license": "Apache-2.0",
-    "language": "Python",
-    "stars": 5742,
-    "createdAt": "2024-12-30T11:53:42Z",
-    "pushedAt": "2026-11-18T20:17:05Z",
-    "gainedSinceLastRun": 32,
-    "firstSeen": "2026-11-19",
-    "lastSeen": "2026-11-27",
-    "status": "needs-review"
-  },
-  {
     "fullName": "turboderp-org/exllamav3",
     "url": "https://github.com/turboderp-org/exllamav3",
     "description": "An optimized quantization and inference library for running LLMs locally on modern consumer-class GPUs ",
@@ -2787,6 +2832,36 @@
     "gainedSinceLastRun": 32,
     "firstSeen": "2026-12-19",
     "lastSeen": "2026-12-25",
+    "status": "needs-review"
+  },
+  {
+    "fullName": "ThinkFlowLab/OpenDirector",
+    "url": "https://github.com/ThinkFlowLab/OpenDirector",
+    "description": "Build an easy-to-use workflow for the next generation of video creation with agent",
+    "topic": "video-generation",
+    "license": "Apache-2.0",
+    "language": "Python",
+    "stars": 1258,
+    "createdAt": "2026-10-26T12:41:27Z",
+    "pushedAt": "2026-12-19T08:46:27Z",
+    "gainedSinceLastRun": 32,
+    "firstSeen": "2026-12-19",
+    "lastSeen": "2026-12-26",
+    "status": "needs-review"
+  },
+  {
+    "fullName": "OnlyTerp/TerpPilot",
+    "url": "https://github.com/OnlyTerp/TerpPilot",
+    "description": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
+    "topic": "local-llm",
+    "license": "Apache-2.0",
+    "language": "Python",
+    "stars": 384,
+    "createdAt": "2026-12-22T22:08:04Z",
+    "pushedAt": "2026-12-26T09:46:39Z",
+    "gainedSinceLastRun": 32,
+    "firstSeen": "2026-12-26",
+    "lastSeen": "2026-12-26",
     "status": "needs-review"
   },
   {
@@ -2820,21 +2895,6 @@
     "status": "needs-review"
   },
   {
-    "fullName": "promptfoo/promptfoo",
-    "url": "https://github.com/promptfoo/promptfoo",
-    "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration.  Used by OpenAI and Anthropic.",
-    "topic": "rag",
-    "license": "MIT",
-    "language": "TypeScript",
-    "stars": 28645,
-    "createdAt": "2023-04-28T15:48:49Z",
-    "pushedAt": "2026-12-17T09:31:26Z",
-    "gainedSinceLastRun": 29,
-    "firstSeen": "2026-12-17",
-    "lastSeen": "2026-12-20",
-    "status": "needs-review"
-  },
-  {
     "fullName": "EverMind-AI/EverOS",
     "url": "https://github.com/EverMind-AI/EverOS",
     "description": "One portable memory layer for every AI agent: local-first, Markdown-native, user-owned, and self-evolving across apps, tools, and workflows.",
@@ -2850,6 +2910,21 @@
     "status": "needs-review"
   },
   {
+    "fullName": "simplexai-labs/PolyStrata",
+    "url": "https://github.com/simplexai-labs/PolyStrata",
+    "description": "Run large AI models on your own PC: Qwen3.8-Flash-Next on Strata's engine, and GLM 5.3 Flash, DeepSeek V4 Flash, LFM2.5, Qwen3.6, Ornith 1.5, Gemma 4, Tiel Coder and MiniCPM-V on a second engine written for PolyStrata. One-click install for Windows and Linux, OpenAI/Anthropic API on localhost.",
+    "topic": "local-llm",
+    "license": "MIT",
+    "language": "C++",
+    "stars": 3176,
+    "createdAt": "2026-10-06T21:09:40Z",
+    "pushedAt": "2026-11-30T13:17:54Z",
+    "gainedSinceLastRun": 29,
+    "firstSeen": "2026-11-30",
+    "lastSeen": "2026-12-26",
+    "status": "needs-review"
+  },
+  {
     "fullName": "leepokai/Codync",
     "url": "https://github.com/leepokai/Codync",
     "description": "Open source Grok Bot alternative, Bring your own agent and subscription: message Claude Code, Codex, Gemini CLI, Cursor, Copilot and 40+ AI agents as bots on your own computer, from iPhone, Mac, Windows, Linux or terminal. Agent-agnostic and free. Also a Muse and Dots alternative. Built in Rust.",
@@ -2862,6 +2937,21 @@
     "gainedSinceLastRun": 29,
     "firstSeen": "2026-12-17",
     "lastSeen": "2026-12-20",
+    "status": "needs-review"
+  },
+  {
+    "fullName": "infinitary-labs/infinitary-apps",
+    "url": "https://github.com/infinitary-labs/infinitary-apps",
+    "description": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
+    "topic": "ai-agents",
+    "license": "MIT",
+    "language": "TypeScript",
+    "stars": 1919,
+    "createdAt": "2026-11-19T16:28:22Z",
+    "pushedAt": "2026-12-17T09:38:30Z",
+    "gainedSinceLastRun": 29,
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-26",
     "status": "needs-review"
   },
   {
@@ -2907,96 +2997,6 @@
     "gainedSinceLastRun": 29,
     "firstSeen": "2026-12-20",
     "lastSeen": "2026-12-20",
-    "status": "needs-review"
-  },
-  {
-    "fullName": "yzsind/wodenbase",
-    "url": "https://github.com/yzsind/wodenbase",
-    "description": "A high-performance MySQL-compatible database for HTAP and AI agents  Mixed transactional and analytical workloads, with native AI retrieval.",
-    "topic": "rag",
-    "license": "Apache-2.0",
-    "language": "Rust",
-    "stars": 454,
-    "createdAt": "2026-11-16T22:52:44Z",
-    "pushedAt": "2026-12-16T14:01:43Z",
-    "gainedSinceLastRun": 29,
-    "firstSeen": "2026-12-16",
-    "lastSeen": "2026-12-17",
-    "status": "needs-review"
-  },
-  {
-    "fullName": "NVIDIA/skills",
-    "url": "https://github.com/NVIDIA/skills",
-    "description": "Agent Skills and plugins for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG workflows end to end.",
-    "topic": "rag",
-    "license": "Apache-2.0",
-    "language": "Python",
-    "stars": 4457,
-    "createdAt": "2026-02-25T21:54:05Z",
-    "pushedAt": "2026-12-03T00:13:46Z",
-    "gainedSinceLastRun": 28,
-    "firstSeen": "2026-12-03",
-    "lastSeen": "2026-12-14",
-    "status": "needs-review"
-  },
-  {
-    "fullName": "henjicc/say-it",
-    "url": "https://github.com/henjicc/say-it",
-    "description": "开源免费 AI 语音工具：本地离线/在线听写润色、悬浮球、选区改写、看屏助手与字幕校对 | Free open-source AI voice tool for offline/cloud dictation, polishing, voice rewrite, screen assistant & subtitles",
-    "topic": "local-llm",
-    "license": "GPL-3.0",
-    "language": "Rust",
-    "stars": 655,
-    "createdAt": "2026-07-01T15:30:22Z",
-    "pushedAt": "2026-12-22T07:08:33Z",
-    "gainedSinceLastRun": 28,
-    "firstSeen": "2026-12-22",
-    "lastSeen": "2026-12-24",
-    "status": "needs-review"
-  },
-  {
-    "fullName": "vllm-project/vllm-omni",
-    "url": "https://github.com/vllm-project/vllm-omni",
-    "description": "A framework for efficient model inference with omni-modality models",
-    "topic": "video-generation",
-    "license": "Apache-2.0",
-    "language": "Python",
-    "stars": 8573,
-    "createdAt": "2025-09-11T00:34:43Z",
-    "pushedAt": "2026-12-21T10:20:04Z",
-    "gainedSinceLastRun": 26,
-    "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-25",
-    "status": "needs-review"
-  },
-  {
-    "fullName": "razzant/ouroboros",
-    "url": "https://github.com/razzant/ouroboros",
-    "description": "Ouroboros — self-creating AI agent. Born Feb 16, 2026.",
-    "topic": "local-llm",
-    "license": "MIT",
-    "language": "Python",
-    "stars": 1844,
-    "createdAt": "2026-02-11T22:02:13Z",
-    "pushedAt": "2026-12-25T10:21:22Z",
-    "gainedSinceLastRun": 25,
-    "firstSeen": "2026-12-25",
-    "lastSeen": "2026-12-25",
-    "status": "needs-review"
-  },
-  {
-    "fullName": "leejet/stable-diffusion.cpp",
-    "url": "https://github.com/leejet/stable-diffusion.cpp",
-    "description": "Fast diffusion model inference in pure C/C++, on any GPU, even with 4 GB VRAM or less. SD, FLUX, Wan, Qwen-Image, Z-Image, MiniMax-H3 and more.",
-    "topic": "stable-diffusion",
-    "license": "MIT",
-    "language": "C++",
-    "stars": 8475,
-    "createdAt": "2023-08-13T07:36:51Z",
-    "pushedAt": "2026-12-24T20:29:23Z",
-    "gainedSinceLastRun": 24,
-    "firstSeen": "2026-12-25",
-    "lastSeen": "2026-12-25",
     "status": "needs-review"
   }
 ]

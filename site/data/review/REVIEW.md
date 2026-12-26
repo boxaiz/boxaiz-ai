@@ -1,6 +1,6 @@
 # قائمة المراجعة — BOXAIZ AI
 
-آخر تحديث: 2026-12-25 10:21 UTC
+آخر تحديث: 2026-12-26 09:49 UTC
 
 لا يُنشر أي عنصر من هذه القائمة آلياً. للنشر: أضفه إلى `site/src/data/catalog/` بعد التحقق من مصدره الرسمي. للرفض: أضفه إلى `site/data/review/rejected.json`.
 
@@ -39,30 +39,30 @@
 ## مشاريع مرشحة (200) — أعلى 25
 
 - [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) ★36436 (+17317) · GPL-3.0 · Rust — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
-- [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) ★23731 (+5273) · Apache-2.0 · Python — Autonomous Hacking Agent for Red Team
+- [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) ★18767 (+6656) · MIT · Python — Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
 - [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) ★66268 (+3809) · AGPL-3.0 · Dart — dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
 - [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) ★83168 (+3066) · MIT · Python — Learn AI Engineering! Learn it. Build it. Ship it for others.
-- [stablyai/orca](https://github.com/stablyai/orca) ★212412 (+2931) · MIT · TypeScript — Orca lets you run a fleet of coding agents (e.g. Claude Code, Codex) with your own subscription. Available on desktop, mobile and remote runtime.
-- [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) ★6289 (+2908) · MIT · HTML — Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.
 - [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) ★53115 (+2645) · MIT · Python — 3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) ★5045 (+2382) · MIT · Rust — Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.
 - [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) ★77411 (+2313) · MIT · Python — LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
 - [wangzan101/Mika](https://github.com/wangzan101/Mika) ★11596 (+2040) · Apache-2.0 · Kotlin — An on-device AI agent for Android that operates apps and the web to get things done for you.
-- [future-agi/omega](https://github.com/future-agi/omega) ★5095 (+1865) · Apache-2.0 · TypeScript — Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)
+- [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) ★133704 (+1840) · MIT · JavaScript — Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
 - [microsoft/FreeHand](https://github.com/microsoft/FreeHand) ★14296 (+1801) · MIT · Python — The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.
+- [stablyai/orca](https://github.com/stablyai/orca) ★214201 (+1789) · MIT · TypeScript — Orca lets you run a fleet of coding agents (e.g. Claude Code, Codex) with your own subscription. Available on desktop, mobile and remote runtime.
 - [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) ★14624 (+1763) · Apache-2.0 · Python — The open-source agent for CI/CD reliability.
-- [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) ★131864 (+1721) · MIT · JavaScript — Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
 - [m-bain/whisperX](https://github.com/m-bain/whisperX) ★27147 (+1558) · BSD-2-Clause · Python — WhisperX:  Automatic Speech Recognition with Word-level Timestamps (& Diarization)
 - [ahmedkhaleel2004/gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram) ★20630 (+1461) · MIT · TypeScript — Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos. Replace 'hub' with 'diagram' in any GitHub URL.
 - [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) ★39984 (+1399) · MIT · Python — "Vibe-Trading: Your Personal Trading Agent"
+- [doorlessai/stickman-video-director](https://github.com/doorlessai/stickman-video-director) ★14155 (+1212) · MIT · Python — AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).
 - [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) ★5822 (+1112) · MIT · JavaScript — 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code
-- [future-agi/future-agi](https://github.com/future-agi/future-agi) ★5166 (+1058) · Apache-2.0 · Python — Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.
 - [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) ★96253 (+1031) · MIT · TypeScript — 🙌 OpenHands: AI-Driven Development
 - [heardlabs/heard](https://github.com/heardlabs/heard) ★2279 (+1028) · Apache-2.0 · Python — Open-source (Apache 2.0) voice tool for Claude Code and Codex on macOS that reads your coding agent's progress aloud as spoken notifications. The voice runs locally with Kokoro, no account needed, or bring your own ElevenLabs or Speechify key. Hear a short spoken summary when your agent finishes, fails or needs approval.
+- [future-agi/omega](https://github.com/future-agi/omega) ★6084 (+989) · Apache-2.0 · TypeScript — Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)
 - [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) ★10376 (+970) · MIT · JavaScript — Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.
+- [future-agi/future-agi](https://github.com/future-agi/future-agi) ★6072 (+906) · Apache-2.0 · Python — Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.
 - [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm) ★3611 (+840) · MIT · Python — Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.
-- [scenario-labs/skills](https://github.com/scenario-labs/skills) ★5985 (+825) · MIT · Python — Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.
 - [yungSNAT/reformed-agent](https://github.com/yungSNAT/reformed-agent) ★1118 (+768) · MIT · Rust — Reformed Agent: a Rust port of Hermes Agent that runs without Python or Node.js.
+- [secfoo-com/secfoo](https://github.com/secfoo-com/secfoo) ★1115 (+753) · MIT · Python — The open-source cybersecurity digital worker: an AI security engineer for developers, citizen developers and security teams. Design review, threat modeling, SAST, SCA and secret scanning through Claude Code, Copilot, Codex, Cursor, Gemini or your own LLM key. Catches flaws at design time; learns from common mistakes. SARIF for CI.
 
 ## أدوات مرشحة بحاجة للتحقق (467) — أحدث 25
 
@@ -94,6 +94,9 @@
 
 ## آخر التشغيلات
 
+- 2026-12-26 09:49 · discover-repos · نجح · {"added":125,"candidates":200}
+- 2026-12-26 09:49 · fetch-releases · نجح · {"added":5,"total":135}
+- 2026-12-26 09:49 · refresh-github · نجح · {"updated":20,"total":20}
 - 2026-12-25 10:21 · discover-repos · نجح · {"added":129,"candidates":200}
 - 2026-12-25 10:21 · fetch-releases · نجح · {"added":6,"total":135}
 - 2026-12-25 10:21 · refresh-github · نجح · {"updated":20,"total":20}
@@ -103,6 +106,3 @@
 - 2026-12-23 09:53 · discover-repos · نجح · {"added":135,"candidates":200}
 - 2026-12-23 09:52 · fetch-releases · نجح · {"added":5,"total":133}
 - 2026-12-23 09:52 · refresh-github · نجح · {"updated":20,"total":20}
-- 2026-12-22 10:04 · discover-repos · نجح · {"added":139,"candidates":200}
-- 2026-12-22 10:03 · fetch-releases · نجح · {"added":5,"total":133}
-- 2026-12-22 10:03 · refresh-github · نجح · {"updated":20,"total":20}
