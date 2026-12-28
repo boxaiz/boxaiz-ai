@@ -264,8 +264,11 @@
     ],
     "verifiedAt": "2026-11-14",
     "addedAt": "2026-11-14",
-    "status": "verified",
-    "review": null,
+    "status": "needs-verification",
+    "review": {
+      "reason": "تغيّر نص صفحة الأسعار الرسمية في 2026-12-28.",
+      "since": "2026-12-28"
+    },
     "cover": "/media/tools/cline-cover.webp?v=2ac9f172",
     "arabicNote": null
   },
@@ -357,8 +360,11 @@
     ],
     "verifiedAt": "2026-11-14",
     "addedAt": "2026-11-14",
-    "status": "verified",
-    "review": null,
+    "status": "needs-verification",
+    "review": {
+      "reason": "تغيّر نص صفحة الأسعار الرسمية في 2026-12-28.",
+      "since": "2026-12-28"
+    },
     "cover": "/media/tools/chatgpt-cover.webp?v=a285edbe",
     "arabicNote": "العربية ضمن اللغات المدعومة في واجهة ChatGPT ومحادثاته."
   },
@@ -669,8 +675,11 @@
     ],
     "verifiedAt": "2026-11-14",
     "addedAt": "2026-11-14",
-    "status": "verified",
-    "review": null,
+    "status": "needs-verification",
+    "review": {
+      "reason": "تغيّر نص صفحة الأسعار الرسمية في 2026-12-28.",
+      "since": "2026-12-28"
+    },
     "cover": "/media/tools/krea-cover.webp?v=b47af484",
     "arabicNote": null
   },

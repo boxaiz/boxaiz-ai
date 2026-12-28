@@ -1,18 +1,21 @@
 # قائمة المراجعة — BOXAIZ AI
 
-آخر تحديث: 2026-12-27 10:09 UTC
+آخر تحديث: 2026-12-28 11:20 UTC
 
 لا يُنشر أي عنصر من هذه القائمة آلياً. للنشر: أضفه إلى `site/src/data/catalog/` بعد التحقق من مصدره الرسمي. للرفض: أضفه إلى `site/data/review/rejected.json`.
 
-## أدوات بحاجة لإعادة التحقق (5)
+## أدوات بحاجة لإعادة التحقق (8)
 
+- **Cline** — تغيّر نص صفحة الأسعار الرسمية في 2026-12-28.
+- **ChatGPT** — تغيّر نص صفحة الأسعار الرسمية في 2026-12-28.
 - **Claude** — تغيّر نص صفحة الأسعار الرسمية في 2026-12-21.
 - **ElevenLabs** — تغيّر نص صفحة الأسعار الرسمية في 2026-12-07.
+- **Krea** — تغيّر نص صفحة الأسعار الرسمية في 2026-12-28.
 - **Lovable** — تغيّر نص صفحة الأسعار الرسمية في 2026-12-07.
 - **Zapier** — تغيّر نص صفحة الأسعار الرسمية في 2026-12-14.
 - **Packify** — تغيّر نص صفحة الأسعار الرسمية في 2026-12-21.
 
-## تغيّرات في صفحات الأسعار (6)
+## تغيّرات في صفحات الأسعار (11)
 
 - **elevenlabs** https://elevenlabs.io/languages (2026-12-07)
   - أُضيف: ElevenLabs Text to Speech is free to start. The free plan includes 10,000 credits per month (around 10 minutes of audio), access to premade voices, and the API. | The ElevenLabs free plan includes 10,000 credits per month, which is enough to generate roughly 10 minutes of audio. You also get access to: | The free plan gives you 10,000 credits per month, enough for daily practice sessions, and ElevenReader lets you import articles and books to listen to on the go.
@@ -32,6 +35,21 @@
 - **packify** https://www.packify.ai/pricing (2026-12-21)
   - أُضيف: —
   - حُذف: New and existing subscribers get 50% off the first billing period of each subscription purchase or paid plan change during the sale. Upgrades, downgrades, and switches between monthly and yearly billing all qualify. You can use the offer more than once. Payment must be completed during the sale. Automatic renewals are excluded.
+- **cline** https://cline.bot/pricing (2026-12-28)
+  - أُضيف: Cline started in June 2024 as a hackathon project. Since then, it has grown into an open-source agent used and loved by millions of developers. We are forever proud and grateful for all our community and contributors that got us there today. Today, we are joining a larger platform at Replit, to continue our mission to enable anyone to build with AI. | For users of Cline provider and ClinePass, your subscription will not auto-renew next month. Your existing Cline Credits and ClinePass subscriptions are still available to use in the next 30 days, until Jan 15, 2027. | under your user dashboard for refund policy. We will also provide 1 month free Replit Core coupon for ClinePass users to continue your agentic coding journey on Replit!
+  - حُذف: No! Cline is open source and supports providers like Anthropic, Gemini, OpenAI, OpenRouter, AWS Bedrock, GCP Vertex, Groq, Cerebras, Vercel AI Gateway, DeepSeek, and many more. You&#x27;re never locked into our platform or pricing. Switch providers or self-host anytime.
+- **chatgpt** https://chatgpt.com/pricing (2026-12-28)
+  - أُضيف: Go, Free, and Plus plans are designed to be used by individuals. Business and Enterprise are for businesses. Each Business workspace supports 1–200 seats. Please | Up to $500 in monthly API credits to build your own apps and agents.****
+  - حُذف: Go, Free, and Plus plans are designed to be used by individuals. Business and Enterprise are for businesses. Business plans are available starting at 2 users. Please | Plan: Free, Feature: GPT Instant input maximum***, ~12 pages of text | Plan: Free, Feature: GPT Instant total context window, 27K
+- **elevenlabs** https://elevenlabs.io/pricing (2026-12-28)
+  - أُضيف: Dubbing is billed per source minute for each target language. In the app, automatic dubbing uses 2,000 credits per minute with a watermark or 3,000 without. Dubbing in ElevenCreative uses 5,000 or 10,000, and Dubbing v2.5 / v2 uses 13,500. Enterprise pricing is custom. | Every plan from Free to Business includes 11 Full seats, yours among them, plus 20 Basic seats, so pick the plan by credits: add up the credit costs of the products you use and pick the plan that covers it. Teams that need more than 11 Full seats need Enterprise, which also offers custom terms and volume discounts. | is custom. Credits are shared across all products. Every plan except Enterprise includes 11 Full seats, yours among them, plus 20 Basic seats. Teams that need more than 11 Full seats need Enterprise. First-month offers (Starter $1, Creator $11) can be used once.
+  - حُذف: Dubbing is billed per source minute for each target language. In the app, automatic dubbing uses 2,000 credits per minute with a watermark or 3,000 without. Dubbing in ElevenCreative uses 5,000 or 10,000, and Dubbing v2 uses 13,500. Enterprise pricing is custom. | Starter to Pro include 1 Full seat plus 20 Basic seats. Scale ($299 per month, 1,800,000 credits) includes 3 seats, and Business ($990, 6,000,000 credits) includes 10. Add up the credit costs of the products you use and pick the plan that covers it. Enterprise offers custom terms and volume discounts. | is custom. Credits are shared across all products. Free to Pro include 1 Full seat, Scale 3 seats and Business 10, and every plan adds 20 Basic seats. First-month offers (Starter $1, Creator $11) can be used once.
+- **krea** https://www.krea.ai/pricing (2026-12-28)
+  - أُضيف: 10 free | 5 free | A 5-second 720p Seedance 2.5 video with no video reference uses about 856 compute units. At each plan's list price, that works out to about:
+  - حُذف: Credits are added instantly after purchase and expire after 90 days. | Workspaces share a pool of compute units that can be allocated across all members. Business plans offer flexible packs from 20k to 1.5M units per month at discounted rates. Enterprise plans have custom packages with volume discounts. You can monitor usage per member and set individual limits in Business plans.
+- **zapier** https://zapier.com/pricing (2026-12-28)
+  - أُضيف: —
+  - حُذف: free 14-day trial
 
 ## تغيّرات في المشاريع المنشورة (0)
 
@@ -42,27 +60,27 @@
 - [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) ★18767 (+6656) · MIT · Python — Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
 - [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) ★66268 (+3809) · AGPL-3.0 · Dart — dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
 - [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) ★83168 (+3066) · MIT · Python — Learn AI Engineering! Learn it. Build it. Ship it for others.
+- [stablyai/orca](https://github.com/stablyai/orca) ★218812 (+2829) · MIT · TypeScript — Orca lets you run a fleet of coding agents (e.g. Claude Code, Codex) with your own subscription. Available on desktop, mobile and remote runtime.
+- [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) ★26739 (+2651) · Apache-2.0 · Python — Autonomous Hacking Agent for Red Team
 - [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) ★53115 (+2645) · MIT · Python — 3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) ★5045 (+2382) · MIT · Rust — Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.
 - [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) ★77411 (+2313) · MIT · Python — LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
 - [wangzan101/Mika](https://github.com/wangzan101/Mika) ★11596 (+2040) · Apache-2.0 · Kotlin — An on-device AI agent for Android that operates apps and the web to get things done for you.
 - [microsoft/FreeHand](https://github.com/microsoft/FreeHand) ★14296 (+1801) · MIT · Python — The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.
-- [stablyai/orca](https://github.com/stablyai/orca) ★215983 (+1782) · MIT · TypeScript — Orca lets you run a fleet of coding agents (e.g. Claude Code, Codex) with your own subscription. Available on desktop, mobile and remote runtime.
 - [Dpro-at/Girru](https://github.com/Dpro-at/Girru) ★3077 (+1764) · MIT · TypeScript — Open-source AI Bot — run local or remote LLMs with privacy-first design and zero setup required.
 - [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) ★14624 (+1763) · Apache-2.0 · Python — The open-source agent for CI/CD reliability.
 - [m-bain/whisperX](https://github.com/m-bain/whisperX) ★27147 (+1558) · BSD-2-Clause · Python — WhisperX:  Automatic Speech Recognition with Word-level Timestamps (& Diarization)
+- [HBAI-Ltd/Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app) ★25582 (+1504) · MIT · TypeScript — 短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible, with a canvas-based approach similar to LibTV and TapNow.
+- [KKKKhazix/AIHOT](https://github.com/KKKKhazix/AIHOT) ★12649 (+1475) · MIT · TypeScript — 一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。
 - [ahmedkhaleel2004/gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram) ★20630 (+1461) · MIT · TypeScript — Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos. Replace 'hub' with 'diagram' in any GitHub URL.
 - [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) ★39984 (+1399) · MIT · Python — "Vibe-Trading: Your Personal Trading Agent"
-- [doorlessai/stickman-video-director](https://github.com/doorlessai/stickman-video-director) ★14155 (+1212) · MIT · Python — AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).
 - [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) ★5822 (+1112) · MIT · JavaScript — 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code
 - [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) ★96253 (+1031) · MIT · TypeScript — 🙌 OpenHands: AI-Driven Development
 - [heardlabs/heard](https://github.com/heardlabs/heard) ★2279 (+1028) · Apache-2.0 · Python — Open-source (Apache 2.0) voice tool for Claude Code and Codex on macOS that reads your coding agent's progress aloud as spoken notifications. The voice runs locally with Kokoro, no account needed, or bring your own ElevenLabs or Speechify key. Hear a short spoken summary when your agent finishes, fails or needs approval.
 - [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) ★10376 (+970) · MIT · JavaScript — Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.
+- [doorlessai/stickman-video-director](https://github.com/doorlessai/stickman-video-director) ★15046 (+891) · MIT · Python — AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).
 - [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm) ★3611 (+840) · MIT · Python — Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.
 - [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) ★1781 (+826) · MIT · Rust — Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.
-- [yungSNAT/reformed-agent](https://github.com/yungSNAT/reformed-agent) ★1118 (+768) · MIT · Rust — Reformed Agent: a Rust port of Hermes Agent that runs without Python or Node.js.
-- [secfoo-com/secfoo](https://github.com/secfoo-com/secfoo) ★1115 (+753) · MIT · Python — The open-source cybersecurity digital worker: an AI security engineer for developers, citizen developers and security teams. Design review, threat modeling, SAST, SCA and secret scanning through Claude Code, Copilot, Codex, Cursor, Gemini or your own LLM key. Catches flaws at design time; learns from common mistakes. SARIF for CI.
-- [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) ★82292 (+724) · MIT · Jupyter Notebook — 18 Lessons to Get Started Building AI Agents
 
 ## أدوات مرشحة بحاجة للتحقق (467) — أحدث 25
 
@@ -94,15 +112,21 @@
 
 ## آخر التشغيلات
 
+- 2026-12-28 11:20 · fetch-images · بأخطاء · {"saved":0,"kept":32,"toolsWithoutLogo":["gemini","lovable","zapier"]}
+  - gemini: fetch failed
+  - lovable: HTTP 403 https://lovable.dev/
+  - zapier logo: could not decode icon https://zapier.com/favicon.ico
+  - packify cover: not an allowed image type (application/octet-stream) https://cdn.packify.ai/seo/6d7ddae3-e737-4956-8af6-2e6409f9cbaa.webp
+- 2026-12-28 11:19 · discover-tools · نجح · {"added":0,"candidates":467}
+- 2026-12-28 11:19 · watch-pricing · نجح · {"checked":19,"pending":1,"changed":5,"blocked":1,"noFigures":10}
+  - gemini: possible pricing change on https://gemini.google/subscriptions/, will confirm next run
+  - deepl: HTTP 403 https://support.deepl.com/hc/en-us/articles/360019925219-DeepL-Translator-languages (blocked, check manually)
+- 2026-12-28 11:17 · discover-repos · نجح · {"added":133,"candidates":200}
+- 2026-12-28 11:16 · fetch-releases · نجح · {"added":6,"total":136}
+- 2026-12-28 11:16 · refresh-github · نجح · {"updated":20,"total":20}
 - 2026-12-27 10:09 · discover-repos · نجح · {"added":137,"candidates":200}
 - 2026-12-27 10:09 · fetch-releases · نجح · {"added":5,"total":135}
 - 2026-12-27 10:09 · refresh-github · نجح · {"updated":20,"total":20}
 - 2026-12-26 09:49 · discover-repos · نجح · {"added":125,"candidates":200}
 - 2026-12-26 09:49 · fetch-releases · نجح · {"added":5,"total":135}
 - 2026-12-26 09:49 · refresh-github · نجح · {"updated":20,"total":20}
-- 2026-12-25 10:21 · discover-repos · نجح · {"added":129,"candidates":200}
-- 2026-12-25 10:21 · fetch-releases · نجح · {"added":6,"total":135}
-- 2026-12-25 10:21 · refresh-github · نجح · {"updated":20,"total":20}
-- 2026-12-24 10:12 · discover-repos · نجح · {"added":121,"candidates":200}
-- 2026-12-24 10:12 · fetch-releases · نجح · {"added":8,"total":135}
-- 2026-12-24 10:11 · refresh-github · نجح · {"updated":20,"total":20}

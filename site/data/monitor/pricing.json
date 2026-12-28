@@ -7,21 +7,20 @@
     "known": [
       "7ba8b5b1c5dc986b"
     ],
-    "at": "2026-12-21T10:26:30.802Z"
+    "at": "2026-12-28T11:17:03.659Z"
   },
   "https://cline.bot/pricing": {
-    "hash": "587fda89b60b52d8",
+    "hash": "ac424c78e921b9b4",
     "lines": [
-      "No! Cline is open source and supports providers like Anthropic, Gemini, OpenAI, OpenRouter, AWS Bedrock, GCP Vertex, Groq, Cerebras, Vercel AI Gateway, DeepSeek, and many more. You&#x27;re never locked into our platform or pricing. Switch providers or self-host anytime."
+      "Cline started in June 2024 as a hackathon project. Since then, it has grown into an open-source agent used and loved by millions of developers. We are forever proud and grateful for all our community and contributors that got us there today. Today, we are joining a larger platform at Replit, to continue our mission to enable anyone to build with AI.",
+      "For users of Cline provider and ClinePass, your subscription will not auto-renew next month. Your existing Cline Credits and ClinePass subscriptions are still available to use in the next 30 days, until Jan 15, 2027.",
+      "under your user dashboard for refund policy. We will also provide 1 month free Replit Core coupon for ClinePass users to continue your agentic coding journey on Replit!"
     ],
     "known": [
-      "587fda89b60b52d8"
-    ],
-    "at": "2026-12-14T19:00:20.632Z",
-    "pending": [
+      "587fda89b60b52d8",
       "ac424c78e921b9b4"
     ],
-    "pendingAt": "2026-12-21T10:26:30.802Z"
+    "at": "2026-12-28T11:17:03.659Z"
   },
   "https://n8n.io/pricing/": {
     "hash": "11fd8bf3b2ba97cb",
@@ -53,74 +52,21 @@
     "known": [
       "11fd8bf3b2ba97cb"
     ],
-    "at": "2026-12-21T10:26:30.802Z"
+    "at": "2026-12-28T11:17:03.659Z"
   },
   "https://chatgpt.com/pricing": {
-    "hash": "d50ece8ffe97f155",
+    "hash": "c0a8ed0392ec3f26",
     "lines": [
       ", a free plan for verified U.S. K–12 educators through June 2027, and",
       "All data is encrypted in transit (TLS 1.2). Data at rest is encrypted at rest (AES-256), and strict access controls are used to limit who can access data. Our security team has an on-call rotation that has 24/7/365 coverage and is paged in case of any potential security incident. We offer a",
-      "Go, Free, and Plus plans are designed to be used by individuals. Business and Enterprise are for businesses. Business plans are available starting at 2 users. Please",
-      "Plan: Free, Feature: GPT Instant input maximum***, ~12 pages of text",
-      "Plan: Free, Feature: GPT Instant total context window, 27K",
-      "Plan: Free, Feature: GPT-5 Thinking Mini, Yes",
-      "Plan: Free, Feature: GPT-5.6 Luna, No",
-      "Plan: Free, Feature: GPT-5.6 Sol Pro, No",
-      "Plan: Free, Feature: GPT-5.6 Sol, No",
-      "Plan: Free, Feature: GPT-5.6 Terra, Limited access in Work and Codex on desktop",
-      "Plan: Free, Feature: GPT-6 Astra, No",
-      "Plan: Free, Feature: GPT-6 Luna, Yes",
-      "Plan: Free, Feature: GPT-6 Sol, No",
-      "Plan: Free, Feature: GPT-6.1 Sol, No",
-      "Plan: Go, Feature: GPT Instant input maximum***, ~40 pages of text",
-      "Plan: Go, Feature: GPT Instant total context window, 54K",
-      "Plan: Go, Feature: GPT Reasoning input maximum***, ~320 pages of text",
-      "Plan: Go, Feature: GPT Reasoning total context window, 256K",
-      "Plan: Go, Feature: GPT-5 Thinking Mini, Yes",
-      "Plan: Go, Feature: GPT-5.6 Luna, No",
-      "Plan: Go, Feature: GPT-5.6 Sol Pro, No",
-      "Plan: Go, Feature: GPT-5.6 Sol, No",
-      "Plan: Go, Feature: GPT-5.6 Terra, Limited access in Work and Codex on desktop",
-      "Plan: Go, Feature: GPT-6 Astra, No",
-      "Plan: Go, Feature: GPT-6 Luna, Yes",
-      "Plan: Go, Feature: GPT-6 Sol, No",
-      "Plan: Go, Feature: GPT-6.1 Sol, No",
-      "Plan: Plus, Feature: GPT Instant input maximum***, ~40 pages of text",
-      "Plan: Plus, Feature: GPT Instant total context window, 54K",
-      "Plan: Plus, Feature: GPT Reasoning input maximum***, ~320 pages of text",
-      "Plan: Plus, Feature: GPT Reasoning total context window, 256K",
-      "Plan: Plus, Feature: GPT-5 Thinking Mini, Expanded",
-      "Plan: Plus, Feature: GPT-5.6 Luna, Yes",
-      "Plan: Plus, Feature: GPT-5.6 Sol Pro, No",
-      "Plan: Plus, Feature: GPT-5.6 Sol, Yes",
-      "Plan: Plus, Feature: GPT-5.6 Terra, Yes",
-      "Plan: Plus, Feature: GPT-6 Astra, Yes",
-      "Plan: Plus, Feature: GPT-6 Luna, Yes",
-      "Plan: Plus, Feature: GPT-6 Sol, Yes",
-      "Plan: Plus, Feature: GPT-6.1 Sol, Yes",
-      "Plan: Pro, Feature: GPT Instant input maximum***, ~250 pages of text",
-      "Plan: Pro, Feature: GPT Instant total context window, 128K",
-      "Plan: Pro, Feature: GPT Reasoning input maximum***, ~680 pages of text",
-      "Plan: Pro, Feature: GPT Reasoning total context window, 400K",
-      "Plan: Pro, Feature: GPT-5 Thinking Mini, Unlimited*",
-      "Plan: Pro, Feature: GPT-5.6 Luna, Unlimited*",
-      "Plan: Pro, Feature: GPT-5.6 Sol Pro, Yes",
-      "Plan: Pro, Feature: GPT-5.6 Sol, Unlimited*",
-      "Plan: Pro, Feature: GPT-5.6 Terra, Unlimited*",
-      "Plan: Pro, Feature: GPT-6 Astra, Expanded",
-      "Plan: Pro, Feature: GPT-6 Luna, Expanded",
-      "Plan: Pro, Feature: GPT-6 Sol, Expanded",
-      "Plan: Pro, Feature: GPT-6.1 Sol, Expanded",
-      "Plan: Pro, Feature: Monthly API credits, with Pro 100, with Pro 200, or with Pro 500.****"
+      "Go, Free, and Plus plans are designed to be used by individuals. Business and Enterprise are for businesses. Each Business workspace supports 1–200 seats. Please",
+      "Up to $500 in monthly API credits to build your own apps and agents.****"
     ],
     "known": [
-      "d50ece8ffe97f155"
-    ],
-    "at": "2026-11-30T13:27:59.489Z",
-    "pending": [
+      "d50ece8ffe97f155",
       "c0a8ed0392ec3f26"
     ],
-    "pendingAt": "2026-12-21T10:26:30.802Z"
+    "at": "2026-12-28T11:17:03.659Z"
   },
   "https://claude.com/pricing": {
     "hash": "4b5b71f9f77bc3c0",
@@ -156,7 +102,7 @@
       "674f3ead5ea9c9f3",
       "4b5b71f9f77bc3c0"
     ],
-    "at": "2026-12-21T10:26:30.802Z"
+    "at": "2026-12-28T11:17:03.659Z"
   },
   "https://www.deepl.com/en/pro": {
     "hash": "d9492b18970aec63",
@@ -175,7 +121,7 @@
       "d9492b18970aec63",
       "8dab1c99a797848a"
     ],
-    "at": "2026-12-21T10:26:30.802Z"
+    "at": "2026-12-28T11:17:03.659Z"
   },
   "https://suno.com/pricing": {
     "hash": "0d6e2f9d34ca7841",
@@ -194,10 +140,10 @@
       "dd2ec1147f2ff6b4",
       "0d6e2f9d34ca7841"
     ],
-    "at": "2026-12-21T10:26:30.802Z"
+    "at": "2026-12-28T11:17:03.659Z"
   },
   "https://elevenlabs.io/pricing": {
-    "hash": "0705f8d026549e49",
+    "hash": "075ed04b815d8185",
     "lines": [
       ", Free is $0 with 10,000 credits. Starter is $6 per month with 30,000 credits, Creator $22 with 121,000, Pro $99 with 600,000, Scale $299 with 1,800,000 credits, and Business $990 with 6,000,000 credits.",
       ", v3, and Multilingual v2 also cost 1 credit, while Turbo, Flash, and v3 Conversational models cost 0.5. In the web app, a single generation can run to 10,000 characters on Eleven v4 and 5,000 on other models.",
@@ -212,45 +158,66 @@
       "6M credits",
       "Credits are charged per generation and not per download. On the website, you’re able to get 2 free regenerations within 2 hours if the text, voice, and model stay the same. This does not apply to ElevenAPI or Enterprise workspaces.",
       "Credits reset each billing cycle, starting the day you subscribed. On paid plans, unused credits roll over for up to two months, up to 2x your quota (balance capped at 3x). Rollover ends if you downgrade or cancel and does not apply to Free. Pay-as-you-go top-ups are separate and expire 12 months after purchase. Your balance is on the subscription page.",
-      "Dubbing is billed per source minute for each target language. In the app, automatic dubbing uses 2,000 credits per minute with a watermark or 3,000 without. Dubbing in ElevenCreative uses 5,000 or 10,000, and Dubbing v2 uses 13,500. Enterprise pricing is custom.",
+      "Dubbing is billed per source minute for each target language. In the app, automatic dubbing uses 2,000 credits per minute with a watermark or 3,000 without. Dubbing in ElevenCreative uses 5,000 or 10,000, and Dubbing v2.5 / v2 uses 13,500. Enterprise pricing is custom.",
       "ElevenLabs offers annual billing with two months free. Annual prices are $60 (Starter), $220 (Creator), $990 (Pro), $2,990 (Scale), and $9,900 (Business), which is $5, $18.33, $82.50, $249.17, and $825 per month.",
+      "Every plan from Free to Business includes 11 Full seats, yours among them, plus 20 Basic seats, so pick the plan by credits: add up the credit costs of the products you use and pick the plan that covers it. Teams that need more than 11 Full seats need Enterprise, which also offers custom terms and volume discounts.",
       "Image & Video is included from Starter upward and uses shared credits. Free includes images only, up to 3 per day. Cost varies by model, resolution, and length and is shown before you generate. API use needs Pro or above.",
       "On the website, every model costs 1 credit per character. Through the",
-      "Starter to Pro include 1 Full seat plus 20 Basic seats. Scale ($299 per month, 1,800,000 credits) includes 3 seats, and Business ($990, 6,000,000 credits) includes 10. Add up the credit costs of the products you use and pick the plan that covers it. Enterprise offers custom terms and volume discounts.",
       "Then $22 per month",
       "Then $6 per month",
-      "is custom. Credits are shared across all products. Free to Pro include 1 Full seat, Scale 3 seats and Business 10, and every plan adds 20 Basic seats. First-month offers (Starter $1, Creator $11) can be used once.",
+      "is custom. Credits are shared across all products. Every plan except Enterprise includes 11 Full seats, yours among them, plus 20 Basic seats. Teams that need more than 11 Full seats need Enterprise. First-month offers (Starter $1, Creator $11) can be used once.",
       "uses 1 credit per character.",
       "uses about 900 per minute, and the exact cost varies by plan and is shown before you generate."
     ],
     "known": [
       "ad0fb1a76f76eba7",
-      "0705f8d026549e49"
-    ],
-    "at": "2026-12-14T19:00:20.632Z",
-    "pending": [
+      "0705f8d026549e49",
       "075ed04b815d8185"
     ],
-    "pendingAt": "2026-12-21T10:26:30.802Z"
+    "at": "2026-12-28T11:17:03.659Z"
   },
   "https://www.krea.ai/pricing": {
-    "hash": "c50ee5bcfd27b4ff",
+    "hash": "d9888b8d7785365c",
     "lines": [
+      "10 free",
+      "5 free",
+      "A 5-second 720p Seedance 2.5 video with no video reference uses about 856 compute units. At each plan's list price, that works out to about:",
+      "Basic: $1.54 per video billed monthly, or $0.90 billed yearly.",
+      "Basic: $9 per month billed monthly, or $5.25 per month billed yearly, with 5,000 compute units per month.",
+      "Business 1.5M: $2,850 per month billed monthly, or $2,280 per month billed yearly, with 1,500,000 compute units per month.",
+      "Business 160k: $400 per month billed monthly, or $320 per month billed yearly, with 160,000 compute units per month.",
+      "Business 1M: $2,000 per month billed monthly, or $1,600 per month billed yearly, with 1,000,000 compute units per month.",
+      "Business 20k: $50 per month billed monthly, or $40 per month billed yearly, with 20,000 compute units per month.",
+      "Business 240k: $576 per month billed monthly, or $460.80 per month billed yearly, with 240,000 compute units per month.",
+      "Business 400k: $920 per month billed monthly, or $736 per month billed yearly, with 400,000 compute units per month.",
+      "Business 40k: $100 per month billed monthly, or $80 per month billed yearly, with 40,000 compute units per month.",
+      "Business 500k: $1,100 per month billed monthly, or $880 per month billed yearly, with 500,000 compute units per month.",
+      "Business 750k: $1,575 per month billed monthly, or $1,260 per month billed yearly, with 750,000 compute units per month.",
+      "Business 80k: $200 per month billed monthly, or $160 per month billed yearly, with 80,000 compute units per month.",
       "Business plan is team-based. You pay for the compute pack you choose, and up to 50 members are included at no extra cost per member. Every member automatically receives all Business plan features and entitlements. All members share the workspace's compute units from your chosen pack. Teams that need more than 50 seats should talk to us about Enterprise.",
-      "Credits are added instantly after purchase and expire after 90 days.",
-      "Workspaces share a pool of compute units that can be allocated across all members. Business plans offer flexible packs from 20k to 1.5M units per month at discounted rates. Enterprise plans have custom packages with volume discounts. You can monitor usage per member and set individual limits in Business plans."
+      "Business: $1.63 to $2.14 per video billed monthly, or $1.30 to $1.71 billed yearly.",
+      "Free: $0, with 100 compute units per day.",
+      "Included: Krea 3, Krea Agent, No credit card required, Full access to real-time models, Limited image upscaling.",
+      "Max 100k: $165 per month billed monthly, or $99 per month billed yearly, with 100,000 compute units per month.",
+      "Max 40k: $70 per month billed monthly, or $42 per month billed yearly, with 40,000 compute units per month.",
+      "Max 60k: $105 per month billed monthly, or $63 per month billed yearly, with 60,000 compute units per month.",
+      "Max 80k: $135 per month billed monthly, or $81 per month billed yearly, with 80,000 compute units per month.",
+      "Max: $1.41 to $1.50 per video billed monthly, or $0.85 to $0.90 billed yearly.",
+      "On Basic, Pro, and Max, that is $0.17 to $0.18 per second of video billed yearly, or $0.28 to $0.31 billed monthly. Longer and higher-resolution videos use more compute units.",
+      "Pro: $1.50 per video billed monthly, or $0.90 billed yearly.",
+      "Pro: $35 per month billed monthly, or $21 per month billed yearly, with 20,000 compute units per month.",
+      "The Free plan costs $0 and comes with 100 compute units per day.",
+      "The plan cards count a shorter 4-second 480p video, which uses about 305 compute units, or between $0.08 and $0.19 per second.",
+      "Workspaces share a pool of compute units that can be allocated across all members. Business plans offer flexible packs from 20k to 1.5M units per month at discounted rates. Enterprise plans have custom packages with volume discounts. You can monitor usage per member in Business plans; per-member spend limits are available in Enterprise plans."
     ],
     "known": [
       "6f131e644996d1bf",
       "a9dd7b917bb87538",
       "d7092522b1e8847f",
-      "c50ee5bcfd27b4ff"
-    ],
-    "at": "2026-11-30T13:27:59.489Z",
-    "pending": [
+      "c50ee5bcfd27b4ff",
       "d9888b8d7785365c"
     ],
-    "pendingAt": "2026-12-21T10:26:30.802Z"
+    "at": "2026-12-28T11:17:03.659Z"
   },
   "https://clipchamp.com/en/pricing/": {
     "hash": "811f2bb3c25fe8ea",
@@ -264,7 +231,7 @@
     "known": [
       "811f2bb3c25fe8ea"
     ],
-    "at": "2026-12-21T10:26:30.802Z"
+    "at": "2026-12-28T11:17:03.659Z"
   },
   "https://bolt.new/pricing": {
     "hash": "001c177f8c817a19",
@@ -278,9 +245,10 @@
     ],
     "known": [
       "001c177f8c817a19",
-      "6e76f870e0067225"
+      "6e76f870e0067225",
+      "a002d750dc06ad2e"
     ],
-    "at": "2026-12-21T10:26:30.802Z"
+    "at": "2026-12-28T11:17:03.659Z"
   },
   "https://lovable.dev/pricing": {
     "hash": "ae5fe46848ec64ad",
@@ -300,10 +268,10 @@
       "a48cdfc124f9455f",
       "ae5fe46848ec64ad"
     ],
-    "at": "2026-12-21T10:26:30.802Z"
+    "at": "2026-12-28T11:17:03.659Z"
   },
   "https://zapier.com/pricing": {
-    "hash": "f3e4d827b357ee30",
+    "hash": "818d69601f4064d4",
     "lines": [
       "* Live chat is included starting at the Professional 2,000 task tier and up.",
       ". Zapier offers integrations for more than 10,000 apps and helps you easily move data between them to automate repetitive tasks.",
@@ -336,18 +304,14 @@
       "What&#x27;s the difference between Zaps, triggers, actions, and tasks?",
       "Will I be charged a task for any of Zapier&#x27;s built-in data tools?",
       "Yes! When you choose to pre-pay for a year of service, you'll receive a discount compared to monthly payments. Please view the pricing above. We also offer non-profits a 15% discount on any paid plan (excluding any pay-per-task charges). Learn more about",
-      "Zapier MCP is available to all accounts. MCP tool calls use tasks from your Zapier plan's quota. MCP tool calls are free through noon Eastern time on Jan. 5, 2027. After that, a successful tool call through Zapier MCP will use 1 task from your plan's allowance. See our",
-      "free 14-day trial"
+      "Zapier MCP is available to all accounts. MCP tool calls use tasks from your Zapier plan's quota. MCP tool calls are free through noon Eastern time on Jan. 5, 2027. After that, a successful tool call through Zapier MCP will use 1 task from your plan's allowance. See our"
     ],
     "known": [
       "265c8b581bdb9ffa",
-      "f3e4d827b357ee30"
-    ],
-    "at": "2026-12-14T19:00:20.632Z",
-    "pending": [
+      "f3e4d827b357ee30",
       "818d69601f4064d4"
     ],
-    "pendingAt": "2026-12-21T10:26:30.802Z"
+    "at": "2026-12-28T11:17:03.659Z"
   },
   "https://gemini.google/subscriptions/": {
     "hash": "076fea77f50b5e11",
@@ -376,9 +340,9 @@
     ],
     "at": "2026-11-30T13:27:59.489Z",
     "pending": [
-      "679cf766a6870c24"
+      "d983050ca2010f57"
     ],
-    "pendingAt": "2026-12-21T10:26:30.802Z"
+    "pendingAt": "2026-12-28T11:17:03.659Z"
   },
   "https://elevenlabs.io/languages": {
     "hash": "e0f56eae86bcf733",
@@ -402,7 +366,7 @@
       "54f6bb76a9c1b818",
       "e0f56eae86bcf733"
     ],
-    "at": "2026-12-21T10:26:30.802Z"
+    "at": "2026-12-28T11:17:03.659Z"
   },
   "https://www.packify.ai/": {
     "hash": "69d88e6118bdd9b2",
@@ -414,7 +378,7 @@
     "known": [
       "69d88e6118bdd9b2"
     ],
-    "at": "2026-12-21T10:26:30.802Z"
+    "at": "2026-12-28T11:17:03.659Z"
   },
   "https://www.packify.ai/pricing": {
     "hash": "748004cd316c7219",
@@ -428,7 +392,7 @@
       "8ad5cfdaacd86504",
       "748004cd316c7219"
     ],
-    "at": "2026-12-21T10:26:30.802Z"
+    "at": "2026-12-28T11:17:03.659Z"
   },
   "https://docs.cline.bot/provider-config/ollama": {
     "hash": "b0fa15b2e0303080",
@@ -438,7 +402,7 @@
     "known": [
       "b0fa15b2e0303080"
     ],
-    "at": "2026-12-21T10:26:30.802Z"
+    "at": "2026-12-28T11:17:03.659Z"
   },
   "https://platform.claude.com/docs/en/build-with-claude/multilingual-support": {
     "hash": "8b094b3d1095cdc5",
@@ -448,6 +412,6 @@
     "known": [
       "8b094b3d1095cdc5"
     ],
-    "at": "2026-12-21T10:26:30.802Z"
+    "at": "2026-12-28T11:17:03.659Z"
   }
 }

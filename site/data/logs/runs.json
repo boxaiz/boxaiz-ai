@@ -1,5 +1,81 @@
 [
   {
+    "job": "fetch-images",
+    "at": "2026-12-28T11:20:03.808Z",
+    "ok": false,
+    "errors": [
+      "gemini: fetch failed",
+      "lovable: HTTP 403 https://lovable.dev/",
+      "zapier logo: could not decode icon https://zapier.com/favicon.ico",
+      "packify cover: not an allowed image type (application/octet-stream) https://cdn.packify.ai/seo/6d7ddae3-e737-4956-8af6-2e6409f9cbaa.webp"
+    ],
+    "info": {
+      "saved": 0,
+      "kept": 32,
+      "toolsWithoutLogo": [
+        "gemini",
+        "lovable",
+        "zapier"
+      ]
+    }
+  },
+  {
+    "job": "discover-tools",
+    "at": "2026-12-28T11:19:54.257Z",
+    "ok": true,
+    "errors": [],
+    "info": {
+      "added": 0,
+      "candidates": 467
+    }
+  },
+  {
+    "job": "watch-pricing",
+    "at": "2026-12-28T11:19:54.018Z",
+    "ok": true,
+    "errors": [
+      "gemini: possible pricing change on https://gemini.google/subscriptions/, will confirm next run",
+      "deepl: HTTP 403 https://support.deepl.com/hc/en-us/articles/360019925219-DeepL-Translator-languages (blocked, check manually)"
+    ],
+    "info": {
+      "checked": 19,
+      "pending": 1,
+      "changed": 5,
+      "blocked": 1,
+      "noFigures": 10
+    }
+  },
+  {
+    "job": "discover-repos",
+    "at": "2026-12-28T11:17:03.606Z",
+    "ok": true,
+    "errors": [],
+    "info": {
+      "added": 133,
+      "candidates": 200
+    }
+  },
+  {
+    "job": "fetch-releases",
+    "at": "2026-12-28T11:16:36.632Z",
+    "ok": true,
+    "errors": [],
+    "info": {
+      "added": 6,
+      "total": 136
+    }
+  },
+  {
+    "job": "refresh-github",
+    "at": "2026-12-28T11:16:31.136Z",
+    "ok": true,
+    "errors": [],
+    "info": {
+      "updated": 20,
+      "total": 20
+    }
+  },
+  {
     "job": "discover-repos",
     "at": "2026-12-27T10:09:39.500Z",
     "ok": true,
