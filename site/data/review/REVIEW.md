@@ -1,6 +1,6 @@
 # قائمة المراجعة — BOXAIZ AI
 
-آخر تحديث: 2026-12-29 10:50 UTC
+آخر تحديث: 2026-12-30 10:38 UTC
 
 لا يُنشر أي عنصر من هذه القائمة آلياً. للنشر: أضفه إلى `site/src/data/catalog/` بعد التحقق من مصدره الرسمي. للرفض: أضفه إلى `site/data/review/rejected.json`.
 
@@ -61,12 +61,12 @@
 - [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) ★66268 (+3809) · AGPL-3.0 · Dart — dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
 - [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr) ★4271 (+3736) · GPL-3.0 · HTML — Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).
 - [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) ★83168 (+3066) · MIT · Python — Learn AI Engineering! Learn it. Build it. Ship it for others.
-- [stablyai/orca](https://github.com/stablyai/orca) ★221722 (+2910) · MIT · TypeScript — Orca lets you run a fleet of coding agents (e.g. Claude Code, Codex) with your own subscription. Available on desktop, mobile and remote runtime.
+- [stablyai/orca](https://github.com/stablyai/orca) ★224670 (+2948) · MIT · TypeScript — Orca lets you run a fleet of coding agents (e.g. Claude Code, Codex) with your own subscription. Available on desktop, mobile and remote runtime.
 - [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) ★53115 (+2645) · MIT · Python — 3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-- [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) ★29150 (+2411) · Apache-2.0 · Python — Autonomous Hacking Agent for Red Team
 - [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) ★5045 (+2382) · MIT · Rust — Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.
 - [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) ★77411 (+2313) · MIT · Python — LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
 - [wangzan101/Mika](https://github.com/wangzan101/Mika) ★11596 (+2040) · Apache-2.0 · Kotlin — An on-device AI agent for Android that operates apps and the web to get things done for you.
+- [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) ★31177 (+2027) · Apache-2.0 · Python — Autonomous Hacking Agent for Red Team
 - [Dpro-at/Girru](https://github.com/Dpro-at/Girru) ★3077 (+1764) · MIT · TypeScript — Open-source AI Bot — run local or remote LLMs with privacy-first design and zero setup required.
 - [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) ★14624 (+1763) · Apache-2.0 · Python — The open-source agent for CI/CD reliability.
 - [m-bain/whisperX](https://github.com/m-bain/whisperX) ★27147 (+1558) · BSD-2-Clause · Python — WhisperX:  Automatic Speech Recognition with Word-level Timestamps (& Diarization)
@@ -78,9 +78,9 @@
 - [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) ★96253 (+1031) · MIT · TypeScript — 🙌 OpenHands: AI-Driven Development
 - [heardlabs/heard](https://github.com/heardlabs/heard) ★2279 (+1028) · Apache-2.0 · Python — Open-source (Apache 2.0) voice tool for Claude Code and Codex on macOS that reads your coding agent's progress aloud as spoken notifications. The voice runs locally with Kokoro, no account needed, or bring your own ElevenLabs or Speechify key. Hear a short spoken summary when your agent finishes, fails or needs approval.
 - [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) ★10376 (+970) · MIT · JavaScript — Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.
-- [doorlessai/stickman-video-director](https://github.com/doorlessai/stickman-video-director) ★15046 (+891) · MIT · Python — AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).
 - [KettuAI/Kettu](https://github.com/KettuAI/Kettu) ★3323 (+841) · AGPL-3.0 · TypeScript — Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.
 - [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm) ★3611 (+840) · MIT · Python — Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.
+- [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) ★1781 (+826) · MIT · Rust — Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.
 
 ## أدوات مرشحة بحاجة للتحقق (467) — أحدث 25
 
@@ -112,6 +112,9 @@
 
 ## آخر التشغيلات
 
+- 2026-12-30 10:38 · discover-repos · نجح · {"added":132,"candidates":200}
+- 2026-12-30 10:38 · fetch-releases · نجح · {"added":6,"total":138}
+- 2026-12-30 10:38 · refresh-github · نجح · {"updated":20,"total":20}
 - 2026-12-29 10:50 · discover-repos · نجح · {"added":135,"candidates":200}
 - 2026-12-29 10:50 · fetch-releases · نجح · {"added":6,"total":137}
 - 2026-12-29 10:49 · refresh-github · نجح · {"updated":20,"total":20}
@@ -127,6 +130,3 @@
 - 2026-12-28 11:17 · discover-repos · نجح · {"added":133,"candidates":200}
 - 2026-12-28 11:16 · fetch-releases · نجح · {"added":6,"total":136}
 - 2026-12-28 11:16 · refresh-github · نجح · {"updated":20,"total":20}
-- 2026-12-27 10:09 · discover-repos · نجح · {"added":137,"candidates":200}
-- 2026-12-27 10:09 · fetch-releases · نجح · {"added":5,"total":135}
-- 2026-12-27 10:09 · refresh-github · نجح · {"updated":20,"total":20}
