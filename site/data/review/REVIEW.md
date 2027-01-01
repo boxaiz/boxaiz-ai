@@ -1,6 +1,6 @@
 # قائمة المراجعة — BOXAIZ AI
 
-آخر تحديث: 2026-12-31 10:42 UTC
+آخر تحديث: 2027-01-01 10:57 UTC
 
 لا يُنشر أي عنصر من هذه القائمة آلياً. للنشر: أضفه إلى `site/src/data/catalog/` بعد التحقق من مصدره الرسمي. للرفض: أضفه إلى `site/data/review/rejected.json`.
 
@@ -57,30 +57,30 @@
 ## مشاريع مرشحة (200) — أعلى 25
 
 - [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) ★36436 (+17317) · GPL-3.0 · Rust — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
+- [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr) ★15280 (+11009) · GPL-3.0 · HTML — Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).
 - [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) ★18767 (+6656) · MIT · Python — Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
 - [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) ★66268 (+3809) · AGPL-3.0 · Dart — dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
-- [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr) ★4271 (+3736) · GPL-3.0 · HTML — Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).
-- [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) ★98222 (+3100) · MIT · TypeScript — Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cursor, OpenCode, Cline & Copilot. Quota-aware auto-fallback, RTK+Caveman compression saves 15-95% tokens, MCP/A2A, Desktop/PWA. Built by 900+ contributors
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) ★56208 (+3093) · MIT · Python — 3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) ★83168 (+3066) · MIT · Python — Learn AI Engineering! Learn it. Build it. Ship it for others.
-- [stablyai/orca](https://github.com/stablyai/orca) ★227408 (+2738) · MIT · TypeScript — Orca lets you run a fleet of coding agents (e.g. Claude Code, Codex) with your own subscription. Available on desktop, mobile and remote runtime.
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) ★53115 (+2645) · MIT · Python — 3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) ★5045 (+2382) · MIT · Rust — Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.
 - [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) ★77411 (+2313) · MIT · Python — LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.
 - [wangzan101/Mika](https://github.com/wangzan101/Mika) ★11596 (+2040) · Apache-2.0 · Kotlin — An on-device AI agent for Android that operates apps and the web to get things done for you.
+- [bytedance/deer-flow](https://github.com/bytedance/deer-flow) ★88483 (+1787) · MIT · Python — An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.
 - [Dpro-at/Girru](https://github.com/Dpro-at/Girru) ★3077 (+1764) · MIT · TypeScript — Open-source AI Bot — run local or remote LLMs with privacy-first design and zero setup required.
 - [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) ★14624 (+1763) · Apache-2.0 · Python — The open-source agent for CI/CD reliability.
+- [mem0ai/mem0](https://github.com/mem0ai/mem0) ★71252 (+1714) · Apache-2.0 · Python — The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.
+- [stablyai/orca](https://github.com/stablyai/orca) ★228982 (+1574) · MIT · TypeScript — Orca lets you run a fleet of coding agents (e.g. Claude Code, Codex) with your own subscription. Available on desktop, mobile and remote runtime.
 - [m-bain/whisperX](https://github.com/m-bain/whisperX) ★27147 (+1558) · BSD-2-Clause · Python — WhisperX:  Automatic Speech Recognition with Word-level Timestamps (& Diarization)
-- [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) ★32683 (+1506) · Apache-2.0 · Python — Autonomous Hacking Agent for Red Team
 - [KKKKhazix/AIHOT](https://github.com/KKKKhazix/AIHOT) ★12649 (+1475) · MIT · TypeScript — 一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。
+- [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai) ★2166 (+1474) · MIT · TypeScript — GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.
 - [ahmedkhaleel2004/gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram) ★20630 (+1461) · MIT · TypeScript — Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos. Replace 'hub' with 'diagram' in any GitHub URL.
 - [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) ★39984 (+1399) · MIT · Python — "Vibe-Trading: Your Personal Trading Agent"
 - [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) ★29746 (+1200) · Apache-2.0 · TypeScript — AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.
+- [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) ★8402 (+1119) · MIT · HTML — Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.
 - [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) ★5822 (+1112) · MIT · JavaScript — 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code
 - [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) ★96253 (+1031) · MIT · TypeScript — 🙌 OpenHands: AI-Driven Development
 - [heardlabs/heard](https://github.com/heardlabs/heard) ★2279 (+1028) · Apache-2.0 · Python — Open-source (Apache 2.0) voice tool for Claude Code and Codex on macOS that reads your coding agent's progress aloud as spoken notifications. The voice runs locally with Kokoro, no account needed, or bring your own ElevenLabs or Speechify key. Hear a short spoken summary when your agent finishes, fails or needs approval.
 - [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) ★10376 (+970) · MIT · JavaScript — Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.
-- [KettuAI/Kettu](https://github.com/KettuAI/Kettu) ★3323 (+841) · AGPL-3.0 · TypeScript — Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.
-- [opensetlabs/openset-llm](https://github.com/opensetlabs/openset-llm) ★3611 (+840) · MIT · Python — Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.
 
 ## أدوات مرشحة بحاجة للتحقق (467) — أحدث 25
 
@@ -112,6 +112,9 @@
 
 ## آخر التشغيلات
 
+- 2027-01-01 10:57 · discover-repos · نجح · {"added":148,"candidates":200}
+- 2027-01-01 10:56 · fetch-releases · نجح · {"added":5,"total":138}
+- 2027-01-01 10:56 · refresh-github · نجح · {"updated":20,"total":20}
 - 2026-12-31 10:42 · discover-repos · نجح · {"added":138,"candidates":200}
 - 2026-12-31 10:42 · fetch-releases · نجح · {"added":5,"total":138}
 - 2026-12-31 10:42 · refresh-github · نجح · {"updated":20,"total":20}
@@ -121,12 +124,3 @@
 - 2026-12-29 10:50 · discover-repos · نجح · {"added":135,"candidates":200}
 - 2026-12-29 10:50 · fetch-releases · نجح · {"added":6,"total":137}
 - 2026-12-29 10:49 · refresh-github · نجح · {"updated":20,"total":20}
-- 2026-12-28 11:20 · fetch-images · بأخطاء · {"saved":0,"kept":32,"toolsWithoutLogo":["gemini","lovable","zapier"]}
-  - gemini: fetch failed
-  - lovable: HTTP 403 https://lovable.dev/
-  - zapier logo: could not decode icon https://zapier.com/favicon.ico
-  - packify cover: not an allowed image type (application/octet-stream) https://cdn.packify.ai/seo/6d7ddae3-e737-4956-8af6-2e6409f9cbaa.webp
-- 2026-12-28 11:19 · discover-tools · نجح · {"added":0,"candidates":467}
-- 2026-12-28 11:19 · watch-pricing · نجح · {"checked":19,"pending":1,"changed":5,"blocked":1,"noFigures":10}
-  - gemini: possible pricing change on https://gemini.google/subscriptions/, will confirm next run
-  - deepl: HTTP 403 https://support.deepl.com/hc/en-us/articles/360019925219-DeepL-Translator-languages (blocked, check manually)
