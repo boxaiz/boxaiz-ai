@@ -1,6 +1,36 @@
 [
   {
     "job": "discover-repos",
+    "at": "2027-01-02T10:14:56.619Z",
+    "ok": true,
+    "errors": [],
+    "info": {
+      "added": 143,
+      "candidates": 200
+    }
+  },
+  {
+    "job": "fetch-releases",
+    "at": "2027-01-02T10:14:30.309Z",
+    "ok": true,
+    "errors": [],
+    "info": {
+      "added": 6,
+      "total": 139
+    }
+  },
+  {
+    "job": "refresh-github",
+    "at": "2027-01-02T10:14:24.945Z",
+    "ok": true,
+    "errors": [],
+    "info": {
+      "updated": 20,
+      "total": 20
+    }
+  },
+  {
+    "job": "discover-repos",
     "at": "2027-01-01T10:57:19.800Z",
     "ok": true,
     "errors": [],

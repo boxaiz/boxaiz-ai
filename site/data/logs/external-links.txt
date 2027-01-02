@@ -72,6 +72,7 @@ https://github.com/Thysrael/Horizon
 https://github.com/Thysrael/Horizon/blob/main/src/models.py
 https://github.com/Thysrael/Horizon/releases/tag/v2.0.0
 https://github.com/Thysrael/Horizon/releases/tag/v2.1.0
+https://github.com/Thysrael/Horizon/releases/tag/v2.2.0
 https://github.com/Wan-Video/Wan2.2
 https://github.com/browser-use/browser-use
 https://github.com/browser-use/browser-use/releases/tag/1.0.10
